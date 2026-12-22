@@ -96,6 +96,53 @@ Pedido: o cavalo tem história e missão. O resto é proposta.
 
 **Hrimgar, referência visual:** `docs/referencias/colosso-1-hrimgar.png`. Cerca de 13 m, placas de cinza endurecida com brasa por dentro, barba de cinza, templo de madeira com telhado em camadas preso por correntes, martelo de pedra e ferro. Subir pelo braço quando o martelo prende é proposta. O acabamento final é realista.
 
+**Quem eram** (proposta apresentada ao usuário). Não são ladrões, são guardiões; todos perderam alguém para o mar.
+
+| Colosso | Antes | Por que guarda |
+|---|---|---|
+| Hrimgar | Construtor de templos; salvou só o último, nas costas | Ainda ouve as orações de quem morreu lá dentro |
+| Skadvarg | Loba que criou uma menina, levada por uma voz até o lago | Uiva para ela achar o caminho |
+| Jorunn | Cantora que chamava os barcos ao porto | Rán-Mor roubou sua canção para enganar marinheiros |
+| Gêmeos Ymrsson | Irmãos que se odiavam; um pulou na água pelo outro | Presos em um corpo, nunca pararam de discutir |
+| Eldmóðir | Ferreira das armas da guerra; perdeu os filhos nela | Mantém o fogo para eles não sentirem frio |
+| Hrafnkell | Guardião das memórias da vila | Cada corvo leva a lembrança de um morto |
+| Rei sem Sepultura | Rei que mandou todos à guerra | Só descansa após enterrar o último soldado |
+| O Vaso | Guardião do nome, o único que Rán-Mor venceu | Ela veste o corpo que ele protegia |
+
+- Antes da luta, só pistas no cenário e na vila. Depois, cena curta com quem ele era: selado, fala em paz; morto, a lembrança se apaga.
+
+**Lutas** (aprovado): desafio no espírito de Titan Souls, um ponto fraco e nenhuma barra de vida, em três atos.
+1. **Entender:** parece invencível; observar, sobreviver e achar o truque.
+2. **Alcançar:** o truque muda o cenário inteiro; subir, voar ou navegar até o ponto fraco.
+3. **O golpe:** o som some, só o coração; poucos segundos para acertar. Errar joga longe e a luta segue.
+
+| Colosso | Grande momento |
+|---|---|
+| Hrimgar | O chão desaba; luta-se dentro do templo nas costas dele enquanto ele anda |
+| Skadvarg | Nevasca cega; achar pelo uivo, a galope na Hríma |
+| Jorunn | Ela ergue o mar e o barco navega pelo corpo dela |
+| Gêmeos Ymrsson | O mundo vira; luta dentro do reflexo |
+| Eldmóðir | Trazer a tempestade até ela; a chuva racha a montanha de fogo |
+| Hrafnkell | Gigante de corvos no céu; planar entre eles atrás do branco |
+| Rei sem Sepultura | Exército de sombras e tempo até o sol se pôr |
+| O Vaso | Luta com os golpes do jogador; perde para o menos usado |
+
+- Um acerto decide; o Rei e O Vaso pedem **três**, mudando a cada um.
+- Todo ataque avisa e pode ser evitado. Morrer devolve à porta da luta em segundos.
+- Hrimgar é o teste: se não impressionar, o formato é ajustado antes dos outros.
+
+**Dificuldade** (pedido): duas opções, trocáveis a qualquer momento, sem perder recompensa, história ou final.
+
+| | Fácil | Normal (é a difícil) |
+|---|---|---|
+| Dicas | Kári comenta o truque; ponto fraco brilha quando exposto | Nenhuma; só observar |
+| Dano do colosso | Cai em 5 ou 6 golpes | Cai em 2 ou 3 golpes |
+| Tempo do golpe final | Mais longo | Curto |
+| Aviso dos ataques | Mais longo | Padrão |
+
+- Texto no menu: "Normal. (É difícil. Kári avisou.)" O truque e o espetáculo são iguais nas duas.
+- No Normal, depois de várias derrotas, Kári oferece ajuda uma vez; recusar é respeitado.
+
 ### Matar ou selar
 Pedido: as duas opções existem, e a consequência é expansão, não castigo.
 
