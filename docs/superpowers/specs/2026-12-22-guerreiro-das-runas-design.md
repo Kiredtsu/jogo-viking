@@ -468,10 +468,11 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 
 **Nandinho, o guardião do barco** (nome, roupa e função são pedidos do usuário; o resto é proposta)
 - Menino de uns 9 anos, achado dormindo em um barril de maçãs depois que a comida do barco começa a sumir e todos culpam Kári.
-- **Roupa** (pedido): traje completo de guerreiro viking, **impecável**, feito no tamanho dele: cota de malha fina, couro trabalhado, broches de bronze polido, capa curta com gola de pele, cinto com runas, botas limpas, elmo pequeno e escudo redondo pintado. É a roupa mais bem-acabada da tripulação. Ele a lustra todo dia e reclama se alguém encosta.
+- **Roupa** (pedido): traje completo de guerreiro viking, **impecável**, feito no tamanho dele: cota de malha fina, couro trabalhado, broches de bronze polido, capa curta com gola de pele, cinto com runas, túnica azul e botas limpas. **Só a roupa**: sem escudo, corneta ou elmo à mostra. É a roupa mais bem-acabada da tripulação. Ele a lustra todo dia e reclama se alguém encosta.
+- **Aparência** (pedido): criança magra, sem barba, cabelo bagunçado, corpo inteiro, sem ferimento nem peça faltando. Detalhes propostos: pele morena, cachos escuros, olhos castanhos e sardas. Referência: `docs/referencias/nandinho.png`.
 - **Função** (pedido): cuida do barco quando Halvard não está. O barco fica seguro: ninguém rouba nem danifica.
 - **Na volta** ele faz um relatório muito sério: o que aconteceu, quem passou, o que pescou. O casco volta um pouco consertado, e às vezes há um peixe, um item achado ou um boato que abre missão.
-- **Do barco, chamado ao longe:** toca uma corneta, e a tripulação traz o barco até o cais mais próximo.
+- **Do barco, chamado ao longe:** Halvard toca uma corneta, e a tripulação traz o barco até o cais mais próximo.
 - Vem de uma terra quente do outro lado do mar, acha a neve um absurdo e procura o irmão mais velho, que fez a armadura para ele.
 - Desenha no mapa os lugares visitados. Briga por comida com Kári, e os dois são grudados.
 - **Nunca morre, nem se machuca, nem luta.** Em batalha, desce ao porão.
