@@ -26,7 +26,7 @@
 - **Mapas por material:** cor, normal, e um só arquivo com oclusão, rugosidade e metal. Compressão BC7 (cor), BC5 (normal).
 - **Terreno:** camadas de neve, lama, rocha, musgo e areia misturadas por altura e inclinação, sem repetição visível.
 - **Molhado, neve e sangue** por parâmetros globais do material, não por texturas novas.
-- **Armaduras:** máscaras de cor e desgaste sobre materiais compartilhados; as 120 peças não têm 120 conjuntos únicos.
+- **Armaduras:** máscaras de cor e desgaste sobre materiais compartilhados; as 125 peças não têm 125 conjuntos únicos.
 - **Geometria:** Nanite em rocha, construção e colosso rígido; LOD comum onde Nanite custar mais.
 - **Luz:** Lumen por software e Virtual Shadow Maps; opção mais leve no menu.
 - **Qualidade no menu:** Baixa, Média, Alta, Ultra, mais opção automática.

@@ -184,7 +184,7 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 
   - Muda só a aparência e a animação; força, vida e resposta aos comandos nunca parecem punição.
   - Comer bem e descansar melhora cor e postura entre os colossos. Moradores comentam e oferecem comida.
-  - Um só modelo com formas mescláveis; as 120 peças de armadura precisam acompanhar do mais magro ao médio.
+  - Um só modelo com formas mescláveis; as 125 peças de armadura precisam acompanhar do mais magro ao médio.
 - **Rosto** (pedido): **visível desde o início**, porque alguém pode se lembrar dele. Elmo é opcional e pode ser escondido no menu. Sugestão: cerca de 38 anos, barba castanha curta, olhos cinza-azulados, olhar cansado e gentil.
   - **Ser reconhecido** (proposta): cerca de 8 pessoas no mundo reagem ao rosto sem elmo. Uma viúva para no meio da feira; um velho o abraça por engano; um rival fica pálido; uma criança viu o rosto em um entalhe. Cada encontro abre uma lembrança ou missão. De elmo, a cena espera outra ocasião.
   - Quem tenta dizer o nome não consegue: o som falha como dentro d'água. Rán-Mor o guardou. Assim o segredo continua até o final.
@@ -294,11 +294,11 @@ Todas as teclas podem ser remapeadas.
   - Longe de casa: acampamento com fogueira e pedras rúnicas despertas também permitem descansar e salvar; não dá para salvar em combate.
 - **Mercante:** Orm Dente-Podre, só à noite, em becos. Compra partes de monstros e remédios. Paga bem e nunca explica para quem revende.
 - **Facções:** Jarlado (ordem), Guilda dos Caçadores (ofício), Filhos da Maré (culto a Rán-Mor). Reputação muda preços, falas, acessos e quem ataca você.
-- **Armaduras:** 24 estilos × 5 partes (cabeça, tronco, braços, cintura, pernas) = 120 peças, que podem ser misturadas. Definidas por tabela de dados.
+- **Armaduras:** 25 estilos × 5 partes (cabeça, tronco, braços, cintura, pernas) = 125 peças, que podem ser misturadas. Definidas por tabela de dados.
 
   | Peso | Estilos |
   |---|---|
-  | Leve | Trapos do Afogado (inicial), Caçador, Pescador, Corvo, Raposa Branca, Vættir, Andarilho, Sedentos |
+  | Leve | Trapos do Afogado (inicial), Caçador, Pescador, Corvo, Raposa Branca, Vættir, Andarilho, Sedentos, Völva |
   | Média | Guarda de Skarnvik, Lobo, Velas Negras, Capitão (a antiga de Halvard), Álfar, Huldra, Javali Cicatriz, Escama de Jorunn |
   | Pesada | Dvergar, Troll, Urso, Jarl, Cinza de Hrimgar, Forja Viva, Rei sem Sepultura, Galhada de Skadvarg |
 
@@ -319,6 +319,7 @@ Todas as teclas podem ser remapeadas.
   | Vættir | Musgo vivo, casca de bétula, flores que abrem ao sol | Ombros, abdômen | Luz; plantas curam mais |
   | Andarilho | Faixas cruzadas, manta enrolada, amuletos de cada vila | Braços, laterais | Mercadores dão preço melhor |
   | Sedentos | Couro vermelho fino, gargantilha de prata, laços | Costas, peito | Sangue; golpes devolvem vida |
+  | Völva | Ossos de pássaro, faixas de linho escuro, runas pintadas na pele | Braços, abdômen, costas | Esquiva deixa uma cópia por um instante |
   | Guarda de Skarnvik | Couro da vila, faixa azul, ombreira de escudo | Braços | Moradores ajudam na luta |
   | Lobo | Cabeça de lobo, tiras no peito, saia de pele | Peito, braços, costas | Fúria enche mais rápido |
   | Velas Negras | Meia couraça, meio escudo, vela rasgada | Meio peito, braços | Fôlego na água e no convés |
@@ -385,6 +386,16 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 - Eles vivem escondidos. Moradores contam histórias, e só alguns acreditam.
 - Aparecem com a etapa 2 (Vættir, trolls), 3 (Dvergar, Álfar) e 4 (Sedentos, Huldra, Nøkk, Mara).
 - Na etapa 1, há um único sinal: uma luz de Vættir na mata, que some se o jogador correr até ela.
+
+**Yrsa, a Völva do Pântano** (aprovada pelo usuário como aliada estranha)
+- Vidente de idade impossível: jovem de manhã, muito velha à noite. Cajado de ferro, ossos de pássaro no cabelo, um olho pintado na palma.
+- Vive na região da Vila das Velas, em uma casa sobre raízes que anda pelo pântano; achá-la exige seguir velas azuis na água.
+- Nem boa nem má: nunca mente, mas nunca avisa do perigo. Não é inimiga e não pode ser morta.
+- **Destino:** joga ossos e algo pequeno muda no mundo no dia seguinte. Nunca prejudica as vilas.
+- **Troca, não vende:** pede uma lembrança, um segredo ou o som da risada por um dia. Toda troca é explicada antes e pode ser desfeita com ela.
+- **Poções proibidas:** fortes, com efeito colateral (ver no escuro faz os mortos verem Halvard).
+- **Missões:** 1. *Três velas*, achar a casa sem entrar na água. 2. *O que você me daria?*, trocar algo e viver sem aquilo por um tempo. 3. *As irmãs*, luta contra uma das duas irmãs dela, bruxa de ilusões e cópias.
+- **Recompensa:** armadura Völva. **Entrega:** etapa 4, com a região.
 
 **Regiões e recompensas de vila** (pedido: criaturas com região própria e missões secundárias; cada vila recompensa com espaço, item, moeda ou moradia. Tabela aprovada pelo usuário)
 
@@ -559,7 +570,7 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 | **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo, lobo e lebre com arco simples e Sopro Parado nível 1, colheita com 3 qualidades, 6 plantas, 5 pratos, 4 poções, acampamento básico, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa (dormir, salvar, baú, roupas), gravação. Área de 1 km² |
 | 2 | Mago, Costela, armaduras, aparência, todas as poções e pratos, acampamento completo, Hríma e a missão dela, Kári humano em combate, pets, mar capítulos 1 a 4, colossos 2 e 3, barco |
 | 3 | Templo do Vento e asas de penas, facções, guildas, trabalhos, mar capítulos 5 a 8, colossos 4 e 5 |
-| 4 | Templos Virado e da Tempestade, Mirante Cego, colossos 6 a 8 e finais |
+| 4 | Yrsa e a Vila das Velas, templos Virado e da Tempestade, Mirante Cego, colossos 6 a 8 e finais |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |
 
 ### Missões da etapa 1
