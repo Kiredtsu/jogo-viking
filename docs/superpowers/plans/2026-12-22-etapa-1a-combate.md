@@ -270,7 +270,7 @@ namespace RunasRegras {
 
 **Arquivos:** criar `Content/Runas/Som/`
 
-Só o som da arena. As conversas e o olhar para NPCs entram no plano da vila (1B), porque a arena não tem moradores.
+Só o som da arena. As conversas e o olhar para NPCs entram no plano da vila (1D), porque a arena não tem moradores.
 
 - [ ] **1.** Criar atenuações: passo 15 m, golpe 40 m, rosnado do draugr 25 m, fogueira 12 m, corvo 60 m. Longe perde agudos; atrás de parede abafa.
 - [ ] **2.** Ligar som espacial para fone, com opção de desligar.
