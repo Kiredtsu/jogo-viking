@@ -648,6 +648,27 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 | 4 | Yrsa e a Vila das Velas, templos Virado e da Tempestade, Mirante Cego, colossos 6 a 8 e finais |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |
 
+### Imersão: sentir-se o personagem
+Pedido: o jogador deve se sentir como o personagem. A lista é proposta, com o ajuste do usuário nos olhos.
+
+| Colosso | Volta | O que o jogador sente |
+|---|---|---|
+| 1 | Mão | O controle vibra no toque: madeira, água, pelo |
+| 2 | Olhos | **A visão do jogador é sempre normal** (decisão do usuário): nada de tela apagada, sem cor ou embaçada. Só mudam os detalhes dos olhos do personagem, vistos de perto |
+| 3 | Voz | A voz rouca fica firme; ele canta no barco e no acampamento |
+| 4 | Pernas | Corre com mais leveza e pula mais alto |
+| 5 | Sangue | Sente frio e calor; a comida passa a ter gosto |
+| 6 | Memórias | Lugares conhecidos trazem lembranças curtas e jogáveis |
+| 7 | Coração | O coração volta a bater e é ouvido pela primeira vez desde o prólogo |
+| 8 | Nome | Alguém diz quem ele é |
+
+- **Olhos** (proposta de detalhe): antes do colosso 2, íris pálida, com um leve véu e um reflexo de água que se move devagar. Depois, íris nítida, com a cor de verdade e brilho vivo. Ele enxerga bem o tempo todo.
+- **Única exceção de tela:** o pulso do mar na cena 1, já aprovado, que some em poucos segundos.
+- **Corpo vivo:** treme no frio, protege o rosto do vento, manca ferido, passa a mão nas flores. Frio e fome mudam o jeito dele, mas não matam.
+- **Mãos fazem tudo:** abrir porta, acender fogo, costurar, afiar; animações curtas e puláveis.
+- **O mundo lembra** o que o jogador fez; som posicional; momentos calmos sem missão.
+- **Modo Imersão** no menu: esconde toda a interface.
+
 ### Duração da campanha principal
 - **Meta** (pedido): 25 a 50 horas **só de missões principais**, sem contar caça, guildas, pets, exploração e secundárias.
 - **Alvo de projeto** (proposta): cerca de 33 horas, em 50 missões.
