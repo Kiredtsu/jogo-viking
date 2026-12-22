@@ -120,6 +120,7 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 
 - Fiel ao desenho: elmo de máscara com dois chifres, ombreira de placa rasgada no ombro direito e pele no esquerdo, túnica rasgada sem mangas, abdômen exposto com runas, cinto de medalhões, saia de tecido em camadas, braçadeiras de placa afiada, perneiras trançadas com pele, contas e medalhão pendurados.
 - **Sem capa.**
+- Referências: `docs/referencias/halvard-desenho-original.png` (manda em caso de dúvida) e `docs/referencias/halvard.png` (volume, costas e cores). O modelo antigo não é reaproveitado; as tiras em X no peito saem.
 - As partes vazias aparecem como água escura com runas; cada boss vencido devolve pele visível (morto) ou runa acesa (selado).
 - Movimento: motion matching (partidas, freadas, giros, encostas), IK de pés, tecido e contas com física.
 - **Classes** no início: **Guerreiro** (peso, aparar, fúria) ou **Mago das runas** (distância, mana, desenhar runas em sequência). Mesma história, falas e reações próprias.
