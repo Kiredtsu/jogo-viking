@@ -74,7 +74,7 @@ Ferramentas/compilar.ps1, testar.ps1
 **Interfaces:**
 - Produz: `compilar.ps1` e `testar.ps1 [-Filtro Runas]`, ambos com saída 0 só em sucesso. Usam `$env:UE_ROOT`, com padrão `C:\Program Files\Epic Games\UE_5.8`.
 
-- [ ] **1.** Conferir versão da Unreal, placa de vídeo, memória e disco livre; registrar em `docs/pc-do-usuario.md` sem nome de usuário nem caminhos pessoais.
+- [ ] **1.** Conferir versão da Unreal, placa de vídeo, memória e disco livre; completar `docs/pc-do-usuario.md` e seguir as regras dele, sem nome de usuário nem caminhos pessoais.
 - [ ] **2.** Colocar o projeto C++ Third Person na raiz do repositório, sem `Binaries`, `Intermediate`, `Saved` e `DerivedDataCache`. Copiar; não apagar o original.
 - [ ] **3.** `.gitignore`: as quatro pastas acima, `.vs/`, `*.sln`, `Content/Externo/`. `.gitattributes`: LFS para `*.uasset *.umap *.wav *.png *.fbx`.
 - [ ] **4.** Ativar plugins `ModelContextProtocol`, `AllToolsets`, `GameplayAbilities`, `PoseSearch`, `StateTree`, `GameplayStateTree`. Módulos no `Build.cs`: `EnhancedInput GameplayAbilities GameplayTags GameplayTasks AIModule StateTreeModule GameplayStateTreeModule Niagara UMG`.
