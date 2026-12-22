@@ -534,8 +534,9 @@ Ideia do usuário, aprovada.
 
 - **Asas de penas** (aprovado: no mundo todo): planar por pouco tempo, gastando fôlego. Segurar o botão de pular no ar abre; soltar fecha. As asas são o próprio Kári, fundido com Halvard (ver abaixo); só existem durante o voo, e a regra de não ter capa continua. Correntes de vento fazem subir. Não abrem em interiores baixos nem durante golpes.
 - **Fusão com Kári** (ideia do usuário, aprovada):
-  - Kári mergulha atrás de Halvard, se desfaz em penas pretas e elas formam duas asas de corvo nos braços e nas costas. Ao pousar, soltam-se, giram e viram Kári de novo. Entrada e saída rápidas (cerca de 0,4 s), sem tirar o controle do jogador.
-  - A asa esquerda tem penas faltando, como a dele. As runas acendem e os olhos de Halvard ficam castanhos. Os dois conversam por dentro; perto do mar, silêncio.
+  - Kári mergulha atrás de Halvard, se desfaz em penas pretas e elas formam duas asas curtas de corvo nas costas. Ao pousar, soltam-se, giram e viram Kári de novo. Entrada e saída rápidas (cerca de 0,4 s), sem tirar o controle do jogador.
+  - **Fusão malfeita** (pedido do usuário, no espírito de Crimson Desert): asas pequenas, tortas e falhadas, com cerca de 1,2 m de ponta a ponta, nunca asas grandes e perfeitas. Penas também brotam dos braços e dos ombros, e algumas se soltam durante o voo. Referência: `docs/referencias/fusao-kari-halvard.png`.
+  - A asa esquerda é mais curta e tem mais penas faltando, como a dele. As runas acendem e os olhos de Halvard ficam castanhos. Os dois conversam por dentro; perto do mar, silêncio.
   - Enquanto fundidos, Kári não marca, não distrai e não assume a forma humana. Se estiver longe ou desligado nas opções, ele vem mesmo assim: planar nunca falha por causa dele.
   - **Primeira fusão:** cutscene no Templo do Vento, depois do colosso 3. O chão desaba e Kári precisa confiar nele.
   - **Sem transformação de luta** (decisão do usuário: já há muitos ataques). Com confiança alta, só o golpe de queda que já existe ganha as asas abertas.
