@@ -648,6 +648,24 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 | 4 | Yrsa e a Vila das Velas, templos Virado e da Tempestade, Mirante Cego, colossos 6 a 8 e finais |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |
 
+### Duração da campanha principal
+- **Meta** (pedido): 25 a 50 horas **só de missões principais**, sem contar caça, guildas, pets, exploração e secundárias.
+- **Alvo de projeto** (proposta): cerca de 33 horas, em 50 missões.
+
+  | Parte | Missões | Horas |
+  |---|---|---|
+  | Prólogo e Skarnvik | 2 | 1 |
+  | Colossos 1 a 7: um arco de 5 missões para cada | 35 | 21 |
+  | A traição, na metade do jogo | 2 | 1,5 |
+  | Campanha do mar, 8 capítulos | 8 | 7 |
+  | O Vaso e o final | 3 | 2,5 |
+
+- **Arco de um colosso** (proposta), cerca de 3 horas: (1) conhecer o lugar e quem precisa de ajuda; (2) investigar ou caçar pistas; (3) uma missão diferente de tudo antes: intriga, fuga, barco, disfarce, cerco; (4) o templo, com enigmas; (5) o colosso, matar ou selar e ver o que mudou.
+- **Sem encher linguiça:** nenhuma missão principal pede juntar itens repetidos, andar por andar ou subir de nível para continuar. Se uma missão não tem ideia própria, ela sai, mesmo que a campanha encurte.
+- **Campanha do mar:** passa a fazer parte da história principal; fica entre os colossos, para variar o ritmo.
+- **Medir jogando:** o tempo real de cada arco é anotado em testes. O arco 1 pronto diz quanto trabalho custa uma hora de jogo; só então a meta final é confirmada.
+- **Etapa 1 continua curta** (45 a 60 minutos). As outras missões do arco 1 entram na etapa 2, depois de a luta e a vila estarem aprovadas.
+
 ### Missões da etapa 1
 1. **Sal na garganta** (principal): ajudar o menino que não anda; a pista da cura termina na porta do Salão.
 2. **O que Orm compra** (secundária): trazer uma glândula de draugr. Vender a Orm abre o estoque proibido dele; entregar à curandeira abre uma receita nova.
