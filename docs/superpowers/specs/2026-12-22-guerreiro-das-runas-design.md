@@ -54,6 +54,22 @@ Pedido: a água continua como voz misteriosa; o corvo é um amigo antigo de guer
 - **Colosso 6:** a torre de corvos é feita dos companheiros mortos dos dois; Kári se recusa a atacar.
 - **Finais:** em O Vaso, só ele percebe que não é mais você. Em O Nono Selo, fica de guarda. Em A Maré, luta ao seu lado.
 
+**Forma humana de Kári** (pedido: transformação animada, aparência humana com sequelas de guerra, nada bizarro ou medonho; detalhes são proposta)
+- Homem de uns 45 anos, digno e cansado. Falta o braço esquerdo, o da asa quebrada; manca de leve; cicatriz do queixo à orelha; penas pretas no cabelo e na gola do manto.
+- Transformação de cerca de 3 s: ele pousa, as penas giram com cinza e brasa, a silhueta cresce e ele sai andando. Sem ossos quebrando nem pele rasgando. Versão de 1 s em combate.
+- Só longe da água e por pouco tempo. Primeira vez em cutscene, na primeira noite de acampamento; na etapa 1, só ali e junto ao fogo.
+- Com a confiança: luta ao lado por 15 s com uma machadinha, faz golpes em dupla e abre portas que pedem duas pessoas.
+
+### A égua
+Pedido: o cavalo tem história e missão. O resto é proposta.
+
+- **Hríma**, égua cinzenta com uma orelha rasgada, sobrevivente da mesma noite. Era de Kári. O jogador pode trocar o nome.
+- **Missão "A que não se afogou"** (etapa 2): rastros na neve, um bando de lobos, e uma égua que não deixa ninguém chegar perto. Conquista por paciência: parar, esperar, oferecer comida, tocar. Forçar atrasa.
+- **Segunda parte:** ela se recusa a passar por uma praia. Seguir até lá revela o lugar onde os companheiros morreram.
+- **Terceira parte:** corrida ao lado do Rei sem Sepultura antes da luta montada do colosso 7.
+- Vínculo em 4 níveis: vem ao assobio, fica calma perto de lobos, empina e dá coice, pula obstáculos maiores.
+- Escovar, alimentar, selas e tranças. Pode se ferir e precisar de cuidado, mas nunca morre de vez.
+
 ### Os oito colossos
 
 | # | Colosso | Templo | Ponto fraco | Parte do corpo | Quem é ajudado | O que abre no mundo |
@@ -129,6 +145,8 @@ Poucos botões; o resto vem de contexto e de segurar.
 | Interagir, escalar, finalizar | E | A |
 | Roda: armas, poções, magias | Tab (segurar) | LT (segurar) |
 | Usar item rápido | R | X |
+| Sopro Parado | V | L3 |
+| Fúria | T | L3 + R3 |
 | Comando ao corvo | F | Direcional para cima |
 | Mirar alvo | Botão do meio | R3 |
 | Menu com abas | I (M abre direto no mapa) | View |
@@ -175,6 +193,14 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 - Animação própria de esfolar, cortar e colher. Pele grande vai no ombro ou no cavalo.
 - Carne estraga com o tempo; sal e defumação conservam. A carcaça atrai lobos e corvos.
 - A natureza se repõe. Caçar demais em um lugar afasta os animais por alguns dias, sem extinção.
+
+**Sopro Parado** (pedido: habilidade de caça em câmera lenta que mostra o ponto fraco; nome e regras são proposta)
+- O guerreiro já se afogou, então sabe prender o fôlego: o som abafa como debaixo d'água, a cor esfria e o tempo cai a 25%.
+- Os pontos fracos aparecem acesos: coração, pulmão e cabeça nos animais; juntas e partes colhíveis nos monstros.
+- Dura até 5 s, gasta uma barra própria que volta com acertos precisos, comida e descanso.
+- Evolui em 4 níveis: ver; marcar um ponto; marcar até 4 e disparar em sequência; ver rastros, cheiro e trajetória do animal.
+- Recuperar os olhos (colosso 2) aumenta a duração.
+- Nos colossos, só acende um ponto fraco que o jogador já descobriu.
 
 **Cozinha:** 24 pratos. Assar na fogueira, cozinhar na panela, defumar. O tempo no fogo importa: cru, no ponto ou queimado. Pratos recuperam vida e fôlego e dão um bônus longo (frio, vigor, força, faro). Comer com alguém vale mais.
 
@@ -230,8 +256,8 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 
 | Etapa | Entrega jogável |
 |---|---|
-| **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo, lobo e lebre, colheita com 3 qualidades, 6 plantas, 5 pratos, 4 poções, acampamento básico, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa (dormir, salvar, baú, roupas), gravação. Área de 1 km² |
-| 2 | Mago, Costela, armaduras, aparência, todas as poções e pratos, acampamento completo, montaria, colossos 2 e 3, barco |
+| **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo, lobo e lebre com arco simples e Sopro Parado nível 1, colheita com 3 qualidades, 6 plantas, 5 pratos, 4 poções, acampamento básico, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa (dormir, salvar, baú, roupas), gravação. Área de 1 km² |
+| 2 | Mago, Costela, armaduras, aparência, todas as poções e pratos, acampamento completo, Hríma e a missão dela, Kári humano em combate, colossos 2 e 3, barco |
 | 3 | Facções, guildas, trabalhos, colossos 4 e 5 |
 | 4 | Colossos 6 a 8 e finais |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |

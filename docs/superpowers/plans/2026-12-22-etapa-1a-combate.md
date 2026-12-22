@@ -18,7 +18,7 @@ A etapa 1 tem sistemas independentes demais para um plano só. Cada parte abaixo
 |---|---|
 | **1A (este plano)** | Combate na arena |
 | 1B | Guerreiro fiel ao desenho, tecido, partes de água e runa |
-| 1C | Praia e arredores: mar, vento, chuva, raio, dia/noite, insetos, cervo, lobo, lebre, caça, colheita, cozinha, poções e acampamento |
+| 1C | Praia e arredores: mar, vento, chuva, raio, dia/noite, insetos, cervo, lobo, lebre, arco, Sopro Parado, caça, colheita, cozinha, poções e acampamento |
 | 1D | Skarnvik viva, casa do guerreiro, Orm, 3 missões, reputação, gravação, menus, bússola e minimapa |
 | 1E | Salão Soterrado e Hrimgar, matar ou selar |
 | 1F | Prólogo, 6 cutscenes, vozes, trilha, desempenho e teste completo |
@@ -194,7 +194,8 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 - [ ] **3.** Escolher a fonte dos golpes: procurar animações de arma pesada no Fab com licença de uso em jogo. Mostrar ao usuário até 3 opções, com preço, antes de comprar qualquer coisa. Ligar aos passos de `DA_Ancora`.
 - [ ] **4.** Efeitos: rastro da arma, faísca, estilhaço, poeira no impacto, água que escorre da âncora.
 - [ ] **5.** Testar todos os golpes no editor e gravar capturas do ponto de impacto.
-- [ ] **6.** Commit: `Adiciona golpes e impacto`
+- [ ] **6.** Fúria: cada acerto soma um quarto do dano; com 100, `bool ARunasHeroi::AtivarFuria()` dá +30% de dano por 10 s e zera a barra. Testes: `Runas.Furia.Encher`, `Runas.Furia.SoCheia` (99 → falso), `Runas.Furia.Termina` (dano normal após 10 s).
+- [ ] **7.** Commit: `Adiciona golpes, impacto e fúria`
 
 ### Tarefa 6: Mira e câmera
 
