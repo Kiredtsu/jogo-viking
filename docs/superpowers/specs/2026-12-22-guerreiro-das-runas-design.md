@@ -204,6 +204,23 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 - Insetos de ambiente à parte: besouro, formiga, mariposa, vaga-lume, abelha.
 - Cachorros, gatos e a égua não podem ser caçados. Baleias não são caça: aparecem perto do barco.
 
+**Povos e criaturas fantásticas** (pedido: fadas, ogros, elfos, vampiros e outros; a versão nórdica é proposta)
+
+| Pedido | No jogo | Papel |
+|---|---|---|
+| Fadas | **Vættir**, espíritos pequenos de luz, pedra e musgo | Guiam a segredos, trocam favores, pregam peças em quem corta árvore à toa |
+| Elfos | **Álfar**, altos, calmos, de pele com brilho de gelo | Cidade escondida; ensinam magia de runas; nunca mentem, mas omitem |
+| Ogros | **Trolls**, enormes, com musgo e pedra no corpo | Alguns atacam, outros negociam; um deles cobra pedágio numa ponte e joga charadas |
+| Vampiros | **Os Sedentos**, nobres afogados que bebem calor, não sangue | Corte noturna elegante; missões de intriga; apagam fogueiras por onde passam |
+| Anões | **Dvergar**, ferreiros das minas | Forja, armaduras elementais, trabalho pesado bem pago |
+| Outros | **Huldra** (dama da floresta), **Nøkk** (músico dos rios), **Mara** (traz pesadelos) | Encontros raros, com solução por conversa ou luta |
+| Inimigos comuns | **Draugr** (etapa 1) | Mortos que guardam templos e ruínas |
+
+- Nenhum povo é só vilão: todos têm alguém para conversar, uma missão e um motivo.
+- Eles vivem escondidos. Moradores contam histórias, e só alguns acreditam.
+- Aparecem com a etapa 2 (Vættir, trolls), 3 (Dvergar, Álfar) e 4 (Sedentos, Huldra, Nøkk, Mara).
+- Na etapa 1, há um único sinal: uma luz de Vættir na mata, que some se o jogador correr até ela.
+
 **Sopro Parado** (pedido: habilidade de caça em câmera lenta que mostra o ponto fraco; nome e regras são proposta)
 - O guerreiro já se afogou, então sabe prender o fôlego: o som abafa como debaixo d'água, a cor esfria e o tempo cai a 25%.
 - Os pontos fracos aparecem acesos: coração, pulmão e cabeça nos animais; juntas e partes colhíveis nos monstros.
