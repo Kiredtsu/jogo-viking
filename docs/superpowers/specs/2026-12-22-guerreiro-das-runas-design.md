@@ -94,6 +94,8 @@ Pedido: o cavalo tem história e missão. O resto é proposta.
 | 7 | **O Rei sem Sepultura**, cavaleiro montado | Cemitério dos Navios | A sombra dele ao pôr do sol | Coração | O filho do jarl | Estábulo real; torneio |
 | 8 | **O Vaso**, seu próprio corpo vestido por ela | Fundo do mar | Os golpes que você menos usou | Nome | Ninguém | Define o final |
 
+**Hrimgar, referência visual:** `docs/referencias/colosso-1-hrimgar.png`. Cerca de 13 m, placas de cinza endurecida com brasa por dentro, barba de cinza, templo de madeira com telhado em camadas preso por correntes, martelo de pedra e ferro. Subir pelo braço quando o martelo prende é proposta. O acabamento final é realista.
+
 ### Matar ou selar
 Pedido: as duas opções existem, e a consequência é expansão, não castigo.
 
