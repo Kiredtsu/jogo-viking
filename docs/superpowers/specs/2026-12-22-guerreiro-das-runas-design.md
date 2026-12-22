@@ -673,6 +673,40 @@ Pedido: o jogador deve se sentir como o personagem. A lista é proposta, com o a
 - **O mundo lembra** o que o jogador fez; som posicional; momentos calmos sem missão.
 - **Modo Imersão** no menu: esconde toda a interface.
 
+### Movimento com impulso
+Pedido: impulso para correr e realismo ao correr, pular e esquivar. Números iniciais, a ajustar jogando.
+
+- **Correr:** o corpo inclina, empurra o chão e ganha velocidade em cerca de 0,7 s; não sai correndo do nada. Andar 1,8 m/s, trote 4 m/s, corrida 6,5 m/s.
+- **Parar e virar:** freia em cerca de 1 m; virada brusca finca o pé e joga o peso. Terreno muda o passo: lama, neve, ladeira, água rasa.
+- **Pular:** usa a velocidade que já tem: cerca de 2,5 m parado ou andando, até 5 m correndo. Dobra o joelho ao cair; queda acima de 4 m vira rolamento.
+- **Esquivar:** passo curto parado, mergulho ou rolamento correndo. A direção e o peso da armadura mudam o gesto.
+- **Realista sem ser lento:** o personagem reage em até 0,1 s. Esquiva, defesa e golpe interrompem a corrida e a freada a qualquer momento.
+
+### Aparar e contra-atacar
+Pedido: oportunidade de aparar os golpes. O aparar já existia; o resto detalha.
+
+- Apertar defender logo antes do golpe acertar (janela de 0,18 s). O inimigo mostra o golpe com o corpo e com som, sem texto na tela.
+- **Aparou:** pausa curta, faísca, som de metal, e o inimigo fica aberto por 0,9 s. Golpe leve vira contra-ataque com 50% a mais de dano; golpe forte derruba os menores.
+- Cada golpe de uma sequência pode ser aparado. Flechas também. Golpe com brilho vermelho não: é para esquivar.
+- Errar o tempo vira bloqueio comum. Apertar sem parar não funciona: apertar de novo em menos de 0,35 s só bloqueia.
+- Igual nas dificuldades Fácil e Normal.
+
+### Som perto e longe
+Pedido: dinâmica de som por distância.
+
+- Cada som tem alcance próprio: sussurro 4 m, conversa 12 m, grito 40 m, martelo do ferreiro 60 m, corneta 400 m.
+- Longe, o som perde os agudos e ganha eco. Parede e porta abafam; caverna, floresta e fiorde soam diferentes. O trovão chega depois do raio.
+- Com fone, dá para saber a direção e a altura do som. Legendas podem mostrar quem fala e de que lado (opção).
+- Chegando perto da feira, o jogador ouve primeiro o tambor, depois as vozes, depois as palavras.
+
+### Dar atenção a quem chama
+Pedido: quando um NPC chama ("fale comigo"), o personagem olha para ele.
+
+- NPC com algo a dizer chama com voz e gesto: "Ei, você!", "Afogado!". Nunca com o nome verdadeiro.
+- A até 6 m, o personagem vira os olhos, depois a cabeça e um pouco o ombro, por cerca de 2 s, e pode continuar andando. **A câmera não se mexe sozinha.**
+- Se o jogador conversa, os dois ficam de frente e se olham nos olhos. Se ignora, o NPC reage uma vez e desiste.
+- Prioridade do olhar: perigo, quem chama, Kári, lugar interessante. Em luta ou mirando, só o perigo.
+
 ### Boatos
 Pedido: cada colosso traz um reconhecimento, bom ou mau, mas ninguém da vila reconhece o herói; só correm boatos. Os detalhes são proposta.
 

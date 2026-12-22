@@ -237,6 +237,46 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 - [ ] **3.** Voo com curvas suaves, pouso no ombro esquerdo e em pontos altos, sombra e penas.
 - [ ] **4.** Commit: `Adiciona Kári`
 
+### Tarefa 8A: Impulso e contra-ataque
+
+Pedido novo do usuário. Vem aqui, separada, para funcionar mesmo que as tarefas 2, 4 e 5 já estejam prontas. Não refazer o que elas entregaram; só estender.
+
+**Arquivos:** criar `Regras/RunasMovimento.h/.cpp`, `Testes/RunasMovimentoTeste.cpp`; alterar `Regras/RunasRegras.h/.cpp`, `Personagem/RunasHeroi.h/.cpp`, `Testes/RunasRegrasTeste.cpp`
+
+**Interfaces, produz:**
+```cpp
+namespace RunasMovimento {
+  float Velocidade(float Atual, float Alvo, float Dt);        // cm/s, com impulso e freada
+  float DistanciaDoPulo(float VelocidadeHorizontal);          // cm
+  bool ViradaBrusca(float Velocidade, float AnguloGraus);
+}
+namespace RunasRegras {
+  bool PodeAparar(float DesdeUltimaDefesa);                   // falso antes de 0,35 s
+  float DanoDeContra(float Dano, float DesdeAparar);          // x1,5 até 0,9 s
+}
+```
+
+**Valores iniciais:** andar 180, trote 400, corrida 650 cm/s; 0 a 650 em 0,7 s; freada de 650 a 0 em 0,3 s; pulo 250 cm até 180 cm/s e 500 cm a 650 cm/s, linear entre os dois; virada brusca acima de 120° com 500 cm/s ou mais. Ajustar com o usuário jogando.
+
+- [ ] **1.** Escrever testes: `Runas.Movimento.Impulso` (de 0 com alvo 650: em 0,35 s fica abaixo de 650; em 0,7 s chega a 650, sem passar); `Runas.Movimento.Freada` (650 → 0 em 0,3 s, nunca negativo); `Runas.Movimento.QuadrosIguais` (0,7 s em passos de 1/30 e de 1/120 dá o mesmo valor, tolerância 5); `Runas.Movimento.Pulo` (0 → 250; 650 → 500); `Runas.Movimento.Virada` (600 e 150° → verdadeiro; 300 e 150° → falso); `Runas.Regras.ApararRepetido` (0,20 s → falso; 0,40 s → verdadeiro); `Runas.Regras.Contra` (20 de dano: 0,5 s → 30; 1,0 s → 20); `Runas.Heroi.EsquivaInterrompeFreada`.
+- [ ] **2.** `compilar.ps1; testar.ps1`. Esperado: não compila, funções ausentes.
+- [ ] **3.** Implementar as regras e ligar ao herói. Defender de novo em menos de 0,35 s bloqueia, mas não apara. Esquiva, defesa e golpe interrompem corrida e freada na hora.
+- [ ] **4.** Ligar animações: partida inclinada, freada, virada com o pé fincado, pulo parado e correndo, rolamento em queda acima de 4 m, esquiva parada e correndo. Contra-ataque leve e forte depois de aparar.
+- [ ] **5.** `compilar.ps1; testar.ps1`. Esperado: tudo passa, incluindo os testes antigos.
+- [ ] **6.** O usuário corre, pula, esquiva e apara na arena. Perguntar: o corpo tem peso? O comando responde na hora? Ajustar os números e anotar os finais neste plano.
+- [ ] **7.** Commit: `Adiciona impulso e contra-ataque`
+
+### Tarefa 8B: Som por distância
+
+**Arquivos:** criar `Content/Runas/Som/`
+
+Só o som da arena. As conversas e o olhar para NPCs entram no plano da vila (1B), porque a arena não tem moradores.
+
+- [ ] **1.** Criar atenuações: passo 15 m, golpe 40 m, rosnado do draugr 25 m, fogueira 12 m, corvo 60 m. Longe perde agudos; atrás de parede abafa.
+- [ ] **2.** Ligar som espacial para fone, com opção de desligar.
+- [ ] **3.** Testar na arena de olhos fechados: o usuário aponta de que lado vem o draugr, perto e longe, 5 vezes. Esperado: acertar 4 ou mais.
+- [ ] **4.** Commit: `Adiciona som por distância`
+
 ### Tarefa 9: Tela, morte e teste da parte 1A
 
 **Arquivos:** criar `Interface/RunasHUD.h/.cpp`, `Content/Runas/Interface/`, `Testes/RunasHUDTeste.cpp`
