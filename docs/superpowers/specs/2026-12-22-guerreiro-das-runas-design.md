@@ -66,9 +66,22 @@ Pedido: a água continua como voz misteriosa; o corvo é um amigo antigo de guer
 - **Finais:** em O Vaso, só ele percebe que não é mais você. Em O Nono Selo, fica de guarda. Em A Maré, luta ao seu lado.
 
 **Forma humana de Kári** (pedido: transformação animada, aparência humana com sequelas de guerra, nada bizarro ou medonho; detalhes são proposta)
-- Homem de uns 45 anos, digno e cansado. Falta o braço esquerdo, o da asa quebrada; manca de leve; cicatriz do queixo à orelha; penas pretas no cabelo e na gola do manto.
+- Homem de uns 45 anos, digno e cansado. Falta o braço esquerdo, o da asa quebrada; manca de leve; cicatriz do queixo à orelha; tala de madeira na perna esquerda; cicatrizes no peito e no braço; penas pretas no cabelo e na gola.
 - Referência: `docs/referencias/kari.png` (corvo e homem; forma e cores, acabamento final realista).
 - **Mesma ferida nas duas formas:** sem o braço esquerdo como homem, penas faltando na asa esquerda como corvo. **Argola de bronze** (proposta) no braço direito do homem e na perna direita do corvo, para o jogador ligar os dois antes da revelação.
+- **Tatuagem da tripulação:** o mesmo navio no peito de Kári e de Halvard (proposta).
+- **Roupas de Kári** (pedido: começa em trapos, com opções para trocar depois; a lista é proposta). Halvard também começa em trapos.
+
+  | Roupa | Como se consegue |
+  |---|---|
+  | Trapos | Início; sequelas à mostra |
+  | Roupa da Vila | Amizade com Skarnvik |
+  | Manto de Penas | Confiança alta de Kári |
+  | Veterano de Guerra | Missão da antiga tripulação |
+  | Marinheiro | Campanha do mar |
+
+  - Troca na casa ou no acampamento. Só aparência, sem mudar força. As sequelas continuam em todas.
+  - Cada roupa muda um detalhe no corvo (fita, pena clara, colar), para o jogador ver a escolha também quando ele voa.
 - Transformação de cerca de 3 s: ele pousa, as penas giram com cinza e brasa, a silhueta cresce e ele sai andando. Sem ossos quebrando nem pele rasgando. Versão de 1 s em combate.
 - Só longe da água e por pouco tempo. Primeira vez em cutscene, na primeira noite de acampamento; na etapa 1, só ali e junto ao fogo.
 - Com a confiança: luta ao lado por 15 s com uma machadinha, faz golpes em dupla e abre portas que pedem duas pessoas.
