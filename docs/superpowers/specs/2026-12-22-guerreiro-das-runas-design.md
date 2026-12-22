@@ -121,6 +121,20 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 - Fiel ao desenho: elmo de máscara com dois chifres, ombreira de placa rasgada no ombro direito e pele no esquerdo, túnica rasgada sem mangas, abdômen exposto com runas, cinto de medalhões, saia de tecido em camadas, braçadeiras de placa afiada, perneiras trançadas com pele, contas e medalhão pendurados.
 - **Sem capa.**
 - Referências: `docs/referencias/halvard-desenho-original.png` (manda em caso de dúvida) e `docs/referencias/halvard.png` (volume, costas e cores). O modelo antigo não é reaproveitado; as tiras em X no peito saem.
+- **Cabelo** (pedido): castanho escuro, longo, com tranças gastas.
+- **Corpo** (pedido): porte médio, mas começa extremamente desnutrido. Evolução proposta:
+
+| Momento | Aparência | Movimento |
+|---|---|---|
+| Início | Costelas, clavículas e coluna marcadas; pele pálida; roupa larga, cinto no último furo | Respira pesado, apoia-se na âncora parado, arrasta a arma |
+| Colossos 1 e 2 | Menos pálido, braços ganham forma | Postura mais firme |
+| Colossos 3 a 5 | Magro e definido, como no desenho | Ergue a arma com facilidade |
+| Colossos 6 a 8 | Porte médio, saudável, cicatrizes | Passo seguro, ombros abertos |
+
+  - Muda só a aparência e a animação; força, vida e resposta aos comandos nunca parecem punição.
+  - Comer bem e descansar melhora cor e postura entre os colossos. Moradores comentam e oferecem comida.
+  - Um só modelo com formas mescláveis; as 120 peças de armadura precisam acompanhar do mais magro ao médio.
+- **Rosto** (pedido): escondido até o final. Todo elmo cobre o rosto; no banho, sono e cutscenes a câmera, a sombra ou o cabelo o escondem. É mostrado pela primeira vez quando Kári diz o nome inteiro. Depois do final, o jogador pode esconder o elmo.
 - As partes vazias aparecem como água escura com runas; cada boss vencido devolve pele visível (morto) ou runa acesa (selado).
 - Movimento: motion matching (partidas, freadas, giros, encostas), IK de pés, tecido e contas com física.
 - **Classes** no início: **Guerreiro** (peso, aparar, fúria) ou **Mago das runas** (distância, mana, desenhar runas em sequência). Mesma história, falas e reações próprias.
