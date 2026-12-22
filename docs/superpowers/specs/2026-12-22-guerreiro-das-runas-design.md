@@ -490,9 +490,26 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 
 **Entrega:** nadar e mergulho raso na etapa 1; barco, pets e capítulos 1 a 4 na etapa 2; capítulos 5 a 8 na etapa 3, para a guerra vir depois da serpente Jorunn.
 
+**Easter eggs** (aprovado). Homenagens sempre indiretas: sem nome, personagem, música ou marca de outros jogos.
+
+| Onde | O que acontece | Etapa |
+|---|---|---|
+| Praia ou floresta fria | Machado congelado preso em uma árvore; ninguém tira. Kári tenta e culpa a árvore | 1 |
+| Skarnvik | Bater muito em uma galinha: Kári toma o lado dela e fica um dia sem falar | 1 |
+| Caverna perto de Skarnvik | O primeiro desenho do herói, feito pelo usuário, como pintura antiga na parede (`docs/referencias/halvard-desenho-original.png`) | 1 |
+| Mesa da taverna | Jogo de tabuleiro que imita o primeiro protótipo | 1 |
+| Penhasco alto | Monte de feno embaixo; pular nele funciona uma vez só | 2 |
+| Mirante ao pôr do sol | Caçador com tosse, sozinho; sentar ao lado dele, em silêncio | 2 |
+| Ao pousar da metamorfose | Raramente, Halvard volta com uma pena no nariz | 3 |
+| Templo no céu | Jardim com cavalo de pedra e frutas brancas | 3 |
+| Arena vazia | Uma flecha no chão que volta para o lugar | 4 |
+| Bem escondida | Pedra de runas com a assinatura do criador; **texto a definir pelo usuário** | 1 |
+
+- **Easter eggs secretos** (pedido: o usuário quer descobrir jogando): em `docs/segredos/NAO-ABRIR-spoilers.md`, com a mesma regra do segredo dos povos. Só citar pelos códigos (S1, S2...) e nunca contar o conteúdo.
+
 **Segredo dos povos** (pedido: a relação entre os povos deve ser surpresa, descoberta só jogando)
 - Regra para agentes: o usuário **não quer saber** o conteúdo. Não contar em conversa, resumo, pergunta, título de tarefa nem mensagem de commit. Dizer apenas "segredo dos povos: pronto" ou "com problema".
-- Criar no plano da etapa 3, em `docs/segredos/NAO-ABRIR-spoilers.md`, com aviso no topo.
+- Escrever no plano da etapa 3, em uma seção própria de `docs/segredos/NAO-ABRIR-spoilers.md`, que já existe com os easter eggs secretos.
 - Precisa: ligar pelo menos quatro povos, ter pistas espalhadas desde a etapa 2, mudar o que o jogador pensava de alguém, ter mais de uma solução e não tirar nenhuma recompensa já ganha.
 - Outro agente testa essa parte. Ao usuário, pedir só opinião depois de jogar.
 
