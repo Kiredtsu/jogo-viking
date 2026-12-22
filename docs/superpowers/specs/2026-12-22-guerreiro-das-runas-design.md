@@ -4,7 +4,7 @@ Status: **aprovado em 22/12/2026**. "Pedido" marca o que foi pedido; "Proposta" 
 
 ## 1. Intenção
 
-Pedido: RPG de ação nórdico, sombrio, em mundo aberto, em Unreal Engine 5, só para PC (teclado/mouse e controle). Combate com peso inspirado em God of War; variedade de combate, movimento, interação e exploração inspirada em Crimson Desert; bosses colossais com ponto fraco; escolhas com consequência; cutscenes cinematográficas; efeitos exagerados com movimento suave.
+Pedido: RPG de ação nórdico, de história sombria em um mundo natural e bonito, em mundo aberto, em Unreal Engine 5, só para PC (teclado/mouse e controle). Combate com peso inspirado em God of War; variedade de combate, movimento, interação e exploração inspirada em Crimson Desert; bosses colossais com ponto fraco; escolhas com consequência; cutscenes cinematográficas; efeitos exagerados com movimento suave.
 
 Pedido: o sombrio fica na história, nos templos e na natureza. As vilas são normais, vivas e movimentadas, e nunca pagam o preço das escolhas do jogador.
 
@@ -310,6 +310,19 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 - Sentar perto do fogo sem fazer nada também é uma opção: Kári conta histórias da guerra, e perto da água a voz canta.
 - Visitas ao acaso: viajante, músico, caçador, Orm perdido, lobo rondando, ladrão.
 - Melhora com peles e materiais: tenda maior, defumador, estandarte, segundo leito.
+
+### Direção visual
+Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho**. Detalhes são proposta.
+
+- Referência: natureza real da Noruega e da Islândia. Fiordes, prados floridos, bosques de bétula, cachoeiras, praias de areia preta, montanhas nevadas.
+- Dias claros são o normal. Céu azul, sol entre nuvens, noites com lua, estrelas e aurora. Chuva e tempestade são acontecimentos, não o padrão.
+- Cores naturais, contraste moderado, sombra sempre legível. Nada de filtro cinza permanente.
+- Quatro estações por região e altitude: prado verde, outono dourado, costa ventosa, neve no alto.
+- Magia como elemento real: gelo, água, faísca, brasa, vento, luz. Runas parecem gravadas e acesas de dentro.
+- Efeitos exagerados só em golpes fortes, bosses e tempestades, sempre com física crível.
+- O sombrio fica em momentos: templos, fundo do mar, algumas cenas da história. O contraste com o mundo claro dá força a eles.
+- Colossos parecem parte da natureza: rocha, musgo, raiz, gelo, pássaros pousados.
+- Menus limpos, de madeira, couro e metal, com leitura fácil.
 
 ## 7. Interface
 
