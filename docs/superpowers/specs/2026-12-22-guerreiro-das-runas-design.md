@@ -37,7 +37,7 @@ Escolhida: mistura das três ideias. Cada boss devolve uma parte do corpo, ajuda
 - Filho de um construtor de barcos de Skarnvik. Aprendeu a entalhar runas em cascos para proteger quem saía ao mar; daí o título "Guerreiro das Runas".
 - Não queria a guerra. Foi porque os amigos foram, e prometeu às famílias trazer todos de volta. Virou capitão de 12 homens e mulheres, com Kári como braço direito.
 - Na última noite, a nau quebrou na tempestade. A voz da água ofereceu salvar a tripulação. Ele jurou. Ela afogou todos.
-- Acorda dez anos depois. Em Skarnvik quase ninguém o reconhece por causa do elmo; os mais velhos acham a voz familiar.
+- Acorda dez anos depois. Em Skarnvik quase todos o acham só parecido com alguém; magro e pálido, poucos o reconhecem de verdade.
 - Personalidade: fala pouco, humor seco, gentil com crianças e animais, teimoso, carrega culpa por algo que não fez.
 - Arco: começa querendo o corpo de volta, passa a querer a verdade, termina escolhendo quem vai ser.
 - **Nome: Halvard** (escolhido pelo usuário). No começo a vila o chama de "Afogado". O nome volta em pedaços e só é dito inteiro no fim.
@@ -126,15 +126,22 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 
 | Momento | Aparência | Movimento |
 |---|---|---|
-| Início | Costelas, clavículas e coluna marcadas; pele pálida; roupa larga, cinto no último furo | Respira pesado, apoia-se na âncora parado, arrasta a arma |
-| Colossos 1 e 2 | Menos pálido, braços ganham forma | Postura mais firme |
-| Colossos 3 a 5 | Magro e definido, como no desenho | Ergue a arma com facilidade |
+| Início | Costelas, clavículas e coluna marcadas; pele pálida; roupa larga, cinto no último furo | Anda normal, sem se apoiar; só a respiração é mais pesada |
+| Colossos 1 e 2 | Menos pálido, braços ganham forma | Anda normal; respiração tranquila |
+| Colossos 3 a 5 | Magro e definido, como no desenho | Golpes com mais impacto visual |
 | Colossos 6 a 8 | Porte médio, saudável, cicatrizes | Passo seguro, ombros abertos |
 
   - Muda só a aparência e a animação; força, vida e resposta aos comandos nunca parecem punição.
   - Comer bem e descansar melhora cor e postura entre os colossos. Moradores comentam e oferecem comida.
   - Um só modelo com formas mescláveis; as 120 peças de armadura precisam acompanhar do mais magro ao médio.
-- **Rosto** (pedido): escondido até o final. Todo elmo cobre o rosto; no banho, sono e cutscenes a câmera, a sombra ou o cabelo o escondem. É mostrado pela primeira vez quando Kári diz o nome inteiro. Depois do final, o jogador pode esconder o elmo.
+- **Rosto** (pedido): **visível desde o início**, porque alguém pode se lembrar dele. Elmo é opcional e pode ser escondido no menu. Sugestão: cerca de 38 anos, barba castanha curta, olhos cinza-azulados, olhar cansado e gentil.
+  - **Ser reconhecido** (proposta): cerca de 8 pessoas no mundo reagem ao rosto sem elmo. Uma viúva para no meio da feira; um velho o abraça por engano; um rival fica pálido; uma criança viu o rosto em um entalhe. Cada encontro abre uma lembrança ou missão. De elmo, a cena espera outra ocasião.
+  - Quem tenta dizer o nome não consegue: o som falha como dentro d'água. Rán-Mor o guardou. Assim o segredo continua até o final.
+- **Tatuagens** (pedido: vikings, nórdicas). Traço preto gasto, com runas, nós, serpentes, lobos, corvos e navios.
+  - Início: antebraço esquerdo com o guerreiro e o círculo rúnico do desenho do usuário; peito com o navio da tripulação; costas com a árvore; pescoço e mãos com runas.
+  - Cada colosso acrescenta uma, contada em uma cena curta. Matar deixa traço escuro; selar deixa traço que acende.
+  - Tatuadora em Skarnvik: escolher lugar, desenho e desgaste. Só aparência.
+  - Conferir cada símbolo e não usar os apropriados por grupos de ódio.
 - As partes vazias aparecem como água escura com runas; cada boss vencido devolve pele visível (morto) ou runa acesa (selado).
 - Movimento: motion matching (partidas, freadas, giros, encostas), IK de pés, tecido e contas com física.
 - **Classes** no início: **Guerreiro** (peso, aparar, fúria) ou **Mago das runas** (distância, mana, desenhar runas em sequência). Mesma história, falas e reações próprias.
@@ -203,7 +210,20 @@ Todas as teclas podem ser remapeadas.
   - Longe de casa: acampamento com fogueira e pedras rúnicas despertas também permitem descansar e salvar; não dá para salvar em combate.
 - **Mercante:** Orm Dente-Podre, só à noite, em becos. Compra partes de monstros e remédios. Paga bem e nunca explica para quem revende.
 - **Facções:** Jarlado (ordem), Guilda dos Caçadores (ofício), Filhos da Maré (culto a Rán-Mor). Reputação muda preços, falas, acessos e quem ataca você.
-- **Armaduras:** 24 estilos × 5 partes (cabeça, tronco, braços, cintura, pernas) = 120 peças, definidas por tabela de dados. Oito estilos têm elemento no ataque: gelo, fogo, raio, veneno, água, sangue, luz, sombra.
+- **Armaduras:** 24 estilos × 5 partes (cabeça, tronco, braços, cintura, pernas) = 120 peças, que podem ser misturadas. Definidas por tabela de dados.
+
+  | Peso | Estilos |
+  |---|---|
+  | Leve | Trapos do Afogado (inicial), Caçador, Pescador, Corvo, Raposa Branca, Vættir, Andarilho, Sedentos |
+  | Média | Guarda de Skarnvik, Lobo, Velas Negras, Capitão (a antiga dele), Álfar, Huldra, Javali Cicatriz, Escama de Jorunn |
+  | Pesada | Dvergar, Troll, Urso, Jarl, Cinza de Hrimgar, Forja Viva, Rei sem Sepultura, Galhada de Skadvarg |
+
+  - **Com elemento no ataque (8):** Escama de Jorunn (água), Galhada de Skadvarg (gelo), Forja Viva (fogo), Dvergar (raio), Huldra (veneno), Sedentos (sangue), Vættir (luz), Rei sem Sepultura (sombra). Efeito cresce com 2, 4 e 5 peças do estilo.
+  - **Peso:** leve esquiva mais longe; média equilibra; pesada resiste a ser interrompida. Nenhum é o melhor.
+  - **Aprimorar**, 5 níveis por peça: 1 a 3 no ferreiro com couro, metal e moeda; 4 com parte de monstro; 5 com relíquia de colosso. Cada nível muda o visual.
+  - **Alterar:** até 3 runas por peça (defesa, fôlego, elemento, sorte), reforço (pele contra frio, placa contra corte), tintura, desgaste, peles e enfeites.
+  - Aprimoramento pode ser transferido para outra peça do mesmo tipo; nada é perdido ao trocar de estilo.
+  - Peças quebram visualmente em lutas longas e se consertam no acampamento, sem perder o item.
 - **Poções:** base + parte de monstro + erva; misturas erradas têm efeito real.
 
 ### Colheita, cozinha, alquimia e acampamento
