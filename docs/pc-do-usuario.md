@@ -7,7 +7,8 @@
 | Memória | 16 GB (**ponto mais apertado**) |
 | Vídeo | NVIDIA RTX 5060 Laptop, 8 GB; mais Intel UHD integrada |
 | Disco | 954 GB, cerca de 322 GB livres em 22/12/2026 |
-| Unreal, Visual Studio | A conferir na tarefa 1 |
+| Unreal | 5.9.0 |
+| Visual Studio | Community 2026; conferir na tarefa 1 se o compilador é aceito pela 5.9 |
 
 ## Regras de trabalho
 

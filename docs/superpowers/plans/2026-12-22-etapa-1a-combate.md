@@ -6,7 +6,7 @@
 
 **Arquitetura:** as regras de luta são funções C++ puras, testadas sem abrir uma fase. O personagem, os inimigos e o corvo usam essas regras. Vida, vigor e fúria ficam no Gameplay Ability System; animação, efeitos e montagem ficam em Blueprints e dados.
 
-**Tecnologia:** Unreal Engine 5.8, C++, Gameplay Ability System, Enhanced Input, Motion Matching, StateTree, Niagara, UMG.
+**Tecnologia:** Unreal Engine 5.9, C++, Gameplay Ability System, Enhanced Input, Motion Matching, StateTree, Niagara, UMG.
 
 **Design:** `docs/superpowers/specs/2026-12-22-guerreiro-das-runas-design.md`
 
@@ -26,7 +26,7 @@ A etapa 1 tem sistemas independentes demais para um plano só. Cada parte abaixo
 ## Restrições globais
 
 - Só PC: teclado/mouse e controle. Nada de toque ou celular.
-- Unreal 5.8. Em outra versão, parar e avisar o usuário antes de continuar.
+- Unreal 5.9 (instalada: 5.9.0). Em outra versão, parar e avisar o usuário antes de continuar.
 - Conteúdo do Fab não vai para o GitHub: fica em `Content/Externo/` (ignorado) e listado em `docs/creditos.md` com link, licença e versão.
 - Binários próprios (`.uasset`, `.umap`) usam Git LFS.
 - Textos do jogo em português do Brasil, por String Table, nunca fixos no código.
@@ -72,7 +72,7 @@ Ferramentas/compilar.ps1, testar.ps1
 - Modificar: `GuerreiroDasRunas.uproject`, `Source/GuerreiroDasRunas/GuerreiroDasRunas.Build.cs`
 
 **Interfaces:**
-- Produz: `compilar.ps1` e `testar.ps1 [-Filtro Runas]`, ambos com saída 0 só em sucesso. Usam `$env:UE_ROOT`, com padrão `C:\Program Files\Epic Games\UE_5.8`.
+- Produz: `compilar.ps1` e `testar.ps1 [-Filtro Runas]`, ambos com saída 0 só em sucesso. Usam `$env:UE_ROOT`, com padrão `C:\Program Files\Epic Games\UE_5.9`.
 
 - [ ] **1.** Conferir versão da Unreal, placa de vídeo, memória e disco livre; completar `docs/pc-do-usuario.md` e seguir as regras dele, sem nome de usuário nem caminhos pessoais.
 - [ ] **2.** Colocar o projeto C++ Third Person na raiz do repositório, sem `Binaries`, `Intermediate`, `Saved` e `DerivedDataCache`. Copiar; não apagar o original.
@@ -81,7 +81,7 @@ Ferramentas/compilar.ps1, testar.ps1
 - [ ] **5.** Escrever o teste `Runas.Base.Projeto`: `TestTrue(TEXT("GAS ativo"), FModuleManager::Get().IsModuleLoaded(TEXT("GameplayAbilities")));`
 - [ ] **6.** `compilar.ps1` chama `Build.bat GuerreiroDasRunasEditor Win64 Development -Project=<uproject> -WaitMutex`. `testar.ps1` chama `UnrealEditor-Cmd.exe <uproject> -ExecCmds="Automation RunTests <Filtro>; Quit" -unattended -nullrhi -nosplash -ReportExportPath=Saved/Testes`, lê `index.json` e falha se houver erro **ou se zero testes rodaram**.
 - [ ] **7.** Rodar os dois. Esperado: compila; 1 teste passa. Rodar `testar.ps1 -Filtro NaoExiste`; esperado: falha.
-- [ ] **8.** Ligar o início automático do MCP, abrir o editor, executar `ModelContextProtocol.GenerateClientConfig ClaudeCode`, reiniciar a sessão e chamar `list_toolsets`. Esperado: lista não vazia.
+- [ ] **8.** No 5.9 o MCP pode já iniciar com o editor e vir com as ferramentas ativas: conferir as notas da versão antes de mudar configurações. Abrir o editor, executar `ModelContextProtocol.GenerateClientConfig ClaudeCode`, reiniciar a sessão e chamar `list_toolsets`. Esperado: lista não vazia.
 - [ ] **9.** Commit: `Cria projeto Unreal com testes e conexão`
 
 ### Tarefa 2: Regras de dano, defesa e vigor
@@ -165,7 +165,7 @@ struct FRunasCombo {
 - Consome: `FRunasCombo`, `URunasAtributos`.
 - Produz: `ARunasHeroi : ACharacter, IAbilitySystemInterface` com `void ReceberComando(ERunasComando)`, `bool TentarEsquiva(FVector2D Direcao)`, `void DefinirBloqueio(bool)`, `FRunasEstadoDefesa EstadoDefesa(const FVector& Origem) const`, `URunasAtributos* Atributos() const`, `void AoMudarConexaoDoControle(bool bConectado)`.
 
-- [ ] **1.** Pedir ao usuário que baixe o **Game Animation Sample** pela conta Epic dele. Migrar para `Content/Externo/` só locomoção, bancos de Motion Matching e dependências. Registrar em `docs/creditos.md`.
+- [ ] **1.** Pedir ao usuário que baixe o **Game Animation Sample** pela conta Epic dele. Se o Fab só oferecer 5.8, criar em pasta separada, trocar o `.uproject` para 5.9, abrir uma vez e só então migrar. Migrar para `Content/Externo/` só locomoção, bancos de Motion Matching e dependências. Registrar em `docs/creditos.md`.
 - [ ] **2.** Escrever testes: `Runas.Heroi.EsquivaSemVigor` (vigor 10 → falso, continua 10); `Runas.Heroi.EsquivaCancelaGolpe`; `Runas.Heroi.CorrerSeparadoDeEsquivar` (Espaço solto em 0,15 s esquiva; segurado 0,25 s corre, sem esquivar); `Runas.Heroi.ControleDesconectado` (jogo pausado).
 - [ ] **3.** Implementar. Entrada com dois `InputMappingContext` (`IMC_Teclado`, `IMC_Controle`) seguindo a tabela **Controles** do design, incluindo Shift + botão esquerdo para forte e F / direcional para cima para o corvo.
 - [ ] **4.** Montar o herói provisório com o manequim e a locomoção migrada: partida, freada, giro, corrida e IK nos pés.

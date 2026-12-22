@@ -386,7 +386,7 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 
 ## 10. Técnica (decisões de Claude)
 
-- Unreal 5.8 se for a versão instalada, por causa do servidor MCP oficial. Outra versão exige rever a conexão.
+- Unreal 5.9 (instalada: 5.9.0), com o servidor MCP oficial, ainda experimental.
 - C++ para sistemas (combate, atributos, missões, gravação, reputação); Blueprints para montagem; tabelas de dados para armas, armaduras, itens e missões.
 - Gameplay Ability System para golpes, elementos e atributos; Enhanced Input; StateTree para IA; Niagara para efeitos; PCG para vegetação.
 - Base de animação: Game Animation Sample, gratuito da Epic. Golpes de arma precisam de outra fonte; escolher antes de produzir o combate.
