@@ -135,13 +135,14 @@ Pedido: o cavalo tem história e missão. O resto é proposta.
 
 | | Fácil | Normal (é a difícil) |
 |---|---|---|
-| Dicas | Kári comenta o truque; ponto fraco brilha quando exposto | Nenhuma; só observar |
-| Dano do colosso | Cai em 5 ou 6 golpes | Cai em 2 ou 3 golpes |
-| Tempo do golpe final | Mais longo | Curto |
-| Aviso dos ataques | Mais longo | Padrão |
+| Luta | **Igual**: Halvard aguenta 2 ou 3 golpes; mesmos avisos e mesmo tempo para o golpe final | **Igual** |
+| Kári | Faz **piadas** e ajuda: distrai, explica o truque | **Elogia** e ajuda: distrai, sem contar o truque |
+| Ponto fraco | Brilha quando exposto | Sem brilho; só observando |
 
-- Texto no menu: "Normal. (É difícil. Kári avisou.)" O truque e o espetáculo são iguais nas duas.
-- No Normal, depois de várias derrotas, Kári oferece ajuda uma vez; recusar é respeitado.
+- Pedido do usuário: a vantagem na luta é a mesma nas duas; só mudam as dicas e o jeito de Kári.
+- Piadas são carinhosas, nunca humilham, e param nos momentos tristes. Elogios reagem ao que o jogador fez (aparar, esquivar no último instante, voltar depois de perder).
+- Frases variadas, sem repetir a mesma na mesma luta. Perto da água, Kári continua calado e ajuda só com gestos e voo.
+- Texto no menu: "Normal. (É difícil. Kári avisou.)"
 
 ### Matar ou selar
 Pedido: as duas opções existem, e a consequência é expansão, não castigo.
