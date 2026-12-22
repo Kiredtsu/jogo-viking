@@ -458,7 +458,7 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 | Capítulo | Missão | O que acontece |
 |---|---|---|
 | 1 | **Madeira Molhada** | Mergulhar no naufrágio, recuperar a quilha, refazer o barco |
-| 2 | **Gente sem Porto** | Reunir a tripulação: timoneira cega que navega pelo som, carpinteiro medroso, cozinheira ex-pirata, menino clandestino |
+| 2 | **Gente sem Porto** | Reunir a tripulação: timoneira cega que navega pelo som, carpinteiro medroso, cozinheira ex-pirata, **Nandinho**, o menino clandestino (nome escolhido pelo usuário) |
 | 3 | **Ilha do Sino** | Um sino toca no fundo do mar; cidade afundada, primeira missão grande submersa |
 | 4 | **O Susto** | Noite calma, mar parado. As gaivotas somem. Algo passa por baixo do barco e leva só a lanterna. Sem luta |
 | 5 | **Ilha dos Relógios de Sal** | Náufragos que juram ter chegado ontem |
