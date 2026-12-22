@@ -527,12 +527,18 @@ Ideia do usuário, aprovada.
 
 | Templo | Desafio | Recompensa |
 |---|---|---|
-| Templo do Vento | Saltar entre pedras móveis e girar moinhos | **Asas de penas** (planar) |
+| Templo do Vento | Saltar entre pedras móveis e girar moinhos | **Asas de penas** (planar), na primeira fusão com Kári |
 | Templo Virado | De cabeça para baixo: anda-se pelo teto | Runa rara |
 | Templo da Tempestade | Guiar raios até as portas com a âncora | Peça da armadura Dvergar (raio) |
 | Mirante Cego | Chefe: Hrafnkell, a torre de corvos | Memórias de Halvard |
 
-- **Asas de penas** (aprovado: no mundo todo): planar por pouco tempo, gastando fôlego. Segurar o botão de pular no ar abre; soltar fecha. São penas de Kári feitas de luz, que aparecem só ao planar; a regra de não ter capa continua. Correntes de vento fazem subir. Não abrem em interiores baixos nem durante golpes.
+- **Asas de penas** (aprovado: no mundo todo): planar por pouco tempo, gastando fôlego. Segurar o botão de pular no ar abre; soltar fecha. As asas são o próprio Kári, fundido com Halvard (ver abaixo); só existem durante o voo, e a regra de não ter capa continua. Correntes de vento fazem subir. Não abrem em interiores baixos nem durante golpes.
+- **Fusão com Kári** (ideia do usuário, aprovada):
+  - Kári mergulha atrás de Halvard, se desfaz em penas pretas e elas formam duas asas de corvo nos braços e nas costas. Ao pousar, soltam-se, giram e viram Kári de novo. Entrada e saída rápidas (cerca de 0,4 s), sem tirar o controle do jogador.
+  - A asa esquerda tem penas faltando, como a dele. As runas acendem e os olhos de Halvard ficam castanhos. Os dois conversam por dentro; perto do mar, silêncio.
+  - Enquanto fundidos, Kári não marca, não distrai e não assume a forma humana. Se estiver longe ou desligado nas opções, ele vem mesmo assim: planar nunca falha por causa dele.
+  - **Primeira fusão:** cutscene no Templo do Vento, depois do colosso 3. O chão desaba e Kári precisa confiar nele.
+  - **Sem transformação de luta** (decisão do usuário: já há muitos ataques). Com confiança alta, só o golpe de queda que já existe ganha as asas abertas.
 - **Queda:** Kári segura Halvard e o devolve à última pedra segura, com pequena perda de vida.
 - **Entrega** (aprovado): o **Templo do Vento** abre logo depois do **colosso 3**, com as asas; os outros vêm mais tarde e o Mirante Cego é o do colosso 6. Desde o começo, os templos são vistos ao longe. O mundo precisa estar pronto para ser visto do alto e para o jogador chegar planando a lugares novos.
 
