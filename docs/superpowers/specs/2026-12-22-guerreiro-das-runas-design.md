@@ -503,7 +503,7 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 | Ao pousar da metamorfose | Raramente, Halvard volta com uma pena no nariz | 3 |
 | Templo no céu | Jardim com cavalo de pedra e frutas brancas | 3 |
 | Arena vazia | Uma flecha no chão que volta para o lugar | 4 |
-| Bem escondida | Pedra de runas com a assinatura do criador; **texto a definir pelo usuário** | 1 |
+| Bem escondida | Pedra de runas com o nome do criador, **Kiredtsu** (escolhido pelo usuário), entalhado em runas: ᚲᛁᚱᛖᛞᛏᛊᚢ. Ao chegar perto, as runas acendem e a legenda mostra "Kiredtsu" | 1 |
 
 - **Easter eggs secretos** (pedido: o usuário quer descobrir jogando): em `docs/segredos/NAO-ABRIR-spoilers.md`, com a mesma regra do segredo dos povos. Só citar pelos códigos (S1, S2...) e nunca contar o conteúdo.
 
