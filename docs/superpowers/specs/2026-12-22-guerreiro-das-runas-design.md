@@ -221,7 +221,7 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 - Aparecem com a etapa 2 (Vættir, trolls), 3 (Dvergar, Álfar) e 4 (Sedentos, Huldra, Nøkk, Mara).
 - Na etapa 1, há um único sinal: uma luz de Vættir na mata, que some se o jogador correr até ela.
 
-**Regiões e recompensas de vila** (pedido: criaturas com região própria e missões secundárias; cada vila recompensa com espaço, item, moeda ou moradia. A tabela é sugestão, aberta a mudança)
+**Regiões e recompensas de vila** (pedido: criaturas com região própria e missões secundárias; cada vila recompensa com espaço, item, moeda ou moradia. Tabela aprovada pelo usuário)
 
 | Região | Quem vive lá | Missão secundária | Moradia | Recompensa única |
 |---|---|---|---|---|
@@ -238,6 +238,12 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 - Toda moradia permite dormir, salvar, trocar de roupa e viajar; o baú é o mesmo em todas. Aluguel de quartos rende moedas.
 - Recompensa nunca se perde, e nenhuma missão trava outra região.
 - Etapa 1 entrega só Skarnvik, até o nível 3.
+
+**Segredo dos povos** (pedido: a relação entre os povos deve ser surpresa, descoberta só jogando)
+- Regra para agentes: o usuário **não quer saber** o conteúdo. Não contar em conversa, resumo, pergunta, título de tarefa nem mensagem de commit. Dizer apenas "segredo dos povos: pronto" ou "com problema".
+- Criar no plano da etapa 3, em `docs/segredos/NAO-ABRIR-spoilers.md`, com aviso no topo.
+- Precisa: ligar pelo menos quatro povos, ter pistas espalhadas desde a etapa 2, mudar o que o jogador pensava de alguém, ter mais de uma solução e não tirar nenhuma recompensa já ganha.
+- Outro agente testa essa parte. Ao usuário, pedir só opinião depois de jogar.
 
 **Sopro Parado** (pedido: habilidade de caça em câmera lenta que mostra o ponto fraco; nome e regras são proposta)
 - O guerreiro já se afogou, então sabe prender o fôlego: o som abafa como debaixo d'água, a cor esfria e o tempo cai a 25%.
