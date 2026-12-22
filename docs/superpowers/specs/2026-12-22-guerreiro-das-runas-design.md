@@ -28,7 +28,7 @@ Escolhida: mistura das três ideias. Cada boss devolve uma parte do corpo, ajuda
 
 ### Prólogo: "Afogado"
 1. Tela preta, água. Uma voz de mulher sussurra: *"Você ainda está quente. Que desperdício."*
-2. O guerreiro acorda no fundo de um fiorde. O corpo está pálido e magro, e a mão direita é só água escura e runas (proposta; substitui a ideia antiga de não haver corpo, que não combina com o rosto visível). Ele não lembra o próprio nome.
+2. O guerreiro acorda no fundo de um fiorde. O corpo está pálido e magro, e a mão direita é só água escura e runas (aprovado; substitui a ideia antiga de não haver corpo, que não combina com o rosto visível). Ele não lembra o próprio nome.
 3. A voz oferece um trato: *"Oito me roubaram. Oito têm pedaços de você. Vá buscar, e eu costuro você de volta."*
 4. Ele anda no fundo do mar entre barcos afundados (tutorial de movimento) e sai na praia de areia preta sob tempestade (tutorial de combate). Um corvo com argola de bronze o espera e não fala nada, porque a água escuta. Só longe do mar ele diz a primeira frase (proposta): *"Dez anos. Você demorou."*
 5. Chega a Skarnvik em dia de feira: gente, música, cheiro de peixe e pão. Depois do silêncio do mar, é o primeiro lugar quente do jogo. A chegada é do alto de um morro florido, com a vila, o fiorde e as montanhas à vista.
@@ -187,7 +187,7 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 - Pausar, pular e rever no menu; legendas sempre disponíveis.
 - **Prólogo gravado como filme** (aprovado): as cenas principais do prólogo são renderizadas antes, em qualidade máxima (Movie Render Queue), porque a roupa é sempre Trapos. É a exceção à regra do tempo real; as demais cenas continuam no motor, com a roupa do jogador. A passagem do vídeo para o jogo deve casar câmera, luz e pose, sem corte visível.
 - **Estilo de cinema** (pedido): tela larga com faixas, fundo desfocado, closes, movimentos lentos, atuação no olhar e na respiração, música própria.
-- **Primeira cena a produzir** (aprovado): Halvard acordando no fundo do mar, cerca de 1 minuto. Serve de padrão de qualidade para as outras. Legendas até haver vozes. Roteiro (proposta): `docs/roteiros/cena-01-acordar.md`.
+- **Primeira cena a produzir** (aprovado): Halvard acordando no fundo do mar, 85 segundos. Começa pelos olhos dele, com a tela pulsando como a visão de alguém desacordado (ideia do usuário); o pulso é do mar, não do coração dele. Serve de padrão de qualidade para as outras. Legendas até haver vozes. Roteiro (aprovado): `docs/roteiros/cena-01-acordar.md`.
 - **Etapa 1:** o acordar no fundo do mar; a saída na tempestade com o reencontro com Kári; a chegada na feira; a revelação de Hrimgar; matar ou selar (duas versões); a mão que volta. Cerca de 8 minutos.
 
 ## 4. Personagem
