@@ -239,6 +239,46 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 - Recompensa nunca se perde, e nenhuma missão trava outra região.
 - Etapa 1 entrega só Skarnvik, até o nível 3.
 
+**Pets** (pedido: poder ter pet; detalhes são proposta)
+- Um por vez acompanha; os outros ficam nas moradias. Kári e Hríma não contam como pet.
+- **Cachorro** (fareja caça e tesouro), **gato** (acha segredos em casas, sobe no barco), **raposa-do-ártico** (rouba item de inimigo distraído), **cabra** (carrega peso e dá cabeçadas), **filhote de troll** (lendário, quebra pedra).
+- Cada um chega por uma missão curta, nunca por compra. Dar nome, carinho, comida, brincar, coleiras.
+- Pet pode se assustar e fugir para casa, mas não morre.
+
+### Mar: "A Rota dos que Não Voltaram"
+Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história própria com a liberdade de Assassin's Creed Black Flag. O Kraken serve só para um susto e uma guerra. O resto é proposta.
+
+**História.** O guerreiro acha o casco da nau que o afogou, a *Última Palavra*, e a reconstrói. No porão há um mapa com sete ilhas, na letra dele mesmo. Alguém fez essa rota antes, e ele não lembra. Cada ilha tem uma página do diário de bordo.
+
+| Capítulo | Missão | O que acontece |
+|---|---|---|
+| 1 | **Madeira Molhada** | Mergulhar no naufrágio, recuperar a quilha, refazer o barco |
+| 2 | **Gente sem Porto** | Reunir a tripulação: timoneira cega que navega pelo som, carpinteiro medroso, cozinheira ex-pirata, menino clandestino |
+| 3 | **Ilha do Sino** | Um sino toca no fundo do mar; cidade afundada, primeira missão grande submersa |
+| 4 | **O Susto** | Noite calma, mar parado. As gaivotas somem. Algo passa por baixo do barco e leva só a lanterna. Sem luta |
+| 5 | **Ilha dos Relógios de Sal** | Náufragos que juram ter chegado ontem |
+| 6 | **As Velas Negras** | Frota do capitão Hakon Meia-Maré disputa o mapa: perseguição, abordagem, duelo |
+| 7 | **A Guerra do Kraken** | Hakon acorda o Kraken. Inimigos viram aliados por uma noite; batalha com vários barcos, tempestade e tentáculos |
+| 8 | **Última Página** | A ilha que não está no mapa; o diário revela para quem a rota foi feita |
+
+**Kraken:** aparece só nos capítulos 4 e 7. Não é colosso nem caça, e não volta depois. Vencer é fazê-lo recuar; ele nunca é visto inteiro.
+
+**Navegar**
+- Vento e onda importam. Remar, içar vela, virar, ancorar; a tripulação canta e comenta.
+- Combate: aríete, arpões, flechas de fogo, óleo no mar; quebrar mastro, abordar, saquear ou poupar.
+- Melhorar casco, vela, aríete, arpão, figura de proa e cores.
+- Achados: garrafas, destroços, ilhotas, baleias, icebergs, neblina, redemoinhos, tempestade com raio.
+- Desafios: corrida, pesca lendária, travessia na tempestade, comboio, caça ao tesouro, faróis para acender.
+- Viagem rápida entre portos já visitados.
+
+**Debaixo d'água**
+- O guerreiro já se afogou: respira por muito mais tempo, mas o fôlego acaba e o frio limita a profundidade. Melhora com partes do corpo e armadura.
+- Nadar com inércia, corrente, luz fraca, bolhas de ar em cavernas; combate lento com lança e corrente da âncora.
+- Lugares: naufrágios, cidade do sino, floresta de algas, templo alagado, fossa.
+- Aqui a voz da água fala mais alto, e Kári não pode acompanhar.
+
+**Entrega:** nadar e mergulho raso na etapa 1; barco, pets e capítulos 1 a 4 na etapa 2; capítulos 5 a 8 na etapa 3, para a guerra vir depois da serpente Jorunn.
+
 **Segredo dos povos** (pedido: a relação entre os povos deve ser surpresa, descoberta só jogando)
 - Regra para agentes: o usuário **não quer saber** o conteúdo. Não contar em conversa, resumo, pergunta, título de tarefa nem mensagem de commit. Dizer apenas "segredo dos povos: pronto" ou "com problema".
 - Criar no plano da etapa 3, em `docs/segredos/NAO-ABRIR-spoilers.md`, com aviso no topo.
@@ -308,8 +348,8 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 | Etapa | Entrega jogável |
 |---|---|
 | **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo, lobo e lebre com arco simples e Sopro Parado nível 1, colheita com 3 qualidades, 6 plantas, 5 pratos, 4 poções, acampamento básico, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa (dormir, salvar, baú, roupas), gravação. Área de 1 km² |
-| 2 | Mago, Costela, armaduras, aparência, todas as poções e pratos, acampamento completo, Hríma e a missão dela, Kári humano em combate, colossos 2 e 3, barco |
-| 3 | Facções, guildas, trabalhos, colossos 4 e 5 |
+| 2 | Mago, Costela, armaduras, aparência, todas as poções e pratos, acampamento completo, Hríma e a missão dela, Kári humano em combate, pets, mar capítulos 1 a 4, colossos 2 e 3, barco |
+| 3 | Facções, guildas, trabalhos, mar capítulos 5 a 8, colossos 4 e 5 |
 | 4 | Colossos 6 a 8 e finais |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |
 
