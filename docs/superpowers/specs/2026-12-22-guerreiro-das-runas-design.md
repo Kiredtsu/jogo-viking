@@ -160,6 +160,34 @@ Todas as teclas podem ser remapeadas.
 - **Armaduras:** 24 estilos × 5 partes (cabeça, tronco, braços, cintura, pernas) = 120 peças, definidas por tabela de dados. Oito estilos têm elemento no ataque: gelo, fogo, raio, veneno, água, sangue, luz, sombra.
 - **Poções:** base + parte de monstro + erva; misturas erradas têm efeito real.
 
+### Colheita, cozinha, alquimia e acampamento
+Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, plantas para alquimia, e acampar com a liberdade de Red Dead Redemption 2. Números e nomes são proposta.
+
+**Colheita**
+
+| Origem | O que dá | Regra |
+|---|---|---|
+| Animais | Pele, carne, osso, gordura, chifre, pena | Qualidade ruim, boa ou perfeita, conforme a arma, o lugar do golpe e a saúde do animal |
+| Monstros | Couro, glândula, garra, essência | A parte quebrada na luta é a parte colhida; Orm paga mais |
+| Colossos | Uma relíquia única cada | Matar dá material de carne; selar dá material de runa. Nunca se perde |
+| Plantas | Folha, raiz, flor, fungo, alga | Lugar, hora e clima mudam o que nasce; algumas só abrem à noite ou na chuva |
+
+- Animação própria de esfolar, cortar e colher. Pele grande vai no ombro ou no cavalo.
+- Carne estraga com o tempo; sal e defumação conservam. A carcaça atrai lobos e corvos.
+- A natureza se repõe. Caçar demais em um lugar afasta os animais por alguns dias, sem extinção.
+
+**Cozinha:** 24 pratos. Assar na fogueira, cozinhar na panela, defumar. O tempo no fogo importa: cru, no ponto ou queimado. Pratos recuperam vida e fôlego e dão um bônus longo (frio, vigor, força, faro). Comer com alguém vale mais.
+
+**Alquimia:** 20 poções e óleos de arma. Moer, ferver e misturar. Receitas se aprendem por livro, curandeira, Orm ou tentativa; misturas erradas têm efeito real.
+
+**Acampamento**
+- Montar em quase qualquer lugar plano, fora de vila, templo e combate. O terreno muda o acampamento: floresta, praia, neve, caverna.
+- Montagem animada: tenda, fogueira, pele no chão, panela, varal de carne, bancada pequena.
+- No acampamento: dormir até a hora escolhida, salvar, cozinhar, fazer poções, cuidar da arma, trocar de roupa, escovar o cavalo, conversar com Kári.
+- Sentar perto do fogo sem fazer nada também é uma opção: Kári conta histórias da guerra, e perto da água a voz canta.
+- Visitas ao acaso: viajante, músico, caçador, Orm perdido, lobo rondando, ladrão.
+- Melhora com peles e materiais: tenda maior, defumador, estandarte, segundo leito.
+
 ## 7. Interface
 
 **Na tela** (cada item pode ser ligado, desligado ou automático)
@@ -184,7 +212,7 @@ Todas as teclas podem ser remapeadas.
 | Habilidades | Árvores: arma, corpo, runas, Kári; prévia em vídeo; redistribuir pontos |
 | Mapa | Zoom, filtros, marcadores, viagem rápida entre pedras rúnicas |
 | Missões | Principal, secundárias, guildas; escolhas feitas; missão ativa |
-| Criação | Poções, comida e forja |
+| Criação | Poções, comida e forja; receitas conhecidas, o que falta e onde achar |
 | Diário | Bestiário, pessoas, cartas, cutscenes |
 
 **Fora do jogo:** menu inicial, escolha de classe, continuar, 3 espaços de gravação, autosave. Configurações de vídeo, áudio, controles, idioma, legendas e acessibilidade.
@@ -202,8 +230,8 @@ Todas as teclas podem ser remapeadas.
 
 | Etapa | Entrega jogável |
 |---|---|
-| **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo e lobo, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa (dormir, salvar, baú, roupas), gravação. Área de 1 km² |
-| 2 | Mago, Costela, armaduras, aparência, poções, montaria, colossos 2 e 3, barco |
+| **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo, lobo e lebre, colheita com 3 qualidades, 6 plantas, 5 pratos, 4 poções, acampamento básico, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa (dormir, salvar, baú, roupas), gravação. Área de 1 km² |
+| 2 | Mago, Costela, armaduras, aparência, todas as poções e pratos, acampamento completo, montaria, colossos 2 e 3, barco |
 | 3 | Facções, guildas, trabalhos, colossos 4 e 5 |
 | 4 | Colossos 6 a 8 e finais |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |
