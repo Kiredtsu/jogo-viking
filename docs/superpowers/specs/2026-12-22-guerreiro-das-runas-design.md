@@ -215,10 +215,42 @@ Todas as teclas podem ser remapeadas.
   | Peso | Estilos |
   |---|---|
   | Leve | Trapos do Afogado (inicial), Caçador, Pescador, Corvo, Raposa Branca, Vættir, Andarilho, Sedentos |
-  | Média | Guarda de Skarnvik, Lobo, Velas Negras, Capitão (a antiga dele), Álfar, Huldra, Javali Cicatriz, Escama de Jorunn |
+  | Média | Guarda de Skarnvik, Lobo, Velas Negras, Capitão (a antiga de Halvard), Álfar, Huldra, Javali Cicatriz, Escama de Jorunn |
   | Pesada | Dvergar, Troll, Urso, Jarl, Cinza de Hrimgar, Forja Viva, Rei sem Sepultura, Galhada de Skadvarg |
 
-  - Referência de Trapos do Afogado e Capitão: `docs/referencias/armaduras-capitao-e-trapos.png` (vale para forma, peças e cores; rosto, pele e tecidos serão realistas).
+  - **Direção visual** (pedido do usuário): nórdica, criativa e com partes do corpo à mostra; mesma ideia de camadas, couro gasto, peles, tiras e assimetria de Crimson Desert, com desenho próprio (não copiar peças).
+    - Leve: lã, linho, couro, pele, penas, osso. Sem ferro nem aço.
+    - Média: couro, pele e madeira, com **alguns** detalhes de aço ou bronze.
+    - Pesada: ferro e aço. Braços ou costas podem aparecer.
+    - Cada estilo precisa ser reconhecido só pela silhueta. Tatuagens e evolução do corpo ficam visíveis. Sem capa.
+  - Referências: `docs/referencias/armaduras-leves-e-medias.png` (Caçador, Corvo, Raposa Branca, Lobo, Capitão, Velas Negras) e `docs/referencias/armaduras-trapos-e-jarl.png` (Trapos do Afogado, Jarl). Valem para forma, peças e cores; o acabamento final é realista.
+
+  | Estilo | Ideia visual | Corpo à mostra | Efeito do conjunto (a equilibrar) |
+  |---|---|---|---|
+  | Trapos do Afogado | Camisa rasgada, corda, algas, concha | Peito, braço | Fôlego maior na água |
+  | Caçador | Galhada no ombro, pele de cervo, saia de folhas | Peito, braços | Animais demoram a notar |
+  | Pescador | Rede como manga, couro de foca, anzóis de osso | Um ombro, abdômen | Pesca e mergulho melhores |
+  | Corvo | Penas em um braço, crânio de corvo, cauda de penas | Peito, um braço | Esquiva deixa penas que confundem |
+  | Raposa Branca | Capuz com orelhas, casaco aberto, cauda | Peito, um braço | Protege do frio, abafa passos |
+  | Vættir | Musgo vivo, casca de bétula, flores que abrem ao sol | Ombros, abdômen | Luz; plantas curam mais |
+  | Andarilho | Faixas cruzadas, manta enrolada, amuletos de cada vila | Braços, laterais | Mercadores dão preço melhor |
+  | Sedentos | Couro vermelho fino, gargantilha de prata, laços | Costas, peito | Sangue; golpes devolvem vida |
+  | Guarda de Skarnvik | Couro da vila, faixa azul, ombreira de escudo | Braços | Moradores ajudam na luta |
+  | Lobo | Cabeça de lobo, tiras no peito, saia de pele | Peito, braços, costas | Fúria enche mais rápido |
+  | Velas Negras | Meia couraça, meio escudo, vela rasgada | Meio peito, braços | Fôlego na água e no convés |
+  | Capitão | Placas de couro, proa de dragão, medalhão | Meio peito, braços | Quem o conheceu reage |
+  | Álfar | Madeira clara curvada como folhas, fio de prata | Ombros, laterais | Esquiva perfeita dura mais |
+  | Huldra | Casca oca nas costas, raízes no braço, cauda de couro | Peito, costas | Veneno; raízes prendem |
+  | Javali Cicatriz | Presas no ombro, crina nas costas, couro costurado | Braços, abdômen | Investida derruba |
+  | Escama de Jorunn | Escamas de serpente em espiral por um lado do corpo | Lado oposto inteiro | Água; golpes criam ondas |
+  | Dvergar | Placas geométricas, forja acesa no peito | Braços | Raio; aparar solta faísca |
+  | Troll | Pedra e ferro bruto amarrados com corrente | Meio peito | Não cai com golpes leves |
+  | Urso | Pele de urso sobre malha, garras de ferro | Um braço | Mais vida |
+  | Jarl | Aço e bronze completos, túnica azul | Só rosto | Defesa equilibrada |
+  | Cinza de Hrimgar | Ferro queimado com fendas de gelo e cinza | Abdômen | Resiste a frio |
+  | Forja Viva | Placas quebradas com metal derretido entre elas | Peito, um braço | Fogo; aquece com golpes |
+  | Rei sem Sepultura | Coroa partida, aço antigo, vazios com sombra | Costas | Sombra; ecos repetem golpes |
+  | Galhada de Skadvarg | Aço branco, galhada de gelo que cresce na luta | Um braço | Gelo; atrasa inimigos |
   - **Com elemento no ataque (8):** Escama de Jorunn (água), Galhada de Skadvarg (gelo), Forja Viva (fogo), Dvergar (raio), Huldra (veneno), Sedentos (sangue), Vættir (luz), Rei sem Sepultura (sombra). Efeito cresce com 2, 4 e 5 peças do estilo.
   - **Peso:** leve esquiva mais longe; média equilibra; pesada resiste a ser interrompida. Nenhum é o melhor.
   - **Aprimorar**, 5 níveis por peça: 1 a 3 no ferreiro com couro, metal e moeda; 4 com parte de monstro; 5 com relíquia de colosso. Cada nível muda o visual.
