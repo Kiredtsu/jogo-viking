@@ -304,6 +304,10 @@ Todas as teclas podem ser remapeadas.
 - Fauna hostil e mansa com rotina, fuga e bando. Caça: rastrear, abater, tirar pele (a qualidade depende do golpe), vender, cozinhar, forjar.
 - **Exploração:** correr, pular, escalar rocha e construção, nadar, mergulhar, montar e navegar. O que se vê ao longe pode ser alcançado, e desvios escondem segredos.
 - **Vila viva** (pedido):
+  - **Roupa: viking selvagem** (pedido) para todos que nasceram em vilarejos ou florestas, homens, mulheres e crianças: peles, couro cru costurado à mão, lã grossa, osso, dente, chifre, penas, tranças e pintura no rosto. Vale para Skarnvik e para os outros vilarejos.
+    - Variação (proposta): vilarejo de pesca usa couro de foca, corda e conchas; de floresta, pele de lobo e cervo, folhas e galhada; de montanha, camadas grossas e pele branca. O ofício aparece na roupa (ferreiro, caçadora, curandeira). Dia de feira tem mais cor e joias.
+    - Selvagem não é triste nem sujo: são pessoas orgulhosas do que caçaram e costuraram, em uma vila alegre.
+    - Quem nasceu em cidade grande, corte ou terra distante se veste diferente, para o jogador perceber a origem só de olhar.
   - Normal e acolhedora: feira, crianças correndo, obras, animais, música, conversas entre moradores.
   - Esbarrar gera reação: a pessoa se desequilibra, reclama, ri, derruba o que leva. Insistir muda o tom.
   - Parar e olhar também gera reação: ela percebe, encara, cumprimenta, pergunta o que você quer ou se afasta.
