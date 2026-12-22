@@ -167,6 +167,36 @@ Esboço de referência: `docs/referencias/armas.png`.
 | **Língua de Rán** | Chicote de água / lança de gelo | Congela no golpe final |
 | **Livro de Pele** (mago) | Runas soltas / círculo | A ordem das runas muda a magia |
 
+**Guardar e tirar** (aprovado: automático e também por botão)
+- Automático: tira quando um inimigo percebe Halvard ou quando o jogador ataca; guarda cerca de 5 s depois do perigo e para escalar, nadar, montar ou conversar.
+- O botão manda mais que o automático: arma tirada por botão fica na mão até guardar ou até uma ação que exija mãos livres; arma guardada por botão só volta ao atacar ou defender.
+- Na vila não tira sozinho, salvo ataque real. O automático pode ser desligado nas opções.
+
+**Onde ficam no corpo** (proposta), sempre visíveis:
+
+| Arma | Lugar |
+|---|---|
+| Âncora do Afogado | Costas, na diagonal, corrente enrolada no tronco; faz barulho ao correr e assusta a caça |
+| Costela | Arco atrás do quadril; lâminas dos dois lados do cinto |
+| Língua de Rán | Enrolada no antebraço direito, como bracelete de água |
+| Livro de Pele | Cinto, por corrente; flutua ao abrir |
+| Arco de caça | Costas, com a aljava |
+
+- Encaixes ajustados por armadura, para não atravessar galhada, dragão ou peles.
+- Quantidade carregada: proposta de **duas** por vez, com as demais na sela da Hríma, no baú ou no acampamento. **Falta o usuário decidir** entre duas e todas.
+
+**Focar no alvo:** câmera e golpes seguem o inimigo; mouse ou analógico direito para o lado troca; se o alvo morre, passa ao próximo ou solta; nos colossos, foca o ponto fraco quando exposto.
+
+**Mirar para atirar** (proposta): com arma de longe na mão, o botão de defender vira mira e o golpe leve dispara. Câmera no ombro com ponto central; segurar o disparo puxa mais a corda; flecha cai com a distância e sofre vento leve; funciona andando devagar, agachado e montado; combina com Sopro Parado; ajuda leve no controle, desligável. Com arco na mão não há bloqueio, só esquiva.
+
+**Os dois arcos** (aprovado)
+
+| | Arco de caça | Costela |
+|---|---|---|
+| Tipo | Madeira, comum, desde o começo | Osso de colosso, mágica, depois de um colosso |
+| Flechas | Limitadas: fabricar, comprar ou recolher | Formadas por osso e runa; sem munição, gastam fôlego |
+| Uso | Caça: silencioso, preserva a pele | Luta: forte, brilha, assusta animais e estraga a pele |
+
 ### Controles
 Poucos botões; o resto vem de contexto e de segurar.
 
@@ -183,7 +213,9 @@ Poucos botões; o resto vem de contexto e de segurar.
 | Sopro Parado | V | L3 |
 | Fúria | T | L3 + R3 |
 | Comando ao corvo | F | Direcional para cima |
-| Mirar alvo | Botão do meio | R3 |
+| Focar no alvo | Botão do meio | R3 |
+| Mirar e atirar (arma de longe) | Segurar botão dir. + botão esq. | Segurar LB + RB |
+| Guardar ou tirar a arma | H | Direcional para baixo |
 | Menu com abas | I (M abre direto no mapa) | View |
 | Pausa e configurações | Esc | Menu |
 
