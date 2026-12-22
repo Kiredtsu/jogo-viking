@@ -393,6 +393,8 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 - Nem boa nem má: nunca mente, mas nunca avisa do perigo. Não é inimiga e não pode ser morta.
 - **Destino:** joga ossos e algo pequeno muda no mundo no dia seguinte. Nunca prejudica as vilas.
 - **Troca, não vende:** pede uma lembrança, um segredo ou o som da risada por um dia. Toda troca é explicada antes e pode ser desfeita com ela.
+- **Yrsa e Kári** (aprovado): já se conheciam e não se suportam. Ela o chama de "galinha"; ele finge que não ouviu. É humor leve, e um defende o outro quando importa.
+- **Falas de referência:** "Você chegou tarde. Ou eu cheguei cedo. Com esta casa, nunca sei." / "Não minto, afogado. Você é que não perguntou." / "Fico com sua risada até amanhã. Não se preocupe, vou usar com cuidado."
 - **Poções proibidas:** fortes, com efeito colateral (ver no escuro faz os mortos verem Halvard).
 - **Missões:** 1. *Três velas*, achar a casa sem entrar na água. 2. *O que você me daria?*, trocar algo e viver sem aquilo por um tempo. 3. *As irmãs*, luta contra uma das duas irmãs dela, bruxa de ilusões e cópias.
 - **Recompensa:** armadura Völva. **Entrega:** etapa 4, com a região.
