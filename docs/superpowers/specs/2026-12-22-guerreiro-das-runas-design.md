@@ -90,7 +90,7 @@ Pedido: o cavalo tem história e missão. O resto é proposta.
 | 3 | **Jorunn**, serpente do porto | Farol Afundado | Escama virada, só de barco | Voz | Cantor mudo | Taverna com música; corrida de barcos |
 | 4 | **Os Gêmeos Ymrsson**, um corpo e duas vontades | Ponte dos Enforcados | O reflexo na água, não o corpo | Pernas | Irmãos rivais | Arena de duelos |
 | 5 | **Eldmóðir**, forja viva | Forja sem Fogo | Resfriada pela chuva, trinca no peito | Sangue | Vila com febre | Forja lendária; armas elementais |
-| 6 | **Hrafnkell**, torre de corvos | Mirante Cego | O único corvo branco | Memórias | Velha que esqueceu a filha | Correio de corvos; contratos raros |
+| 6 | **Hrafnkell**, torre de corvos | Mirante Cego, no céu | O único corvo branco | Memórias | Velha que esqueceu a filha | Correio de corvos; contratos raros |
 | 7 | **O Rei sem Sepultura**, cavaleiro montado | Cemitério dos Navios | A sombra dele ao pôr do sol | Coração | O filho do jarl | Estábulo real; torneio |
 | 8 | **O Vaso**, seu próprio corpo vestido por ela | Fundo do mar | Os golpes que você menos usou | Nome | Ninguém | Define o final |
 
@@ -423,6 +423,23 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 - Sentar perto do fogo sem fazer nada também é uma opção: Kári conta histórias da guerra, e perto da água a voz canta.
 - Visitas ao acaso: viajante, músico, caçador, Orm perdido, lobo rondando, ladrão.
 - Melhora com peles e materiais: tenda maior, defumador, estandarte, segundo leito.
+
+### Céu: Os Templos Suspensos
+Ideia do usuário, aprovada.
+- **Origem:** construtores antigos entalharam runas nas pedras para fugir da água. É o único lugar aonde Rán-Mor não alcança: lá em cima a voz some e Halvard fica em silêncio pela primeira vez.
+- **Do chão:** pedras escuras entre as nuvens, que se movem devagar pelo céu; visíveis desde cedo como promessa.
+- **Chegada:** correntes gigantes presas à montanha; puxar-se com a corrente da Âncora entre pedras; correntes de vento mostradas por Kári.
+
+| Templo | Desafio | Recompensa |
+|---|---|---|
+| Templo do Vento | Saltar entre pedras móveis e girar moinhos | **Asas de penas** (planar) |
+| Templo Virado | De cabeça para baixo: anda-se pelo teto | Runa rara |
+| Templo da Tempestade | Guiar raios até as portas com a âncora | Peça da armadura Dvergar (raio) |
+| Mirante Cego | Chefe: Hrafnkell, a torre de corvos | Memórias de Halvard |
+
+- **Asas de penas** (aprovado: no mundo todo): planar por pouco tempo, gastando fôlego. Segurar o botão de pular no ar abre; soltar fecha. São penas de Kári feitas de luz, que aparecem só ao planar; a regra de não ter capa continua. Correntes de vento fazem subir. Não abrem em interiores baixos nem durante golpes.
+- **Queda:** Kári segura Halvard e o devolve à última pedra segura, com pequena perda de vida.
+- **Entrega:** junto do colosso 6. Antes, templos são vistos ao longe. O mundo precisa estar pronto para ser visto do alto e para o jogador chegar planando a lugares novos.
 
 ### Direção visual
 Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho**. Detalhes são proposta.
