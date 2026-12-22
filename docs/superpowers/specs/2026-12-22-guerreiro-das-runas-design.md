@@ -188,6 +188,7 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 - **Prólogo gravado como filme** (aprovado): as cenas principais do prólogo são renderizadas antes, em qualidade máxima (Movie Render Queue), porque a roupa é sempre Trapos. É a exceção à regra do tempo real; as demais cenas continuam no motor, com a roupa do jogador. A passagem do vídeo para o jogo deve casar câmera, luz e pose, sem corte visível.
 - **Estilo de cinema** (pedido): tela larga com faixas, fundo desfocado, closes, movimentos lentos, atuação no olhar e na respiração, música própria.
 - **Primeira cena a produzir** (aprovado): Halvard acordando no fundo do mar, 85 segundos. Começa pelos olhos dele, com a tela pulsando como a visão de alguém desacordado (ideia do usuário); o pulso é do mar, não do coração dele. Serve de padrão de qualidade para as outras. Legendas até haver vozes. Roteiro (aprovado): `docs/roteiros/cena-01-acordar.md`.
+- **Cena 2, a praia na tempestade:** roteiro (proposta) em `docs/roteiros/cena-02-praia.md`.
 - **Etapa 1:** o acordar no fundo do mar; a saída na tempestade com o reencontro com Kári; a chegada na feira; a revelação de Hrimgar; matar ou selar (duas versões); a mão que volta. Cerca de 8 minutos.
 
 ## 4. Personagem
