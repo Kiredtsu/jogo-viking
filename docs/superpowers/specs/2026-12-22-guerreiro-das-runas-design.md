@@ -149,6 +149,12 @@ Todas as teclas podem ser remapeadas.
   - Falas mudam com hora, clima, roupa, arma na mão, reputação e o que você fez.
   - Cumprimentar, provocar, ajudar, negociar, sentar, beber, jogar dados e braço de ferro.
 - Vilas com rotina por hora, mercado, trabalhos leves (pesca, entrega, lenha) e pesados (mina, estaleiro, coveiro).
+- **Casa do guerreiro** (pedido: casa, descanso e lugar para salvar; detalhes são proposta): uma cabana à beira de Skarnvik, recebida no fim da missão 1.
+  - Dormir recupera vida, passa o tempo até a hora escolhida e salva.
+  - Baú sem limite de peso, troca de roupa com espelho, fogão, bancada de poções.
+  - Cresce com o jogo: cômodos, móveis, troféu de cada colosso, estábulo, poleiro de Kári.
+  - Moradores visitam, trazem presentes e convites para eventos.
+  - Longe de casa: acampamento com fogueira e pedras rúnicas despertas também permitem descansar e salvar; não dá para salvar em combate.
 - **Mercante:** Orm Dente-Podre, só à noite, em becos. Compra partes de monstros e remédios. Paga bem e nunca explica para quem revende.
 - **Facções:** Jarlado (ordem), Guilda dos Caçadores (ofício), Filhos da Maré (culto a Rán-Mor). Reputação muda preços, falas, acessos e quem ataca você.
 - **Armaduras:** 24 estilos × 5 partes (cabeça, tronco, braços, cintura, pernas) = 120 peças, definidas por tabela de dados. Oito estilos têm elemento no ataque: gelo, fogo, raio, veneno, água, sangue, luz, sombra.
@@ -196,7 +202,7 @@ Todas as teclas podem ser remapeadas.
 
 | Etapa | Entrega jogável |
 |---|---|
-| **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo e lobo, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, gravação. Área de 1 km² |
+| **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo e lobo, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa (dormir, salvar, baú, roupas), gravação. Área de 1 km² |
 | 2 | Mago, Costela, armaduras, aparência, poções, montaria, colossos 2 e 3, barco |
 | 3 | Facções, guildas, trabalhos, colossos 4 e 5 |
 | 4 | Colossos 6 a 8 e finais |

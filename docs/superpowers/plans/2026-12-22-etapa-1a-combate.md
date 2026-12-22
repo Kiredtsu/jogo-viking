@@ -19,7 +19,7 @@ A etapa 1 tem sistemas independentes demais para um plano só. Cada parte abaixo
 | **1A (este plano)** | Combate na arena |
 | 1B | Guerreiro fiel ao desenho, tecido, partes de água e runa |
 | 1C | Praia e arredores: mar, vento, chuva, raio, dia/noite, insetos, cervo, lobo e caça |
-| 1D | Skarnvik viva, Orm, 3 missões, reputação, gravação, menus, bússola e minimapa |
+| 1D | Skarnvik viva, casa do guerreiro, acampamento, Orm, 3 missões, reputação, gravação, menus, bússola e minimapa |
 | 1E | Salão Soterrado e Hrimgar, matar ou selar |
 | 1F | Prólogo, 6 cutscenes, vozes, trilha, desempenho e teste completo |
 
