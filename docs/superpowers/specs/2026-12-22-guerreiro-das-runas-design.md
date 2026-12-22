@@ -407,6 +407,9 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 
 **Yrsa, a Völva do Pântano** (aprovada pelo usuário como aliada estranha)
 - Vidente de idade impossível: jovem de manhã, muito velha à noite. Cajado de ferro, ossos de pássaro no cabelo, um olho pintado na palma.
+- Referência: `docs/referencias/yrsa.png` (jovem, velha e a casa; forma e cores, acabamento final realista).
+- **Visual** (proposta): cabelo ruivo-escuro de manhã e branco à noite, curvada quando velha; olhos verde-água iguais nas duas idades. Vestido de lã verde, manto azul com pedras na barra e gola de pele preta, coroa de ossos de pássaro, pintura azul no rosto. Cajado de ferro com uma vela azul na ponta.
+- A idade muda aos poucos com a hora do dia do jogo, sem cena de transformação.
 - Vive na região da Vila das Velas, em uma casa sobre raízes que anda pelo pântano; achá-la exige seguir velas azuis na água.
 - Nem boa nem má: nunca mente, mas nunca avisa do perigo. Não é inimiga e não pode ser morta.
 - **Destino:** joga ossos e algo pequeno muda no mundo no dia seguinte. Nunca prejudica as vilas.
