@@ -194,7 +194,7 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 - Carne estraga com o tempo; sal e defumação conservam. A carcaça atrai lobos e corvos.
 - A natureza se repõe. Caçar demais em um lugar afasta os animais por alguns dias, sem extinção.
 
-**Fauna** (proposta, 38 espécies; M = etapa 1)
+**Fauna** (proposta, 37 espécies e 3 lendários; M = etapa 1)
 - **Hostis:** lobo (M), urso-pardo, urso-polar, javali, lince, glutão, morsa.
 - **Caça:** cervo-vermelho (M), lebre-da-neve (M), alce, rena, raposa-do-ártico, castor, foca, boi-almiscarado.
 - **Aves:** gaivota (M), corvo (M), águia-marinha, coruja-das-neves, perdiz-branca, ganso, papagaio-do-mar.
