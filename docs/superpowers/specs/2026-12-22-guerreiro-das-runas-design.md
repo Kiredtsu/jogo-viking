@@ -218,6 +218,7 @@ Todas as teclas podem ser remapeadas.
   | Média | Guarda de Skarnvik, Lobo, Velas Negras, Capitão (a antiga dele), Álfar, Huldra, Javali Cicatriz, Escama de Jorunn |
   | Pesada | Dvergar, Troll, Urso, Jarl, Cinza de Hrimgar, Forja Viva, Rei sem Sepultura, Galhada de Skadvarg |
 
+  - Referência de Trapos do Afogado e Capitão: `docs/referencias/armaduras-capitao-e-trapos.png` (vale para forma, peças e cores; rosto, pele e tecidos serão realistas).
   - **Com elemento no ataque (8):** Escama de Jorunn (água), Galhada de Skadvarg (gelo), Forja Viva (fogo), Dvergar (raio), Huldra (veneno), Sedentos (sangue), Vættir (luz), Rei sem Sepultura (sombra). Efeito cresce com 2, 4 e 5 peças do estilo.
   - **Peso:** leve esquiva mais longe; média equilibra; pesada resiste a ser interrompida. Nenhum é o melhor.
   - **Aprimorar**, 5 níveis por peça: 1 a 3 no ferreiro com couro, metal e moeda; 4 com parte de monstro; 5 com relíquia de colosso. Cada nível muda o visual.
