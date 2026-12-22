@@ -203,11 +203,12 @@ Poucos botões; o resto vem de contexto e de segurar.
 | Ação | Teclado e mouse | Controle (Xbox) |
 |---|---|---|
 | Mover, câmera | WASD, mouse | Analógicos |
-| Leve / forte (segurar carrega) | Botão esq. / Shift + botão esq. | RB / RT |
+| Leve / forte (segurar carrega) | Botão esq. / Ctrl + botão esq. | RB / RT |
 | Defender, aparar | Botão dir. | LB |
-| Esquivar (segurar corre) | Espaço | B |
+| Pular (segurar no ar plana, depois do Templo do Vento) | Espaço | A |
+| Esquivar (segurar corre) | Shift | B |
 | Mudar forma da arma | Q | Y |
-| Interagir, escalar, finalizar | E | A |
+| Interagir, escalar, finalizar | E | A, quando houver algo por perto; senão pula |
 | Roda: armas, poções, magias | Tab (segurar) | LT (segurar) |
 | Usar item rápido | R | X |
 | Sopro Parado | V | L3 |
@@ -439,7 +440,7 @@ Ideia do usuário, aprovada.
 
 - **Asas de penas** (aprovado: no mundo todo): planar por pouco tempo, gastando fôlego. Segurar o botão de pular no ar abre; soltar fecha. São penas de Kári feitas de luz, que aparecem só ao planar; a regra de não ter capa continua. Correntes de vento fazem subir. Não abrem em interiores baixos nem durante golpes.
 - **Queda:** Kári segura Halvard e o devolve à última pedra segura, com pequena perda de vida.
-- **Entrega:** junto do colosso 6. Antes, templos são vistos ao longe. O mundo precisa estar pronto para ser visto do alto e para o jogador chegar planando a lugares novos.
+- **Entrega** (aprovado): o **Templo do Vento** abre logo depois do **colosso 3**, com as asas; os outros vêm mais tarde e o Mirante Cego é o do colosso 6. Desde o começo, os templos são vistos ao longe. O mundo precisa estar pronto para ser visto do alto e para o jogador chegar planando a lugares novos.
 
 ### Direção visual
 Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho**. Detalhes são proposta.
@@ -498,8 +499,8 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 |---|---|
 | **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo, lobo e lebre com arco simples e Sopro Parado nível 1, colheita com 3 qualidades, 6 plantas, 5 pratos, 4 poções, acampamento básico, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa (dormir, salvar, baú, roupas), gravação. Área de 1 km² |
 | 2 | Mago, Costela, armaduras, aparência, todas as poções e pratos, acampamento completo, Hríma e a missão dela, Kári humano em combate, pets, mar capítulos 1 a 4, colossos 2 e 3, barco |
-| 3 | Facções, guildas, trabalhos, mar capítulos 5 a 8, colossos 4 e 5 |
-| 4 | Colossos 6 a 8 e finais |
+| 3 | Templo do Vento e asas de penas, facções, guildas, trabalhos, mar capítulos 5 a 8, colossos 4 e 5 |
+| 4 | Templos Virado e da Tempestade, Mirante Cego, colossos 6 a 8 e finais |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |
 
 ### Missões da etapa 1
