@@ -1,6 +1,6 @@
 # Cena 2: A praia na tempestade
 
-**Proposta, aguardando aprovação do usuário.** Vem logo depois da caminhada no fundo do mar.
+**Aprovado pelo usuário.** Vem logo depois da caminhada no fundo do mar.
 
 - **Duração:** filme de 30 s, luta jogável de 3 a 5 minutos, filme de 50 s.
 - **Lugar:** praia de areia preta, pedras altas no mar, casco quebrado, chuva e raios. Referência: `docs/referencias/prologo-cenario.png`.

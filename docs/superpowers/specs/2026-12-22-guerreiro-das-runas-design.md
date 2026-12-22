@@ -188,7 +188,8 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 - **Prólogo gravado como filme** (aprovado): as cenas principais do prólogo são renderizadas antes, em qualidade máxima (Movie Render Queue), porque a roupa é sempre Trapos. É a exceção à regra do tempo real; as demais cenas continuam no motor, com a roupa do jogador. A passagem do vídeo para o jogo deve casar câmera, luz e pose, sem corte visível.
 - **Estilo de cinema** (pedido): tela larga com faixas, fundo desfocado, closes, movimentos lentos, atuação no olhar e na respiração, música própria.
 - **Primeira cena a produzir** (aprovado): Halvard acordando no fundo do mar, 85 segundos. Começa pelos olhos dele, com a tela pulsando como a visão de alguém desacordado (ideia do usuário); o pulso é do mar, não do coração dele. Serve de padrão de qualidade para as outras. Legendas até haver vozes. Roteiro (aprovado): `docs/roteiros/cena-01-acordar.md`.
-- **Cena 2, a praia na tempestade:** roteiro (proposta) em `docs/roteiros/cena-02-praia.md`.
+- **Cena 2, a praia na tempestade:** roteiro (aprovado) em `docs/roteiros/cena-02-praia.md`.
+- **Cena 3, a chegada em Skarnvik:** roteiro (proposta) em `docs/roteiros/cena-03-skarnvik.md`.
 - **Etapa 1:** o acordar no fundo do mar; a saída na tempestade com o reencontro com Kári; a chegada na feira; a revelação de Hrimgar; matar ou selar (duas versões); a mão que volta. Cerca de 8 minutos.
 
 ## 4. Personagem
@@ -304,8 +305,8 @@ Todas as teclas podem ser remapeadas.
 - Fauna hostil e mansa com rotina, fuga e bando. Caça: rastrear, abater, tirar pele (a qualidade depende do golpe), vender, cozinhar, forjar.
 - **Exploração:** correr, pular, escalar rocha e construção, nadar, mergulhar, montar e navegar. O que se vê ao longe pode ser alcançado, e desvios escondem segredos.
 - **Vila viva** (pedido):
-  - **Roupa: viking selvagem** (pedido) para todos que nasceram em vilarejos ou florestas, homens, mulheres e crianças: peles, couro cru costurado à mão, lã grossa, osso, dente, chifre, penas, tranças e pintura no rosto. Vale para Skarnvik e para os outros vilarejos.
-    - Variação (proposta): vilarejo de pesca usa couro de foca, corda e conchas; de floresta, pele de lobo e cervo, folhas e galhada; de montanha, camadas grossas e pele branca. O ofício aparece na roupa (ferreiro, caçadora, curandeira). Dia de feira tem mais cor e joias.
+  - **Roupa: viking selvagem** (aprovado) para todos que nasceram em vilarejos ou florestas, homens, mulheres e crianças: peles, couro cru costurado à mão, lã grossa, osso, dente, chifre, penas, tranças e pintura no rosto. Vale para Skarnvik e para os outros vilarejos.
+    - Variação: vilarejo de pesca usa couro de foca, corda e conchas; de floresta, pele de lobo e cervo, folhas e galhada; de montanha, camadas grossas e pele branca. O ofício aparece na roupa (ferreiro, caçadora, curandeira). Dia de feira tem mais cor e joias.
     - Selvagem não é triste nem sujo: são pessoas orgulhosas do que caçaram e costuraram, em uma vila alegre.
     - Quem nasceu em cidade grande, corte ou terra distante se veste diferente, para o jogador perceber a origem só de olhar.
   - Normal e acolhedora: feira, crianças correndo, obras, animais, música, conversas entre moradores.
@@ -470,10 +471,10 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 | 7 | **A Guerra do Kraken** | Hakon acorda o Kraken. Inimigos viram aliados por uma noite; batalha com vários barcos, tempestade e tentáculos |
 | 8 | **Última Página** | A ilha que não está no mapa; o diário revela para quem a rota foi feita |
 
-**Nandinho, o guardião do barco** (nome, roupa e função são pedidos do usuário; o resto é proposta)
+**Nandinho, o guardião do barco** (aprovado; nome, roupa e função são pedidos do usuário)
 - Menino de uns 9 anos, achado dormindo em um barril de maçãs depois que a comida do barco começa a sumir e todos culpam Kári.
-- **Roupa** (pedido): traje completo de guerreiro viking, **impecável**, feito no tamanho dele: cota de malha fina, couro trabalhado, broches de bronze polido, capa curta com gola de pele, cinto com runas, túnica azul e botas limpas. **Só a roupa**: sem escudo, corneta ou elmo à mostra. É a roupa mais bem-acabada da tripulação. Ele a lustra todo dia e reclama se alguém encosta.
-- **Aparência** (pedido): criança magra, sem barba, cabelo bagunçado, corpo inteiro, sem ferimento nem peça faltando. Detalhes propostos: pele morena, cachos escuros, olhos castanhos e sardas. Referência: `docs/referencias/nandinho.png`.
+- **Roupa** (aprovado): **viking selvagem, limpo e muito bem-feito**, no tamanho dele: colete de couro costurado à mão, manto e saia de pele de lobo, túnica azul com barra bordada, colar de dentes, broches e disco de sol em bronze polido, cinto com runas, botas de pele e pintura azul no rosto. **Só a roupa**: sem escudo, corneta ou elmo à mostra. É a mais caprichada da tripulação; ele cuida dela todo dia e reclama se alguém encosta.
+- **Aparência** (pedido): criança magra, sem barba, cabelo bagunçado, corpo inteiro, sem ferimento nem peça faltando. Detalhes propostos: pele morena, cachos escuros com uma trança fina e olhos castanhos. Referência: `docs/referencias/nandinho.png`.
 - **Função** (pedido): cuida do barco quando Halvard não está. O barco fica seguro: ninguém rouba nem danifica.
 - **Na volta** ele faz um relatório muito sério: o que aconteceu, quem passou, o que pescou. O casco volta um pouco consertado, e às vezes há um peixe, um item achado ou um boato que abre missão.
 - **Do barco, chamado ao longe:** Halvard toca uma corneta, e a tripulação traz o barco até o cais mais próximo.
