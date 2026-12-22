@@ -183,7 +183,7 @@ Esboço de referência: `docs/referencias/armas.png`.
 | Arco de caça | Costas, com a aljava |
 
 - Encaixes ajustados por armadura, para não atravessar galhada, dragão ou peles.
-- Quantidade carregada: proposta de **duas** por vez, com as demais na sela da Hríma, no baú ou no acampamento. **Falta o usuário decidir** entre duas e todas.
+- Quantidade carregada (aprovado): **duas armas por vez**. As demais ficam na sela da Hríma, no baú de casa ou no acampamento, onde se faz a troca. O Livro de Pele e o arco de caça contam como arma.
 
 **Focar no alvo:** câmera e golpes seguem o inimigo; mouse ou analógico direito para o lado troca; se o alvo morre, passa ao próximo ou solta; nos colossos, foca o ponto fraco quando exposto.
 
