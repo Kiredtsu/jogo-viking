@@ -137,9 +137,10 @@ Pedido: o cavalo tem história e missão. O resto é proposta.
 |---|---|---|
 | Luta | **Igual**: Halvard aguenta 2 ou 3 golpes; mesmos avisos e mesmo tempo para o golpe final | **Igual** |
 | Kári | Faz **piadas** e ajuda: distrai, explica o truque | **Elogia** e ajuda: distrai, sem contar o truque |
-| Ponto fraco | Brilha quando exposto | Sem brilho; só observando |
+| Ponto fraco | Brilha quando exposto | Só brilha com o Sopro Parado |
 
 - Pedido do usuário: a vantagem na luta é a mesma nas duas; só mudam as dicas e o jeito de Kári.
+- Vencer um colosso sem levar golpe deixa Kári sem palavras por alguns segundos; depois, só: "...Certo."
 - Piadas são carinhosas, nunca humilham, e param nos momentos tristes. Elogios reagem ao que o jogador fez (aparar, esquivar no último instante, voltar depois de perder).
 - Frases variadas, sem repetir a mesma na mesma luta. Perto da água, Kári continua calado e ajuda só com gestos e voo.
 - Texto no menu: "Normal. (É difícil. Kári avisou.)"
@@ -458,10 +459,14 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 **Sopro Parado** (pedido: habilidade de caça em câmera lenta que mostra o ponto fraco; nome e regras são proposta)
 - O guerreiro já se afogou, então sabe prender o fôlego: o som abafa como debaixo d'água, a cor esfria e o tempo cai a 25%.
 - Os pontos fracos aparecem acesos: coração, pulmão e cabeça nos animais; juntas e partes colhíveis nos monstros.
-- Dura até 5 s, gasta uma barra própria que volta com acertos precisos, comida e descanso.
+- **Gasta fôlego** (ideia do usuário), a mesma barra da esquiva, das asas e da Costela; no código, `Vigor`. Segurar o botão usa, soltar guarda o resto. Barra cheia dura cerca de 4 s; na caça gasta mais devagar.
+- Zerar deixa o guerreiro ofegante, 1 s sem esquivar. O primeiro disparo da Costela durante o Sopro não gasta fôlego. Comida e poções aumentam o fôlego.
+- Som: só o coração, mais rápido conforme o fôlego acaba.
 - Evolui em 4 níveis: ver; marcar um ponto; marcar até 4 e disparar em sequência; ver rastros, cheiro e trajetória do animal.
-- Recuperar os olhos (colosso 2) aumenta a duração.
-- Nos colossos, só acende um ponto fraco que o jogador já descobriu.
+- Recuperar os olhos (colosso 2) reduz o gasto.
+- **Nos colossos** (aprovado): com o ponto fraco escondido, mostra só pistas (a brasa de Hrimgar correndo para o pescoço, a direção do uivo de Skadvarg); com ele exposto, acende o ponto. O colosso fica lento, mas não para.
+- No Fácil o ponto exposto já brilha sozinho e o Sopro ajuda a mirar; no Normal, só brilha com o Sopro.
+- **O Vaso** também usa o Sopro Parado contra o jogador.
 
 **Cozinha:** 24 pratos. Assar na fogueira, cozinhar na panela, defumar. O tempo no fogo importa: cru, no ponto ou queimado. Pratos recuperam vida e fôlego e dão um bônus longo (frio, vigor, força, faro). Comer com alguém vale mais.
 
@@ -509,13 +514,16 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 
 **Na tela** (cada item pode ser ligado, desligado ou automático)
 ```
- [vida em runa]      N . . | . . O . . <> . . S        [relógio/clima]
- [vigor] [fúria/mana]     bússola com destino e distância
+ [vida: sempre]      N . . | . . O . . <> . . S        [relógio/clima]
+                          bússola com destino e distância
 
-                          (jogo)
+                      (herói) ) fôlego: só ao gastar
 
  [arma] [item rápido]                              ( minimapa )
 ```
+- **Vida** (pedido): a única barra sempre visível, pequena, no canto superior esquerdo.
+- **Fôlego** (pedido): só aparece ao gastar (correr, esquivar, bloquear, planar, Sopro Parado, Costela). É um arco fino ao lado do herói; some cerca de 1,5 s depois de encher. Pisca quando falta fôlego para a ação.
+- **Fúria, mana, arma e item rápido:** aparecem em luta ou ao usar, e somem depois.
 - **Bússola** no topo, no centro: pontos cardeais, destino da missão com distância, marcadores do jogador, perigo e o que Kári achou.
 - **Minimapa** redondo no canto inferior direito: ruas, NPCs importantes, inimigos vistos, zoom.
 

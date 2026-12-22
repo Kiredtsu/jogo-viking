@@ -243,8 +243,8 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 
 **Interfaces, produz:** `URunasHUD : UUserWidget` com `void Atualizar(const URunasAtributos&, const URunasArmaDados&, float RecargaCorvo)`.
 
-- [ ] **1.** Escrever testes: `Runas.HUD.Limites` (vida 0 e máxima → 0 e 1), `Runas.HUD.TextoTraduzivel` (nenhum texto fora da String Table).
-- [ ] **2.** Implementar: vida como água dentro de uma runa, vigor em arco, fúria, arma e forma, recarga do corvo, aviso de ataque fora da tela. Dicas de botão mudam sozinhas entre teclado e controle.
+- [ ] **1.** Escrever testes: `Runas.HUD.Limites` (vida 0 e máxima → 0 e 1), `Runas.HUD.TextoTraduzivel` (nenhum texto fora da String Table), `Runas.HUD.FolegoAparece` (parado e cheio → oculto; ao gastar → visível; cheio há 1,5 s → oculto), `Runas.HUD.VidaSempre` (sempre visível).
+- [ ] **2.** Implementar: vida como água dentro de uma runa, sempre visível no canto superior esquerdo; vigor em arco ao lado do herói, só enquanto gasta ou enche; fúria, arma e forma, recarga do corvo, aviso de ataque fora da tela. Dicas de botão mudam sozinhas entre teclado e controle.
 - [ ] **3.** Morte e retorno na arena em menos de 5 s. Pausa com continuar, reiniciar, volume, sensibilidade, tremor e sair.
 - [ ] **4.** `testar.ps1`. Esperado: tudo passa. Medir fps com 5 draugr em 1080p. Esperado: 60 ou mais; se não, registrar o número real e corrigir.
 - [ ] **5.** Entregar a arena ao usuário com esta lista: golpes têm peso? aparar é claro? câmera incomoda? Kári ajuda? algum golpe foi injusto? Ajustar valores e repetir.
