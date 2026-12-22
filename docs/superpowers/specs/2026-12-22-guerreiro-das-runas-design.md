@@ -199,7 +199,7 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 
 - Golpe leve, forte e carregado; aparar no tempo certo; esquiva; atordoar e finalizar; mirar alvo.
 - Peso: pausa no impacto, tremor direcional, reação do inimigo pelo lado do golpe.
-- Dificuldade justa: todo ataque tem aviso visual e sonoro. Três dificuldades e assistências.
+- Dificuldade justa: todo ataque tem aviso visual e sonoro. Duas dificuldades (Fácil e Normal, ver "Os oito colossos") e assistências.
 - Variedade: chutes, agarrões, arremessos, golpes de corrida e de queda, contra-ataques, finalizações diferentes por arma e inimigo, e uso do cenário (empurrar contra parede, fogueira, penhasco).
 - Inimigos em grupo se coordenam, recuam, chamam ajuda e reagem ao medo.
 - Bosses: escalar partes do corpo, quebrar o cenário, três fases, um ponto fraco a descobrir. Dano forte só no ponto fraco.
