@@ -498,7 +498,7 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 **Sopro Parado** (pedido: habilidade de caça em câmera lenta que mostra o ponto fraco; nome e regras são proposta)
 - O guerreiro já se afogou, então sabe prender o fôlego: o som abafa como debaixo d'água, a cor esfria e o tempo cai a 25%.
 - Os pontos fracos aparecem acesos: coração, pulmão e cabeça nos animais; juntas e partes colhíveis nos monstros.
-- **Gasta fôlego** (ideia do usuário), a mesma barra da esquiva, das asas e da Costela; no código, `Vigor`. Segurar o botão usa, soltar guarda o resto. Barra cheia dura cerca de 4 s; na caça gasta mais devagar.
+- **Gasta fôlego** (ideia do usuário), a mesma barra da esquiva, da metamorfose e da Costela; no código, `Vigor`. Segurar o botão usa, soltar guarda o resto. Barra cheia dura cerca de 4 s; na caça gasta mais devagar.
 - Zerar deixa o guerreiro ofegante, 1 s sem esquivar. O primeiro disparo da Costela durante o Sopro não gasta fôlego. Comida e poções aumentam o fôlego.
 - Som: só o coração, mais rápido conforme o fôlego acaba.
 - Evolui em 4 níveis: ver; marcar um ponto; marcar até 4 e disparar em sequência; ver rastros, cheiro e trajetória do animal.
@@ -527,21 +527,22 @@ Ideia do usuário, aprovada.
 
 | Templo | Desafio | Recompensa |
 |---|---|---|
-| Templo do Vento | Saltar entre pedras móveis e girar moinhos | **Asas de penas** (planar), na primeira fusão com Kári |
+| Templo do Vento | Saltar entre pedras móveis e girar moinhos | **Metamorfose** (planar), na primeira fusão com Kári |
 | Templo Virado | De cabeça para baixo: anda-se pelo teto | Runa rara |
 | Templo da Tempestade | Guiar raios até as portas com a âncora | Peça da armadura Dvergar (raio) |
 | Mirante Cego | Chefe: Hrafnkell, a torre de corvos | Memórias de Halvard |
 
-- **Asas de penas** (aprovado: no mundo todo): planar por pouco tempo, gastando fôlego. Segurar o botão de pular no ar abre; soltar fecha. As asas são o próprio Kári, fundido com Halvard (ver abaixo); só existem durante o voo, e a regra de não ter capa continua. Correntes de vento fazem subir. Não abrem em interiores baixos nem durante golpes.
-- **Fusão com Kári** (ideia do usuário, aprovada):
-  - Kári mergulha atrás de Halvard, se desfaz em penas pretas e elas formam duas asas curtas de corvo nas costas. Ao pousar, soltam-se, giram e viram Kári de novo. Entrada e saída rápidas (cerca de 0,4 s), sem tirar o controle do jogador.
-  - **Fusão malfeita** (pedido do usuário, no espírito de Crimson Desert): asas pequenas, tortas e falhadas, com cerca de 1,2 m de ponta a ponta, nunca asas grandes e perfeitas. Penas também brotam dos braços e dos ombros, e algumas se soltam durante o voo. Referência: `docs/referencias/fusao-kari-halvard.png`.
-  - A asa esquerda é mais curta e tem mais penas faltando, como a dele. As runas acendem e os olhos de Halvard ficam castanhos. Os dois conversam por dentro; perto do mar, silêncio.
+- **Metamorfose** (planar; no mundo todo; substitui as asas): Kári se funde com Halvard e o corpo dele muda para planar por pouco tempo, gastando fôlego. Segurar o botão de pular no ar começa; soltar termina. Correntes de vento fazem subir. Não acontece em interiores baixos nem durante golpes.
+  - **Sem asas** (decisão do usuário, depois de ver asas grandes e asas pequenas): nenhuma asa, em nenhum tamanho. O corpo é que muda: penas pretas curtas tomam braços, peito e pernas, os dedos de uma mão viram garras e as pernas soltam um rastro de penas. Uma metamorfose imperfeita: o lado esquerdo muda mais, o direito ainda mostra pele e runas. Referência: `docs/referencias/metamorfose-kari-halvard.png`.
+  - Kári mergulha atrás de Halvard e se desfaz em penas que grudam nele. Ao pousar, as penas se soltam, giram e viram Kári de novo. Entrada e saída rápidas (cerca de 0,4 s), sem tirar o controle do jogador.
+  - As runas acendem e os olhos de Halvard ficam castanhos. Os dois conversam por dentro; perto do mar, silêncio. A regra de não ter capa continua.
+  - As penas são uma camada por cima de qualquer uma das armaduras, para não precisar de uma versão por conjunto.
   - Enquanto fundidos, Kári não marca, não distrai e não assume a forma humana. Se estiver longe ou desligado nas opções, ele vem mesmo assim: planar nunca falha por causa dele.
-  - **Primeira fusão:** cutscene no Templo do Vento, depois do colosso 3. O chão desaba e Kári precisa confiar nele.
-  - **Sem transformação de luta** (decisão do usuário: já há muitos ataques). Com confiança alta, só o golpe de queda que já existe ganha as asas abertas.
+  - **Primeira metamorfose:** cutscene no Templo do Vento, depois do colosso 3. O chão desaba e Kári precisa confiar nele.
+  - **Sem transformação de luta** (decisão do usuário: já há muitos ataques). Com confiança alta, só o golpe de queda que já existe ganha o rastro de penas.
+- **Vozes** (pedido do usuário): Halvard **bem grave**, quente e calmo; Kári com voz de **cientista maluco**: aguda, rouca, elétrica, que acelera e ri sozinha.
 - **Queda:** Kári segura Halvard e o devolve à última pedra segura, com pequena perda de vida.
-- **Entrega** (aprovado): o **Templo do Vento** abre logo depois do **colosso 3**, com as asas; os outros vêm mais tarde e o Mirante Cego é o do colosso 6. Desde o começo, os templos são vistos ao longe. O mundo precisa estar pronto para ser visto do alto e para o jogador chegar planando a lugares novos.
+- **Entrega** (aprovado): o **Templo do Vento** abre logo depois do **colosso 3**, com a metamorfose; os outros vêm mais tarde e o Mirante Cego é o do colosso 6. Desde o começo, os templos são vistos ao longe. O mundo precisa estar pronto para ser visto do alto e para o jogador chegar planando a lugares novos.
 
 ### Direção visual
 Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho**. Detalhes são proposta.
@@ -604,7 +605,7 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 |---|---|
 | **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo, lobo e lebre com arco simples e Sopro Parado nível 1, colheita com 3 qualidades, 6 plantas, 5 pratos, 4 poções, acampamento básico, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa (dormir, salvar, baú, roupas), gravação. Área de 1 km² |
 | 2 | Mago, Costela, armaduras, aparência, todas as poções e pratos, acampamento completo, Hríma e a missão dela, Kári humano em combate, pets, mar capítulos 1 a 4, colossos 2 e 3, barco |
-| 3 | Templo do Vento e asas de penas, facções, guildas, trabalhos, mar capítulos 5 a 8, colossos 4 e 5 |
+| 3 | Templo do Vento e metamorfose, facções, guildas, trabalhos, mar capítulos 5 a 8, colossos 4 e 5 |
 | 4 | Yrsa e a Vila das Velas, templos Virado e da Tempestade, Mirante Cego, colossos 6 a 8 e finais |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |
 
