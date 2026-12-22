@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><title>Armas do guerreiro</title>
+<style>body{margin:0;background:#dfe3e2;font-family:Georgia,"DejaVu Serif",serif;color:#1d2628}
+#p{width:1600px;padding:50px 60px;box-sizing:border-box}h1{font-size:52px;margin:0 0 6px}.s{font-size:24px;margin:0 0 30px;color:#46565a}
+.r{margin-bottom:34px}.h{display:flex;align-items:baseline;gap:22px;margin-bottom:10px}.h b{font-size:34px}.h span{font-size:21px;color:#46565a}
+.g{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center}.c{background:linear-gradient(#f3f5f3,#cfd6d5);border-radius:6px;position:relative}
+.c svg{display:block;width:100%}.c i{display:block;padding:10px 20px 12px;background:#dfe3e2;font-style:normal;font-size:22px}.a{text-align:center;font-size:40px;color:#46565a}</style>
+<div id="p"><h1>As armas do guerreiro</h1><p class="s">Cada arma tem duas formas e muda no meio do combo. Esboço de referência: o modelo final será 3D e realista.</p><div id="o"></div></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9b4b7"/><stop offset=".25" stop-color="#6d7a7f"/><stop offset=".7" stop-color="#3a4549"/><stop offset="1" stop-color="#20282b"/></linearGradient>
+<linearGradient id="ed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef3f4"/><stop offset="1" stop-color="#7f8c90"/></linearGradient>
+<linearGradient id="wd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a37a4f"/><stop offset=".5" stop-color="#6f4b2c"/><stop offset="1" stop-color="#3b2614"/></linearGradient>
+<linearGradient id="bn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf3df"/><stop offset=".55" stop-color="#d8c7a1"/><stop offset="1" stop-color="#8d7850"/></linearGradient>
+<linearGradient id="ic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#9fd8ea"/><stop offset="1" stop-color="#2f7f9d"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d38a"/><stop offset=".5" stop-color="#b0832f"/><stop offset="1" stop-color="#5e4212"/></linearGradient>
+<linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0e2bf"/><stop offset="1" stop-color="#c4a878"/></linearGradient>
+<pattern id="lt" width="16" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><rect width="16" height="30" fill="#5a3420"/><rect width="3" height="30" fill="#2a160c"/><rect x="5" width="3" height="30" fill="#7d4d31"/></pattern>
+<filter id="gl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="6" dy="12" stdDeviation="8" flood-opacity=".35"/></filter>
+<filter id="rg" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence baseFrequency=".035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+</defs></svg>
+<script>
+const R={f:'M0 0V40M0 10L18 0M0 24L18 14',u:'M0 40V0L18 12V40',th:'M0 0V40M0 10L16 20L0 30',r:'M0 40V0L16 10L0 20L18 40',k:'M16 4L0 20L16 36',h:'M0 0V40M18 0V40M0 14L18 26',s:'M14 0L2 14L16 24L4 40',n:'M9 0V40M0 14L18 26',t:'M9 40V0M0 12L9 0L18 12',o:'M2 40L16 22L9 10L2 22L16 40',m:'M0 40V0L18 18M18 40V0L0 18',i:'M9 0V40'};
+const ru=(k,x,y,s=1,c='#2aa7d6',w=4,ro=0)=>`<path d="${R[k]}" transform="translate(${x} ${y}) rotate(${ro}) scale(${s})" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" filter="url(#gl)"/>`;
+const T=document.createElementNS('http://www.w3.org/2000/svg','path');
+const along=(d,st,f)=>{T.setAttribute('d',d);const L=T.getTotalLength();let o='',i=0;for(let l=0;l<=L;l+=st){const p=T.getPointAtLength(l),q=T.getPointAtLength(Math.min(L,l+1)),q0=T.getPointAtLength(Math.max(0,l-1));o+=f(p.x,p.y,Math.atan2(q.y-q0.y,q.x-q0.x)*180/Math.PI,i++,l/L)}return o};
+const chain=(d,s=1)=>along(d,21*s,(x,y,a,i)=>i%2?`<rect x="-15" y="-3.5" width="30" height="7" rx="3.5" transform="translate(${x} ${y}) rotate(${a}) scale(${s})" fill="#4b575b" stroke="#151b1d" stroke-width="1.5"/>`:`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})" fill="none"><rect x="-15" y="-9" width="30" height="18" rx="9" stroke="#151b1d" stroke-width="8"/><rect x="-15" y="-9" width="30" height="18" rx="9" stroke="#7d8a8f" stroke-width="4.5"/></g>`);
+const S=(b)=>`<svg viewBox="0 0 710 330">${b}</svg>`;
+const grip=(x,y,w,h=26)=>`<rect x="${x}" y="${y-h/2}" width="${w}" height="${h}" rx="9" fill="url(#lt)" stroke="#20120a" stroke-width="2"/>`;
+const band=(x,y,h=36,w=14)=>`<rect x="${x}" y="${y-h/2}" width="${w}" height="${h}" rx="4" fill="url(#gd)" stroke="#38260a" stroke-width="2"/>`;
+// 1 âncora
+const martelo=S(`<g filter="url(#sh)"><g transform="rotate(-9 355 165)">
+<rect x="60" y="153" width="470" height="24" rx="8" fill="url(#wd)" stroke="#20120a" stroke-width="2"/>${grip(95,165,190,30)}${band(82,165)}${band(285,165)}${band(400,165)}
+<circle cx="58" cy="165" r="19" fill="none" stroke="#1a2123" stroke-width="13"/><circle cx="58" cy="165" r="19" fill="none" stroke="#76848a" stroke-width="7"/>
+<g filter="url(#rg)"><path d="M474 62L604 50L628 78V252L604 280L474 268L492 224V106Z" fill="url(#st)" stroke="#12181a" stroke-width="4"/>
+<path d="M604 50L628 78V252L604 280L596 250V80Z" fill="url(#ed)" stroke="#12181a" stroke-width="2"/>
+<path d="M474 62C440 84 418 104 392 92C414 66 442 44 484 42L604 50Z" fill="url(#st)" stroke="#12181a" stroke-width="3"/><path d="M474 268C440 246 418 226 392 238C414 264 442 286 484 288L604 280Z" fill="url(#st)" stroke="#12181a" stroke-width="3"/></g>
+<rect x="462" y="136" width="46" height="58" rx="6" fill="url(#gd)" stroke="#38260a" stroke-width="2"/>
+${ru('th',536,82,1)}${ru('r',536,145,1)}${ru('u',536,208,1)}</g></g>`);
+const ancora=S(`<g filter="url(#sh)">${chain('M330 150C270 60 210 60 190 130C168 215 90 250 60 190C45 150 80 110 120 118',.95)}
+<g transform="translate(130 118) rotate(20)">${grip(-5,0,95,28)}${band(-14,0)}${band(86,0)}</g>
+<g transform="rotate(-9 480 165)"><circle cx="352" cy="165" r="22" fill="none" stroke="#12181a" stroke-width="14"/><circle cx="352" cy="165" r="22" fill="none" stroke="#76848a" stroke-width="8"/>
+<g filter="url(#rg)"><rect x="372" y="149" width="230" height="32" fill="url(#st)" stroke="#12181a" stroke-width="3"/><rect x="396" y="92" width="24" height="146" rx="8" fill="url(#wd)" stroke="#20120a" stroke-width="3"/>
+<path d="M600 128C640 140 652 190 600 202L588 192C560 250 528 272 480 288L470 306L420 262L486 248C530 236 552 214 566 180V150C552 116 530 94 486 82L420 68L470 24L480 42C528 58 560 80 588 138Z" fill="url(#st)" stroke="#12181a" stroke-width="4"/>
+<path d="M420 68L470 24L474 40L446 66Z" fill="url(#ed)"/><path d="M420 262L470 306L474 290L446 264Z" fill="url(#ed)"/></g>
+${band(392,165,50,32)}${ru('th',450,150,.75)}${ru('r',490,150,.75)}${ru('u',530,150,.75)}</g></g>`);
+// 2 costela
+const rib='M0 0C62 -18 140 -12 206 44C232 68 246 92 268 86C254 104 232 104 210 88C140 32 70 14 4 28Z';
+const arco=S(`<g filter="url(#sh)"><path d="M205 36L355 165M355 165L205 294" stroke="#6b5a40" stroke-width="3" transform="translate(0 0)" opacity="0"/>
+<path d="M342 26L150 165L342 304" fill="none" stroke="#3f3626" stroke-width="3"/>
+<g filter="url(#rg)" transform="translate(449 0) scale(-.6 1) translate(-449 0)"><path d="M440 150C452 98 500 66 560 50C590 42 604 30 632 22C628 44 612 58 588 66C536 84 484 108 470 156Z" transform="translate(-8 0)" fill="url(#bn)" stroke="#3f3219" stroke-width="3"/>
+<path d="M440 180C452 232 500 264 560 280C590 288 604 300 632 308C628 286 612 272 588 264C536 246 484 222 470 174Z" transform="translate(-8 0)" fill="url(#bn)" stroke="#3f3219" stroke-width="3"/></g>
+<rect x="432" y="122" width="34" height="86" rx="10" fill="url(#lt)" stroke="#20120a" stroke-width="2"/><rect x="428" y="112" width="42" height="14" rx="4" fill="url(#gd)" stroke="#38260a" stroke-width="2"/><rect x="428" y="204" width="42" height="14" rx="4" fill="url(#gd)" stroke="#38260a" stroke-width="2"/>
+<g><rect x="150" y="162" width="400" height="6" fill="url(#wd)" stroke="#20120a"/><path d="M550 150L604 165L550 180L562 165Z" fill="url(#ed)" stroke="#12181a" stroke-width="2"/><path d="M156 162L182 142H216L200 162ZM156 168L182 188H216L200 168Z" fill="#2b3033"/></g>
+${ru('n',392,72,.55,'#d9822b',4,28)}${ru('s',384,240,.55,'#d9822b',4,-28)}</g><text x="70" y="172" font-size="20" fill="#46565a"></text>`);
+const lam=`<g filter="url(#rg)"><path d="M0 -14C90 -40 210 -44 300 24C330 48 344 58 366 52C346 84 312 82 284 62C200 6 100 4 0 16Z" fill="url(#bn)" stroke="#3f3219" stroke-width="3"/><path d="M40 11C110 2 204 10 284 62C306 78 330 80 350 70C322 76 306 62 284 48C204 -4 110 -6 40 11Z" fill="#fffaf0" stroke="#8d7850"/></g>${grip(-104,1,104,30)}${band(-116,1,40)}${band(-6,1,46)}`;
+const laminas=S(`<g filter="url(#sh)"><g transform="translate(190 92) rotate(4)">${lam}${ru('n',90,-22,.6,'#d9822b')}${ru('s',150,-20,.6,'#d9822b')}</g><g transform="translate(250 262) rotate(-12) scale(1 -1)">${lam}</g></g>`);
+// 3 língua
+const wp='M196 196C270 120 330 60 410 90C500 124 410 250 510 262C600 270 660 190 640 120C626 74 580 66 566 96';
+const cabo=(x,y,a)=>`<g transform="translate(${x} ${y}) rotate(${a})">${grip(-130,0,120,30)}${band(-142,0,42)}${band(-14,0,48,18)}<path d="M4 -20C24 -28 34 -14 28 0C34 14 24 28 4 20Z" fill="url(#gd)" stroke="#38260a" stroke-width="2"/></g>`;
+const gotas=along(wp,34,(x,y,a,i)=>`<circle cx="${x+((i*37)%50)-25}" cy="${y+((i*53)%60)-30}" r="${2+(i*7)%5}" fill="#6fc0dd" stroke="#1f6e8c" stroke-width="1"/>`);
+const chicote=S(`<g filter="url(#sh)">${along(wp,3,(x,y,a,i,t)=>`<circle cx="${x}" cy="${y}" r="${17*(1-t)+3}" fill="#14506b"/>`)}${along(wp,3,(x,y,a,i,t)=>`<circle cx="${x}" cy="${y}" r="${14*(1-t)+2}" fill="#3b9cc0"/>`)}${along(wp,3,(x,y,a,i,t)=>`<circle cx="${x-3*(1-t)}" cy="${y-5*(1-t)+Math.sin(i*.16)*3}" r="${4.5*(1-t)+1}" fill="#d9f5ff"/>`)}${gotas}${cabo(178,212,-42)}</g>`);
+const lanca=S(`<g filter="url(#sh)"><g transform="rotate(-13 355 165)"><path d="M40 158L470 154L486 165L470 176L40 172L18 165Z" fill="url(#ic)" stroke="#1f6e8c" stroke-width="2.5"/><path d="M120 156L150 165L120 174M300 156L330 165L300 175" stroke="#fff" stroke-width="2" fill="none"/>
+<path d="M470 165L506 118L560 132L692 165L560 198L506 212Z" fill="url(#ic)" stroke="#1f6e8c" stroke-width="3"/><path d="M470 165H692M506 118L540 165L506 212M560 132L590 165L560 198" stroke="#fff" stroke-width="2" fill="none" opacity=".9"/>
+<path d="M480 150L452 110L500 138ZM480 180L452 222L500 192Z" fill="url(#ic)" stroke="#1f6e8c" stroke-width="2"/>${grip(190,165,120,30)}${band(180,165,40)}${band(306,165,40)}${ru('i',372,150,.75,'#1590c4')}${ru('u',400,150,.75,'#1590c4')}</g></g>`);
+// 4 livro
+const ln=(x,y,w)=>[0,1,2,3,4,5].map(i=>`<path d="M${x} ${y+i*17}h${w-(i*29)%40}" stroke="#6e5330" stroke-width="3" stroke-dasharray="${8+i*3} 6"/>`).join('');
+const livro=S(`<g filter="url(#sh)"><path d="M160 176L350 206L540 176V304L350 322L160 304Z" fill="#3a2114" stroke="#170b05" stroke-width="4"/><path d="M172 160C230 146 310 158 350 190V310C310 288 230 282 172 292Z" fill="url(#pg)" stroke="#5a4322" stroke-width="2"/><path d="M528 160C470 146 390 158 350 190V310C390 288 470 282 528 292Z" fill="url(#pg)" stroke="#5a4322" stroke-width="2"/>
+<g transform="skewY(6)">${ln(198,162,120)}</g><g transform="skewY(-6)">${ln(384,240,120)}</g><path d="M350 190V318" stroke="#5a4322" stroke-width="4"/><path d="M160 176l26 4v-22zM540 176l-26 4v-22z" fill="url(#gd)"/></g>
+${ru('f',210,70,1.2,'#e0701c',5,-12)}${ru('h',290,40,1.3,'#2aa7d6',5,6)}${ru('s',376,52,1.4,'#c79a12',5,-6)}${ru('t',462,66,1.2,'#3d9a4b',5,10)}`);
+const ks=Object.keys(R);const circ=S(`<g transform="translate(355 165)"><g filter="url(#gl)" fill="none" stroke="#1d9ac9"><circle r="146" stroke-width="5"/><circle r="102" stroke-width="3"/><circle r="38" stroke-width="3"/>${[0,1,2,3,4,5,6,7].map(i=>`<path transform="rotate(${i*45})" d="M0 -38V-98M-14 -98V-84H14V-98M-10 -66H10" stroke-width="4" stroke-linecap="round"/>`).join('')}</g>
+${ks.map((k,i)=>`<g transform="rotate(${i*30}) translate(-8 -139)">${ru(k,0,0,.75,'#157fa8',5)}</g>`).join('')}${ru('m',-13,-24,1.3,'#e0701c',5)}</g>`);
+const D=[['Âncora do Afogado','Sua arma principal. É a âncora que afundou você.','Martelo: lento e pesado',martelo,'Âncora com corrente: puxa e atinge de longe',ancora],['Costela','Feita do osso de um colosso.','Arco: atira de longe',arco,'Duas lâminas: rápidas, de perto',laminas],['Língua de Rán','Um presente suspeito da voz da água.','Chicote de água: prende e varre grupos',chicote,'Lança de gelo: congela no golpe final',lanca],['Livro de Pele','A arma do mago.','Runas soltas: fogo, gelo, raio, cura',livro,'Círculo: junta as runas em uma magia forte',circ]];
+o.innerHTML=D.map(d=>`<div class="r"><div class="h"><b>${d[0]}</b><span>${d[1]}</span></div><div class="g"><div class="c">${d[3]}<i>${d[2]}</i></div><div class="a">⇄</div><div class="c">${d[5]}<i>${d[4]}</i></div></div></div>`).join('');
+</script></html>

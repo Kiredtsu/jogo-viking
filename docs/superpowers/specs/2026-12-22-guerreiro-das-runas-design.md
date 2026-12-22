@@ -125,6 +125,8 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 ### Armas
 Trocam de forma no meio do combo. As demais surgem de cada colosso.
 
+Esboço de referência: `docs/referencias/armas.png`.
+
 | Arma | Formas | Diferencial |
 |---|---|---|
 | **Âncora do Afogado** | Martelo / âncora com corrente | Puxa inimigos e a si mesmo |
