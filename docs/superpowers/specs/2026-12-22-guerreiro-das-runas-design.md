@@ -187,7 +187,7 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 - Pausar, pular e rever no menu; legendas sempre disponíveis.
 - **Prólogo gravado como filme** (aprovado): as cenas principais do prólogo são renderizadas antes, em qualidade máxima (Movie Render Queue), porque a roupa é sempre Trapos. É a exceção à regra do tempo real; as demais cenas continuam no motor, com a roupa do jogador. A passagem do vídeo para o jogo deve casar câmera, luz e pose, sem corte visível.
 - **Estilo de cinema** (pedido): tela larga com faixas, fundo desfocado, closes, movimentos lentos, atuação no olhar e na respiração, música própria.
-- **Primeira cena a produzir** (aprovado): Halvard acordando no fundo do mar, cerca de 1 minuto. Serve de padrão de qualidade para as outras. Legendas até haver vozes.
+- **Primeira cena a produzir** (aprovado): Halvard acordando no fundo do mar, cerca de 1 minuto. Serve de padrão de qualidade para as outras. Legendas até haver vozes. Roteiro (proposta): `docs/roteiros/cena-01-acordar.md`.
 - **Etapa 1:** o acordar no fundo do mar; a saída na tempestade com o reencontro com Kári; a chegada na feira; a revelação de Hrimgar; matar ou selar (duas versões); a mão que volta. Cerca de 8 minutos.
 
 ## 4. Personagem
@@ -532,7 +532,7 @@ Ideia do usuário, aprovada.
 | Templo da Tempestade | Guiar raios até as portas com a âncora | Peça da armadura Dvergar (raio) |
 | Mirante Cego | Chefe: Hrafnkell, a torre de corvos | Memórias de Halvard |
 
-- **Metamorfose** (planar; no mundo todo; substitui as asas): Kári se funde com Halvard e o corpo dele muda para planar por pouco tempo, gastando fôlego. Segurar o botão de pular no ar começa; soltar termina. Correntes de vento fazem subir. Não acontece em interiores baixos nem durante golpes.
+- **Metamorfose** (aprovada; planar; no mundo todo; substitui as asas): Kári se funde com Halvard e o corpo dele muda para planar por pouco tempo, gastando fôlego. Segurar o botão de pular no ar começa; soltar termina. Correntes de vento fazem subir. Não acontece em interiores baixos nem durante golpes.
   - **Sem asas** (decisão do usuário, depois de ver asas grandes e asas pequenas): nenhuma asa, em nenhum tamanho. O corpo é que muda: penas pretas curtas tomam braços, peito e pernas, os dedos de uma mão viram garras e as pernas soltam um rastro de penas. Uma metamorfose imperfeita: o lado esquerdo muda mais, o direito ainda mostra pele e runas. Referência: `docs/referencias/metamorfose-kari-halvard.png`.
   - Kári mergulha atrás de Halvard e se desfaz em penas que grudam nele. Ao pousar, as penas se soltam, giram e viram Kári de novo. Entrada e saída rápidas (cerca de 0,4 s), sem tirar o controle do jogador.
   - As runas acendem e os olhos de Halvard ficam castanhos. Os dois conversam por dentro; perto do mar, silêncio. A regra de não ter capa continua.
