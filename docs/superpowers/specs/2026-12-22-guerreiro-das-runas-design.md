@@ -221,6 +221,24 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 - Aparecem com a etapa 2 (Vættir, trolls), 3 (Dvergar, Álfar) e 4 (Sedentos, Huldra, Nøkk, Mara).
 - Na etapa 1, há um único sinal: uma luz de Vættir na mata, que some se o jogador correr até ela.
 
+**Regiões e recompensas de vila** (pedido: criaturas com região própria e missões secundárias; cada vila recompensa com espaço, item, moeda ou moradia. A tabela é sugestão, aberta a mudança)
+
+| Região | Quem vive lá | Missão secundária | Moradia | Recompensa única |
+|---|---|---|---|---|
+| **Skarnvik**, costa | Humanos | Reerguer o cais | Cabana | +1 espaço de item rápido |
+| **Musgo Velho**, floresta | Vættir, Huldra | Achar a luz que se perdeu do bando | Casa na árvore | +1 espaço de poção |
+| **Queixo de Pedra**, desfiladeiro | Trolls | Resolver a briga entre dois irmãos trolls por uma ponte | Caverna mobiliada | +20 de carga |
+| **Fundoforja**, minas | Dvergar | Reacender o forno e tirar mineiros presos | Quarto sobre a forja | +1 espaço de runa na arma |
+| **Alvheim Baixa**, geleira | Álfar | Traduzir uma canção que ninguém lembra | Torre de gelo | +1 espaço de magia ou golpe especial |
+| **Vila das Velas**, pântano | Sedentos | Descobrir quem apaga o fogo dos vizinhos, e por quê | Solar noturno | +1 espaço de amuleto |
+| **Rio do Violino**, vale | Nøkk, humanos | Dueto com o músico do rio | Casa-barco | Barco melhor e +1 vara de pesca |
+
+- **Amizade em 5 níveis por região:** 1 moedas e desconto; 2 receita ou item raro; 3 moradia; 4 recompensa única; 5 armadura do povo, festa em sua homenagem e um aliado para chamar em luta.
+- Cada região tem de 5 a 8 missões secundárias e um evento próprio.
+- Toda moradia permite dormir, salvar, trocar de roupa e viajar; o baú é o mesmo em todas. Aluguel de quartos rende moedas.
+- Recompensa nunca se perde, e nenhuma missão trava outra região.
+- Etapa 1 entrega só Skarnvik, até o nível 3.
+
 **Sopro Parado** (pedido: habilidade de caça em câmera lenta que mostra o ponto fraco; nome e regras são proposta)
 - O guerreiro já se afogou, então sabe prender o fôlego: o som abafa como debaixo d'água, a cor esfria e o tempo cai a 25%.
 - Os pontos fracos aparecem acesos: coração, pulmão e cabeça nos animais; juntas e partes colhíveis nos monstros.
