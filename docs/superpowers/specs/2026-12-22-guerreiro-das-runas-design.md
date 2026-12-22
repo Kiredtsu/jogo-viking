@@ -541,6 +541,9 @@ Ideia do usuário, aprovada.
   - **Primeira metamorfose:** cutscene no Templo do Vento, depois do colosso 3. O chão desaba e Kári precisa confiar nele.
   - **Sem transformação de luta** (decisão do usuário: já há muitos ataques). Com confiança alta, só o golpe de queda que já existe ganha o rastro de penas.
 - **Vozes** (pedido do usuário): Halvard **bem grave**, quente e calmo; Kári com voz de **cientista maluco**: aguda, rouca, elétrica, que acelera e ri sozinha.
+  - **Só legendas até 11 de janeiro de 2027** (aprovado), quando os créditos do ElevenLabs voltam. Vozes gratuitas foram testadas e recusadas pelo usuário: robóticas demais.
+  - Depois: teste curto da mesma conversa (Kári e Halvard na metamorfose) com 2 ou 3 vozes para cada um; o usuário escolhe.
+  - Opção para Kári: uma pessoa atua e a IA troca só o timbre. Dubladores reais servem como referência de estilo; nunca copiar a voz de alguém sem autorização.
 - **Queda:** Kári segura Halvard e o devolve à última pedra segura, com pequena perda de vida.
 - **Entrega** (aprovado): o **Templo do Vento** abre logo depois do **colosso 3**, com a metamorfose; os outros vêm mais tarde e o Mirante Cego é o do colosso 6. Desde o começo, os templos são vistos ao longe. O mundo precisa estar pronto para ser visto do alto e para o jogador chegar planando a lugares novos.
 
