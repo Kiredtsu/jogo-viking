@@ -33,6 +33,15 @@ Escolhida: mistura das três ideias. Cada boss devolve uma parte do corpo, ajuda
 4. Ele anda no fundo do mar entre barcos afundados (tutorial de movimento) e sai na praia sob tempestade (tutorial de combate).
 5. Chega a Skarnvik em dia de feira: gente, música, cheiro de peixe e pão. Depois do silêncio do mar, é o primeiro lugar quente do jogo.
 
+### O herói (proposta)
+- Filho de um construtor de barcos de Skarnvik. Aprendeu a entalhar runas em cascos para proteger quem saía ao mar; daí o título "Guerreiro das Runas".
+- Não queria a guerra. Foi porque os amigos foram, e prometeu às famílias trazer todos de volta. Virou capitão de 12 homens e mulheres, com Kári como braço direito.
+- Na última noite, a nau quebrou na tempestade. A voz da água ofereceu salvar a tripulação. Ele jurou. Ela afogou todos.
+- Acorda dez anos depois. Em Skarnvik quase ninguém o reconhece por causa do elmo; os mais velhos acham a voz familiar.
+- Personalidade: fala pouco, humor seco, gentil com crianças e animais, teimoso, carrega culpa por algo que não fez.
+- Arco: começa querendo o corpo de volta, passa a querer a verdade, termina escolhendo quem vai ser.
+- **Nome:** no começo a vila o chama de "Afogado". O nome verdadeiro volta em pedaços e só é dito inteiro no fim. Candidato recomendado: **Halvard**; aguarda escolha do usuário.
+
 ### A verdade, revelada aos poucos
 - A voz é **Rán-Mor**, a Mãe Afogada, presa no fundo do mar e sem corpo.
 - Na última noite da guerra, ela prometeu salvar os companheiros do guerreiro em troca de um juramento. Ele aceitou por eles. Ela afogou todos: o que queria era o corpo dele.
