@@ -248,7 +248,7 @@ Pedido: colher peles de animais, monstros e bosses, carne para vários pratos, p
 ### Mar: "A Rota dos que Não Voltaram"
 Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história própria com a liberdade de Assassin's Creed Black Flag. O Kraken serve só para um susto e uma guerra. O resto é proposta.
 
-**História.** O guerreiro acha o casco da nau que o afogou, a *Última Palavra*, e a reconstrói. No porão há um mapa com sete ilhas, na letra dele mesmo. Alguém fez essa rota antes, e ele não lembra. Cada ilha tem uma página do diário de bordo.
+**História.** O guerreiro acha o casco da nau que o afogou, com o nome apagado pela água, e a reconstrói. No porão há um mapa com sete ilhas, na letra dele mesmo. Alguém fez essa rota antes, e ele não lembra. Cada ilha tem uma página do diário de bordo.
 
 | Capítulo | Missão | O que acontece |
 |---|---|---|
@@ -260,6 +260,12 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 | 6 | **As Velas Negras** | Frota do capitão Hakon Meia-Maré disputa o mapa: perseguição, abordagem, duelo |
 | 7 | **A Guerra do Kraken** | Hakon acorda o Kraken. Inimigos viram aliados por uma noite; batalha com vários barcos, tempestade e tentáculos |
 | 8 | **Última Página** | A ilha que não está no mapa; o diário revela para quem a rota foi feita |
+
+**Nome do barco** (pedido: o guerreiro esqueceu que tinha um barco, então o jogador escolhe o nome durante a missão)
+- No casco só restam riscos ilegíveis. No fim do capítulo 1, o jogador entalha o nome novo em cutscene; o teclado do jogo aceita até 20 letras e há sugestões prontas.
+- O nome aparece no casco, no mapa, no diário e nas legendas. Nas falas gravadas, a tripulação diz "o barco" ou "ela", para nunca soar errado.
+- Pode ser trocado depois em qualquer estaleiro.
+- No capítulo 8, o diário revela o nome antigo, e o jogador decide: manter o seu, voltar ao antigo ou entalhar os dois.
 
 **Kraken:** aparece só nos capítulos 4 e 7. Não é colosso nem caça, e não volta depois. Vencer é fazê-lo recuar; ele nunca é visto inteiro.
 
