@@ -516,11 +516,13 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 | Mesa da taverna | Jogo de tabuleiro que imita o primeiro protótipo | 1 |
 | Penhasco alto | Monte de feno embaixo; pular nele funciona uma vez só | 2 |
 | Mirante ao pôr do sol | Caçador com tosse, sozinho; sentar ao lado dele, em silêncio | 2 |
+| Perto do caçador do mirante | **Chapéu de cowboy** (pedido): couro gasto, pendurado em um galho. Item colecionável e **equipável** no lugar do elmo, com qualquer armadura. Só aparência, sem força extra. Desenho próprio, sem copiar o de outro jogo | 2 |
 | Ao pousar da metamorfose | Raramente, Halvard volta com uma pena no nariz | 3 |
 | Templo no céu | Jardim com cavalo de pedra e frutas brancas | 3 |
 | Arena vazia | Uma flecha no chão que volta para o lugar | 4 |
 | Bem escondida | Pedra de runas com o nome do criador, **Kiredtsu** (escolhido pelo usuário), entalhado em runas: ᚲᛁᚱᛖᛞᛏᛊᚢ. Ao chegar perto, as runas acendem e a legenda mostra "Kiredtsu" | 1 |
 
+- **Chapéu de cowboy, detalhes** (proposta): fica no galho só depois que o jogador se senta com o caçador até o sol se pôr; na manhã seguinte o caçador foi embora e o chapéu ficou. Aparece na coleção como "Chapéu de Terra Distante". Com ele, Halvard toca a aba ao cumprimentar, os moradores estranham, e ele voa em queda forte ou golpe pesado, mas sempre volta ao inventário. Pode ser usado em cutscenes, menos no prólogo gravado.
 - **Easter eggs secretos** (pedido: o usuário quer descobrir jogando): em `docs/segredos/NAO-ABRIR-spoilers.md`, com a mesma regra do segredo dos povos. Só citar pelos códigos (S1, S2...) e nunca contar o conteúdo.
 
 **Segredo dos povos** (pedido: a relação entre os povos deve ser surpresa, descoberta só jogando)
