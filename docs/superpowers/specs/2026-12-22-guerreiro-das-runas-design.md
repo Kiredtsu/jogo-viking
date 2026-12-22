@@ -28,10 +28,12 @@ Escolhida: mistura das três ideias. Cada boss devolve uma parte do corpo, ajuda
 
 ### Prólogo: "Afogado"
 1. Tela preta, água. Uma voz de mulher sussurra: *"Você ainda está quente. Que desperdício."*
-2. O guerreiro acorda no fundo de um fiorde. Sob a armadura não há corpo, só água escura e runas. Ele não lembra o próprio nome.
+2. O guerreiro acorda no fundo de um fiorde. O corpo está pálido e magro, e a mão direita é só água escura e runas (proposta; substitui a ideia antiga de não haver corpo, que não combina com o rosto visível). Ele não lembra o próprio nome.
 3. A voz oferece um trato: *"Oito me roubaram. Oito têm pedaços de você. Vá buscar, e eu costuro você de volta."*
-4. Ele anda no fundo do mar entre barcos afundados (tutorial de movimento) e sai na praia sob tempestade (tutorial de combate).
-5. Chega a Skarnvik em dia de feira: gente, música, cheiro de peixe e pão. Depois do silêncio do mar, é o primeiro lugar quente do jogo.
+4. Ele anda no fundo do mar entre barcos afundados (tutorial de movimento) e sai na praia de areia preta sob tempestade (tutorial de combate). Um corvo com argola de bronze o espera e não fala nada, porque a água escuta. Só longe do mar ele diz a primeira frase (proposta): *"Dez anos. Você demorou."*
+5. Chega a Skarnvik em dia de feira: gente, música, cheiro de peixe e pão. Depois do silêncio do mar, é o primeiro lugar quente do jogo. A chegada é do alto de um morro florido, com a vila, o fiorde e as montanhas à vista.
+
+Referência: `docs/referencias/prologo-cenario.png` (clima, cor e lugar das três cenas; acabamento final realista).
 
 ### O herói (proposta)
 - Filho de um construtor de barcos de Skarnvik. Aprendeu a entalhar runas em cascos para proteger quem saía ao mar; daí o título "Guerreiro das Runas".
