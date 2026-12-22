@@ -40,7 +40,9 @@ Escolhida: mistura das três ideias. Cada boss devolve uma parte do corpo, ajuda
 - Acorda dez anos depois. Em Skarnvik quase ninguém o reconhece por causa do elmo; os mais velhos acham a voz familiar.
 - Personalidade: fala pouco, humor seco, gentil com crianças e animais, teimoso, carrega culpa por algo que não fez.
 - Arco: começa querendo o corpo de volta, passa a querer a verdade, termina escolhendo quem vai ser.
-- **Nome:** no começo a vila o chama de "Afogado". O nome verdadeiro volta em pedaços e só é dito inteiro no fim. Candidato recomendado: **Halvard**; aguarda escolha do usuário.
+- **Nome: Halvard** (escolhido pelo usuário). No começo a vila o chama de "Afogado". O nome volta em pedaços e só é dito inteiro no fim.
+- **Como o nome volta** (proposta): Kári quase o diz e se cala; a mulher do cais canta uma cantiga sobre "Hal"; as runas do casco mostram só o final; um velho o chama pelo nome do pai. Depois do colosso 8, Kári o diz inteiro pela primeira vez.
+- **Regra:** até lá, menus, legendas e falas usam "Afogado". "Halvard" não pode aparecer na interface, no nome da gravação nem nas conquistas antes da hora.
 
 ### A verdade, revelada aos poucos
 - A voz é **Rán-Mor**, a Mãe Afogada, presa no fundo do mar e sem corpo.
