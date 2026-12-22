@@ -524,6 +524,7 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 - **Vida** (pedido): a única barra sempre visível, pequena, no canto superior esquerdo.
 - **Fôlego** (pedido): só aparece ao gastar (correr, esquivar, bloquear, planar, Sopro Parado, Costela). É um arco fino ao lado do herói; some cerca de 1,5 s depois de encher. Pisca quando falta fôlego para a ação.
 - **Fúria, mana, arma e item rápido:** aparecem em luta ou ao usar, e somem depois.
+- **Bússola e minimapa** (pedido): só ao explorar. Somem quando a luta começa e voltam cerca de 2 s depois que ela acaba; também ficam ocultos em cutscenes e nas lutas de colosso. Aviso de ataque fora da tela continua na luta.
 - **Bússola** no topo, no centro: pontos cardeais, destino da missão com distância, marcadores do jogador, perigo e o que Kári achou.
 - **Minimapa** redondo no canto inferior direito: ruas, NPCs importantes, inimigos vistos, zoom.
 
