@@ -37,6 +37,20 @@ Escolhida: mistura das três ideias. Cada boss devolve uma parte do corpo, cura 
 - As curas são reais, mas cada pessoa curada vira uma porta para ela. Começa com sede, depois sonhos iguais, depois a voz dela na boca deles.
 - Quando o corpo estiver completo, é ela quem vai vesti-lo.
 
+### O corvo
+Pedido: a água continua como voz misteriosa; o corvo é um amigo antigo de guerra, ajuda em alguns momentos e é útil no jogo. O resto é proposta.
+
+- **Kári** lutou ao lado do guerreiro e morreu na mesma noite. Voltou como corvo e lembra o que o guerreiro esqueceu.
+- A água mente com doçura; Kári diz a verdade, mas esconde uma parte: ele ajudou a criar os selos.
+- Ele não fala perto da água, porque ela escuta. Esse silêncio também avisa o jogador do perigo.
+- **Exploração:** voa até o objetivo, marca caça, ervas e inimigos vistos do alto, e acha segredos.
+- **Combate:** distrai um inimigo ou bica os olhos para abrir a guarda; tem tempo de recarga.
+- **Bosses:** circula perto do ponto fraco se o jogador demorar a descobrir. Pode ser desligado.
+- **Vila:** rouba chaves e objetos pequenos, e avisa quando alguém o segue.
+- **Evolução:** a confiança dele muda com as escolhas. Matar muitos colossos o afasta; selar o aproxima e libera ajudas novas.
+- **Colosso 6:** a torre de corvos é feita dos companheiros mortos dos dois; Kári se recusa a atacar.
+- **Finais:** em O Vaso, só ele percebe que não é mais você. Em O Nono Selo, fica de guarda. Em A Maré, luta ao seu lado.
+
 ### Os oito colossos
 
 | # | Colosso | Templo | Ponto fraco | Devolve | Cura | Consequência |
@@ -95,6 +109,7 @@ Poucos botões; o resto vem de contexto e de segurar.
 | Interagir, escalar, finalizar | E | A |
 | Roda: armas, poções, magias | Tab (segurar) | LT (segurar) |
 | Usar item rápido | R | X |
+| Comando ao corvo | F | Direcional para cima |
 | Mirar alvo | Botão do meio | R3 |
 | Mapa, inventário, missões | M (abas) | View |
 | Pausa e configurações | Esc | Menu |
@@ -121,6 +136,7 @@ Menu inicial, novo jogo com classe, continuar, 3 espaços de gravação e autosa
 - Vozes em português do Brasil, com atuação natural.
   - Água: feminina, sussurrada, íntima, com camadas de água.
   - Guerreiro: masculina, grave, quente e aveludada; fala pouco.
+  - Kári: masculina, rouca, seca, com humor de veterano.
 - Trilha em camadas que cresce com o combate e um tema por colosso.
 - Vozes geradas são aprovadas por amostra antes de gravar o roteiro. Sem crédito, as falas ficam só com legenda; nunca voz sintética provisória na versão entregue.
 
@@ -128,7 +144,7 @@ Menu inicial, novo jogo com classe, continuar, 3 espaços de gravação e autosa
 
 | Etapa | Entrega jogável |
 |---|---|
-| **1. Fatia completa** | Prólogo, guerreiro novo, Âncora, controles, Skarnvik com 6 NPCs e Orm, 3 missões, caça ao cervo e lobo, Salão Soterrado, Hrimgar, clima e dia/noite, menus e gravação. Área de 1 km² |
+| **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs e Orm, 3 missões, caça ao cervo e lobo, Salão Soterrado, Hrimgar, clima e dia/noite, menus e gravação. Área de 1 km² |
 | 2 | Mago, Costela, armaduras, poções, colossos 2 e 3, barco |
 | 3 | Facções, guildas, trabalhos, colossos 4 e 5 |
 | 4 | Colossos 6 a 8 e finais |
