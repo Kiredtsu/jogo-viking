@@ -1,6 +1,6 @@
 # O Guerreiro das Runas: design
 
-Status: **proposta, aguardando aprovação**. "Pedido" marca o que foi pedido; "Proposta" marca o que foi preenchido por Claude e pode ser trocado.
+Status: **aprovado em 22/12/2026**. "Pedido" marca o que foi pedido; "Proposta" marca o que foi preenchido por Claude e pode ser trocado.
 
 ## 1. Intenção
 
