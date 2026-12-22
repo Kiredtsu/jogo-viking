@@ -4,7 +4,9 @@ Status: **proposta, aguardando aprovação**. "Pedido" marca o que foi pedido; "
 
 ## 1. Intenção
 
-Pedido: RPG de ação nórdico, sombrio, em mundo aberto, em Unreal Engine 5, só para PC (teclado/mouse e controle). Combate com peso inspirado em God of War, bosses colossais com ponto fraco, escolhas com consequência, efeitos exagerados com movimento suave.
+Pedido: RPG de ação nórdico, sombrio, em mundo aberto, em Unreal Engine 5, só para PC (teclado/mouse e controle). Combate com peso inspirado em God of War; variedade de combate, movimento, interação e exploração inspirada em Crimson Desert; bosses colossais com ponto fraco; escolhas com consequência; cutscenes cinematográficas; efeitos exagerados com movimento suave.
+
+Pedido: o sombrio fica na história, nos templos e na natureza. As vilas são normais, vivas e movimentadas, e nunca pagam o preço das escolhas do jogador.
 
 **O jogo falha se:** o combate não tiver peso; os bosses forem injustos; o mapa for grande e vazio; as vozes soarem robóticas.
 
@@ -22,26 +24,27 @@ O protótipo atual fica como referência de cores, runas, golpes e ritmo. O cód
 
 ## 3. História
 
-Escolhida: mistura das três ideias. Cada boss devolve uma parte do corpo, cura alguém e apodrece uma região. O que segue é proposta.
+Escolhida: mistura das três ideias. Cada boss devolve uma parte do corpo, ajuda alguém e abre conteúdo novo no mundo. Pedido: o guerreiro **foi enganado**, não é culpado. O que segue é proposta.
 
 ### Prólogo: "Afogado"
 1. Tela preta, água. Uma voz de mulher sussurra: *"Você ainda está quente. Que desperdício."*
 2. O guerreiro acorda no fundo de um fiorde. Sob a armadura não há corpo, só água escura e runas. Ele não lembra o próprio nome.
-3. A voz oferece um trato: *"Oito me roubaram. Oito têm pedaços de você. Traga o que é meu, e eu devolvo o que é seu."*
+3. A voz oferece um trato: *"Oito me roubaram. Oito têm pedaços de você. Vá buscar, e eu costuro você de volta."*
 4. Ele anda no fundo do mar entre barcos afundados (tutorial de movimento) e sai na praia sob tempestade (tutorial de combate).
-5. Chega a Skarnvik. A vila o reconhece, e tem medo. Ninguém diz por quê.
+5. Chega a Skarnvik em dia de feira: gente, música, cheiro de peixe e pão. Depois do silêncio do mar, é o primeiro lugar quente do jogo.
 
 ### A verdade, revelada aos poucos
-- A voz é **Rán-Mor**, a Mãe Afogada. Os oito colossos são os selos que a prendem.
-- O guerreiro criou os selos: entregou uma parte do próprio corpo para cada um.
-- As curas são reais, mas cada pessoa curada vira uma porta para ela. Começa com sede, depois sonhos iguais, depois a voz dela na boca deles.
-- Quando o corpo estiver completo, é ela quem vai vesti-lo.
+- A voz é **Rán-Mor**, a Mãe Afogada, presa no fundo do mar e sem corpo.
+- Na última noite da guerra, ela prometeu salvar os companheiros do guerreiro em troca de um juramento. Ele aceitou por eles. Ela afogou todos: o que queria era o corpo dele.
+- Os oito colossos partiram esse corpo em oito e guardaram os pedaços, para ela nunca poder vesti-lo.
+- O guerreiro não lembra de nada disso. Ela conta que os colossos são ladrões, e ele acredita.
+- A traição aparece na metade do jogo. Dali em diante o jogador escolhe sabendo a verdade.
 
 ### O corvo
 Pedido: a água continua como voz misteriosa; o corvo é um amigo antigo de guerra, ajuda em alguns momentos e é útil no jogo. O resto é proposta.
 
 - **Kári** lutou ao lado do guerreiro e morreu na mesma noite. Voltou como corvo e lembra o que o guerreiro esqueceu.
-- A água mente com doçura; Kári diz a verdade, mas esconde uma parte: ele ajudou a criar os selos.
+- A água mente com doçura; Kári diz a verdade, mas esconde uma parte: foi ele quem insistiu para o amigo aceitar o juramento.
 - Ele não fala perto da água, porque ela escuta. Esse silêncio também avisa o jogador do perigo.
 - **Exploração:** voa até o objetivo, marca caça, ervas e inimigos vistos do alto, e acha segredos.
 - **Combate:** distrai um inimigo ou bica os olhos para abrir a guarda; tem tempo de recarga.
@@ -53,29 +56,44 @@ Pedido: a água continua como voz misteriosa; o corvo é um amigo antigo de guer
 
 ### Os oito colossos
 
-| # | Colosso | Templo | Ponto fraco | Devolve | Cura | Consequência |
+| # | Colosso | Templo | Ponto fraco | Parte do corpo | Quem é ajudado | O que abre no mundo |
 |---|---|---|---|---|---|---|
-| 1 | **Hrimgar**, gigante de cinza com um templo nas costas | Salão Soterrado | Brasa na nuca, exposta quando o martelo prende no chão | Mão direita | Menino que não andava | A maré sobe em Skarnvik |
-| 2 | **Skadvarg**, loba de galhada e gelo | Bosque Partido | Runa na língua, visível só no uivo | Olhos | Curandeira cega | A caça foge, começa a fome |
-| 3 | **Jorunn**, serpente do porto | Farol Afundado | Escama virada, só de barco | Voz | Cantor mudo | Pescadores somem à noite |
-| 4 | **Os Gêmeos Ymrsson**, um corpo e duas vontades | Ponte dos Enforcados | O reflexo na água, não o corpo | Pernas | Irmãos rivais | A guerra das facções começa |
-| 5 | **Eldmóðir**, forja viva | Forja sem Fogo | Resfriada pela chuva, trinca no peito | Sangue | Vila com febre | Rios quentes, peixes mortos |
-| 6 | **Hrafnkell**, torre de corvos | Mirante Cego | O único corvo branco | Memórias | Velha que esqueceu a filha | As noites ficam mais longas |
-| 7 | **O Rei sem Sepultura**, cavaleiro montado | Cemitério dos Navios | A sombra dele ao pôr do sol | Coração | O filho do jarl | Os mortos andam |
-| 8 | **Você**, a última guarda | Fundo do fiorde | Tudo o que você não aprendeu a defender | Nome | Ninguém | Define o final |
+| 1 | **Hrimgar**, gigante de cinza com um templo nas costas | Salão Soterrado | Brasa na nuca, exposta quando o martelo prende no chão | Mão direita | Menino que não andava | Ele vira aprendiz do ferreiro; Festa do Fogo |
+| 2 | **Skadvarg**, loba de galhada e gelo | Bosque Partido | Runa na língua, visível só no uivo | Olhos | Curandeira cega | Poções raras; Grande Caçada |
+| 3 | **Jorunn**, serpente do porto | Farol Afundado | Escama virada, só de barco | Voz | Cantor mudo | Taverna com música; corrida de barcos |
+| 4 | **Os Gêmeos Ymrsson**, um corpo e duas vontades | Ponte dos Enforcados | O reflexo na água, não o corpo | Pernas | Irmãos rivais | Arena de duelos |
+| 5 | **Eldmóðir**, forja viva | Forja sem Fogo | Resfriada pela chuva, trinca no peito | Sangue | Vila com febre | Forja lendária; armas elementais |
+| 6 | **Hrafnkell**, torre de corvos | Mirante Cego | O único corvo branco | Memórias | Velha que esqueceu a filha | Correio de corvos; contratos raros |
+| 7 | **O Rei sem Sepultura**, cavaleiro montado | Cemitério dos Navios | A sombra dele ao pôr do sol | Coração | O filho do jarl | Estábulo real; torneio |
+| 8 | **O Vaso**, seu próprio corpo vestido por ela | Fundo do mar | Os golpes que você menos usou | Nome | Ninguém | Define o final |
+
+### Matar ou selar
+Pedido: as duas opções existem, e a consequência é expansão, não castigo.
+
+- **Matar:** devolve a parte em carne e abre um estilo de luta agressivo, a armadura do colosso e um evento.
+- **Selar:** mais difícil; devolve a parte em forma de runa e abre um estilo de luta rúnico, outra armadura e outro evento.
+- Os dois caminhos têm valor igual. O que muda é o jeito de lutar, a relação com Kári, as falas e o final.
 
 ### Finais
-- **O Vaso:** corpo completo; ela veste o guerreiro e anda até a vila. Ninguém nota a diferença.
-- **O Nono Selo:** ele devolve tudo, os curados perdem a cura, e ele volta ao fundo por vontade própria.
-- **A Maré:** ele recusa os dois lados e a enfrenta. Exige ter poupado colossos ou curado as pessoas por outros meios.
+- **O Vaso:** corpo completo em carne; ela veste o guerreiro e sobe à superfície. Só Kári percebe.
+- **O Nono Selo:** corpo em runa; ele fica no fundo e a prende para sempre.
+- **A Maré:** caminho misto e verdade completa; ele a enfrenta e quebra o juramento.
 
-Cada colosso pode ser **morto** ou **selado de novo** (mais difícil, sem parte do corpo, com outra recompensa).
+Depois do final, o mundo continua aberto para explorar.
+
+### Cutscenes
+Pedido: elaboradas, cinematográficas e detalhadas.
+
+- Em tempo real no motor (Sequencer), com a roupa e a arma que o jogador estiver usando; transição sem corte para o jogo.
+- Linguagem: lente longa em conversa, câmera baixa nos colossos, planos longos na mão, luz como narrativa, silêncio antes do impacto.
+- Pausar, pular e rever no menu; legendas sempre disponíveis.
+- **Etapa 1:** o acordar no fundo do mar; a saída na tempestade com o reencontro com Kári; a chegada na feira; a revelação de Hrimgar; matar ou selar (duas versões); a mão que volta. Cerca de 8 minutos.
 
 ## 4. Personagem
 
 - Fiel ao desenho: elmo de máscara com dois chifres, ombreira de placa rasgada no ombro direito e pele no esquerdo, túnica rasgada sem mangas, abdômen exposto com runas, cinto de medalhões, saia de tecido em camadas, braçadeiras de placa afiada, perneiras trançadas com pele, contas e medalhão pendurados.
 - **Sem capa.**
-- As partes vazias aparecem como água escura com runas; cada boss vencido devolve pele visível.
+- As partes vazias aparecem como água escura com runas; cada boss vencido devolve pele visível (morto) ou runa acesa (selado).
 - Movimento: motion matching (partidas, freadas, giros, encostas), IK de pés, tecido e contas com física.
 - **Classes** no início: **Guerreiro** (peso, aparar, fúria) ou **Mago das runas** (distância, mana, desenhar runas em sequência). Mesma história, falas e reações próprias.
 
@@ -84,6 +102,8 @@ Cada colosso pode ser **morto** ou **selado de novo** (mais difícil, sem parte 
 - Golpe leve, forte e carregado; aparar no tempo certo; esquiva; atordoar e finalizar; mirar alvo.
 - Peso: pausa no impacto, tremor direcional, reação do inimigo pelo lado do golpe.
 - Dificuldade justa: todo ataque tem aviso visual e sonoro. Três dificuldades e assistências.
+- Variedade: chutes, agarrões, arremessos, golpes de corrida e de queda, contra-ataques, finalizações diferentes por arma e inimigo, e uso do cenário (empurrar contra parede, fogueira, penhasco).
+- Inimigos em grupo se coordenam, recuam, chamam ajuda e reagem ao medo.
 - Bosses: escalar partes do corpo, quebrar o cenário, três fases, um ponto fraco a descobrir. Dano forte só no ponto fraco.
 
 ### Armas
@@ -111,7 +131,7 @@ Poucos botões; o resto vem de contexto e de segurar.
 | Usar item rápido | R | X |
 | Comando ao corvo | F | Direcional para cima |
 | Mirar alvo | Botão do meio | R3 |
-| Mapa, inventário, missões | M (abas) | View |
+| Menu com abas | I (M abre direto no mapa) | View |
 | Pausa e configurações | Esc | Menu |
 
 Todas as teclas podem ser remapeadas.
@@ -121,6 +141,13 @@ Todas as teclas podem ser remapeadas.
 - Mapa final: World Partition, alvo de 8 × 8 km (64 km²), na escala pedida, entregue **região por região**. Uma região só abre quando tem conteúdo.
 - Dia e noite, nascer e pôr do sol, chuva, raio, neve, vento em árvores e tecido, água que reage a passos, mar com ondas e barco navegável, insetos no chão.
 - Fauna hostil e mansa com rotina, fuga e bando. Caça: rastrear, abater, tirar pele (a qualidade depende do golpe), vender, cozinhar, forjar.
+- **Exploração:** correr, pular, escalar rocha e construção, nadar, mergulhar, montar e navegar. O que se vê ao longe pode ser alcançado, e desvios escondem segredos.
+- **Vila viva** (pedido):
+  - Normal e acolhedora: feira, crianças correndo, obras, animais, música, conversas entre moradores.
+  - Esbarrar gera reação: a pessoa se desequilibra, reclama, ri, derruba o que leva. Insistir muda o tom.
+  - Parar e olhar também gera reação: ela percebe, encara, cumprimenta, pergunta o que você quer ou se afasta.
+  - Falas mudam com hora, clima, roupa, arma na mão, reputação e o que você fez.
+  - Cumprimentar, provocar, ajudar, negociar, sentar, beber, jogar dados e braço de ferro.
 - Vilas com rotina por hora, mercado, trabalhos leves (pesca, entrega, lenha) e pesados (mina, estaleiro, coveiro).
 - **Mercante:** Orm Dente-Podre, só à noite, em becos. Compra partes de monstros e remédios. Paga bem e nunca explica para quem revende.
 - **Facções:** Jarlado (ordem), Guilda dos Caçadores (ofício), Filhos da Maré (culto a Rán-Mor). Reputação muda preços, falas, acessos e quem ataca você.
@@ -129,14 +156,39 @@ Todas as teclas podem ser remapeadas.
 
 ## 7. Interface
 
-Menu inicial, novo jogo com classe, continuar, 3 espaços de gravação e autosave. HUD mínimo que some fora de combate: a vida é água dentro de uma runa, vigor em arco, medidor de fúria/mana. Configurações: vídeo, áudio, controles, idioma, legendas e acessibilidade.
+**Na tela** (cada item pode ser ligado, desligado ou automático)
+```
+ [vida em runa]      N . . | . . O . . <> . . S        [relógio/clima]
+ [vigor] [fúria/mana]     bússola com destino e distância
+
+                          (jogo)
+
+ [arma] [item rápido]                              ( minimapa )
+```
+- **Bússola** no topo, no centro: pontos cardeais, destino da missão com distância, marcadores do jogador, perigo e o que Kári achou.
+- **Minimapa** redondo no canto inferior direito: ruas, NPCs importantes, inimigos vistos, zoom.
+
+**Menu com abas** (LB/RB trocam)
+
+| Aba | Funções |
+|---|---|
+| Inventário | Categorias, peso, ordenar, comparar, usar, largar, marcar para venda, atalho rápido |
+| Equipamento | Herói em 3D girando; troca por parte do corpo; atributos; conjuntos salvos |
+| Aparência | Usar o visual de uma peça com os atributos de outra; tinturas |
+| Habilidades | Árvores: arma, corpo, runas, Kári; prévia em vídeo; redistribuir pontos |
+| Mapa | Zoom, filtros, marcadores, viagem rápida entre pedras rúnicas |
+| Missões | Principal, secundárias, guildas; escolhas feitas; missão ativa |
+| Criação | Poções, comida e forja |
+| Diário | Bestiário, pessoas, cartas, cutscenes |
+
+**Fora do jogo:** menu inicial, escolha de classe, continuar, 3 espaços de gravação, autosave. Configurações de vídeo, áudio, controles, idioma, legendas e acessibilidade.
 
 ## 8. Som
 
 - Vozes em português do Brasil, com atuação natural.
   - Água: feminina, sussurrada, íntima, com camadas de água.
   - Guerreiro: masculina, grave, quente e aveludada; fala pouco.
-  - Kári: masculina, rouca, seca, com humor de veterano.
+  - Kári: humano que voltou como corvo; masculina, rouca, seca, com humor de veterano.
 - Trilha em camadas que cresce com o combate e um tema por colosso.
 - Vozes geradas são aprovadas por amostra antes de gravar o roteiro. Sem crédito, as falas ficam só com legenda; nunca voz sintética provisória na versão entregue.
 
@@ -144,16 +196,16 @@ Menu inicial, novo jogo com classe, continuar, 3 espaços de gravação e autosa
 
 | Etapa | Entrega jogável |
 |---|---|
-| **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs e Orm, 3 missões, caça ao cervo e lobo, Salão Soterrado, Hrimgar, clima e dia/noite, menus e gravação. Área de 1 km² |
-| 2 | Mago, Costela, armaduras, poções, colossos 2 e 3, barco |
+| **1. Fatia completa** | Prólogo, guerreiro novo, Kári (guiar, marcar, distrair), Âncora, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo e lobo, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, vila viva, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, gravação. Área de 1 km² |
+| 2 | Mago, Costela, armaduras, aparência, poções, montaria, colossos 2 e 3, barco |
 | 3 | Facções, guildas, trabalhos, colossos 4 e 5 |
 | 4 | Colossos 6 a 8 e finais |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |
 
 ### Missões da etapa 1
-1. **Sal na garganta** (principal): descobrir por que a vila teme você; termina na porta do Salão.
-2. **O que Orm compra** (secundária): trazer uma glândula de draugr. Vender a Orm ou entregar à curandeira muda quem adoece.
-3. **Pele limpa** (Caçadores): abater um cervo sem estragar a pele; pagar à guilda ou alimentar uma família muda a recepção na vila.
+1. **Sal na garganta** (principal): ajudar o menino que não anda; a pista da cura termina na porta do Salão.
+2. **O que Orm compra** (secundária): trazer uma glândula de draugr. Vender a Orm abre o estoque proibido dele; entregar à curandeira abre uma receita nova.
+3. **Pele limpa** (Caçadores): abater um cervo sem estragar a pele; entregar à guilda abre contratos de caça; dar a uma família abre um banquete com receita e amigos novos.
 
 ### Pronto quando
 - Um jogador novo termina a etapa em 45 a 60 minutos.
@@ -179,4 +231,5 @@ Menu inicial, novo jogo com classe, continuar, 3 espaços de gravação e autosa
 | O editor só existe no PC do usuário | Nada é declarado pronto sem compilar e rodar lá |
 | Herói fiel ao desenho é o item visual mais difícil | Primeiro modelo aprovado por imagem antes de animar |
 | Sem créditos de voz e 3D em 22/12/2026 | Legendas e modelos gratuitos até a renovação |
+| Vila cheia pesa no processador | Moradores distantes simplificados; o limite sai de medição no PC do usuário |
 | Escopo enorme | Cada etapa fecha jogável antes da próxima |
