@@ -1,6 +1,6 @@
 # Cena 3: A chegada em Skarnvik
 
-**Proposta, aguardando aprovação do usuário.** Vem depois da trilha com Kári.
+**Aprovado pelo usuário.** Vem depois da trilha com Kári.
 
 - **Duração:** filme de 45 s no morro, 3 a 5 minutos andando pela feira, filme de 40 s no cais.
 - **Lugar:** morro florido, vila, fiorde e montanhas. Referência: `docs/referencias/prologo-cenario.png`.

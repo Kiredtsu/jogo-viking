@@ -189,7 +189,7 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 - **Estilo de cinema** (pedido): tela larga com faixas, fundo desfocado, closes, movimentos lentos, atuação no olhar e na respiração, música própria.
 - **Primeira cena a produzir** (aprovado): Halvard acordando no fundo do mar, 85 segundos. Começa pelos olhos dele, com a tela pulsando como a visão de alguém desacordado (ideia do usuário); o pulso é do mar, não do coração dele. Serve de padrão de qualidade para as outras. Legendas até haver vozes. Roteiro (aprovado): `docs/roteiros/cena-01-acordar.md`.
 - **Cena 2, a praia na tempestade:** roteiro (aprovado) em `docs/roteiros/cena-02-praia.md`.
-- **Cena 3, a chegada em Skarnvik:** roteiro (proposta) em `docs/roteiros/cena-03-skarnvik.md`.
+- **Cena 3, a chegada em Skarnvik:** roteiro (aprovado) em `docs/roteiros/cena-03-skarnvik.md`.
 - **Etapa 1:** o acordar no fundo do mar; a saída na tempestade com o reencontro com Kári; a chegada na feira; a revelação de Hrimgar; matar ou selar (duas versões); a mão que volta. Cerca de 8 minutos.
 
 ## 4. Personagem
@@ -522,7 +522,7 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 | Arena vazia | Uma flecha no chão que volta para o lugar | 4 |
 | Bem escondida | Pedra de runas com o nome do criador, **Kiredtsu** (escolhido pelo usuário), entalhado em runas: ᚲᛁᚱᛖᛞᛏᛊᚢ. Ao chegar perto, as runas acendem e a legenda mostra "Kiredtsu" | 1 |
 
-- **Chapéu de cowboy, detalhes** (proposta): fica no galho só depois que o jogador se senta com o caçador até o sol se pôr; na manhã seguinte o caçador foi embora e o chapéu ficou. Aparece na coleção como "Chapéu de Terra Distante". Com ele, Halvard toca a aba ao cumprimentar, os moradores estranham, e ele voa em queda forte ou golpe pesado, mas sempre volta ao inventário. Pode ser usado em cutscenes, menos no prólogo gravado.
+- **Chapéu de cowboy, detalhes** (aprovado): fica no galho só depois que o jogador se senta com o caçador até o sol se pôr; na manhã seguinte o caçador foi embora e o chapéu ficou. Aparece na coleção como "Chapéu de Terra Distante". Com ele, Halvard toca a aba ao cumprimentar, os moradores estranham, e ele voa em queda forte ou golpe pesado, mas sempre volta ao inventário. Pode ser usado em cutscenes, menos no prólogo gravado.
 - **Easter eggs secretos** (pedido: o usuário quer descobrir jogando): em `docs/segredos/NAO-ABRIR-spoilers.md`, com a mesma regra do segredo dos povos. Só citar pelos códigos (S1, S2...) e nunca contar o conteúdo.
 
 **Segredo dos povos** (pedido: a relação entre os povos deve ser surpresa, descoberta só jogando)
