@@ -31,7 +31,7 @@ As dicas de botão aparecem uma por vez, somem depois do acerto e podem ser desl
 | # | Tempo | Imagem | Som e legenda |
 |---|---|---|---|
 | 1 | 0–12 s | O corvo voa até uma trilha, pousa e olha para trás: "venha". O jogador já aprendeu a segui-lo | A chuva enfraquece |
-| 2 | 12–20 s | No alto, uma fogueira pequena debaixo de uma pedra. Um homem baixo e barrigudo, de gancho e tala na perna, prepara sopa para **duas** pessoas | Fogo, chuva longe |
+| 2 | 12–20 s | No alto, uma fogueira pequena debaixo de uma pedra. Um homem baixo e barrigudo, de barba trançada e tala na perna, sem a mão esquerda, prepara sopa para **duas** pessoas | Fogo, chuva longe |
 | 3 | 20–28 s | O corvo pousa no braço do homem, que se vira e deixa a colher cair | **Kári:** *"Dez anos. Você demorou."* |
 | 4 | 28–40 s | O herói ergue a âncora. Kári não se mexe; os olhos dele estão molhados | **Ele:** *"Quem é você?"* / **Kári:** *"Ah. Ah! Não lembra! Ha! Tudo bem! Duas pernas, dois olhos, uma mão e... meia! Dá para trabalhar!"* |
 | 5 | 40–50 s | Kári abre a boca para dizer o nome, olha para a praia lá embaixo e desiste. O sol aparece entre as nuvens | **Ele:** *"Você sabe quem eu sou?"* / **Kári:** *"Sei."* Pausa. *"Está com fome? Eu estou sempre com fome."* **O jogador controla** e começa o caminho para Skarnvik |

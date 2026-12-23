@@ -17,7 +17,7 @@ Primeira cena a produzir. Define o padrão de qualidade das outras. **Versão re
 | 3 | 19–26 s | O rosto de perto, cabelo flutuando, uma linha de bolhas saindo do nariz | Sai dos olhos dele e se afasta, **sem corte** | Só o coração |
 | 4 | 26–34 s | Ele percebe que está se afogando. Pânico. As últimas bolhas grandes escapam | Perto, tremendo junto | Bolhas, grito abafado |
 | 5 | 34–43 s | Uma corda no pulso o puxa para baixo, presa a um banco de remo. A mão direita não obedece; ele usa a esquerda e os dentes | Do rosto para a mão | A corda range |
-| 6 | 43–52 s | A corda solta. Ele vê outros remadores afundando e estica a mão. Não alcança | Lenta, por trás dele | O som quase some |
+| 6 | 43–52 s | A corda solta. Um rapaz do mesmo banco afunda ali perto, com um ponto em cruz bordado na manga. Ele estica a mão. Não alcança | Lenta, por trás dele | O som quase some |
 | 7 | 52–64 s | Ele nada para cima. Pela água, vê **oito fogos** borrados no alto da costa | De baixo para cima | *"Oito tiraram tudo de você."* |
 | 8 | 64–75 s | Os fogos se apagam, um por um. A tela escurece e **dobra** a cada batida | Perto do ombro | Coração forte e cada vez mais lento |
 | 9 | 75–85 s | Últimas braçadas até a superfície | Já é a câmera do jogo; as faixas de cinema se abrem | **O jogador controla.** O ar entra, e a tempestade explode em som |
@@ -32,12 +32,13 @@ Primeira cena a produzir. Define o padrão de qualidade das outras. **Versão re
 - **A voz:** pode ser a mente dele sem ar. Ninguém explica.
 - **Os oito fogos** são reais: são as fogueiras falsas. Só faz sentido na metade do jogo.
 - **O banco de remo e a corda:** ele era escravo. Ainda não sabe.
+- **O ponto em cruz** na manga é de Tomé, irmão de Nandinho. Ele sobrevive; só se descobre na ilha do capítulo 8.
 
 ## Produção na Unreal
 1. **Rascunho primeiro:** os 9 planos no Sequencer com bonecos simples. O usuário aprova antes de qualquer acabamento.
 2. **Rosto:** MetaHuman próximo da referência. Os planos 3 e 4 decidem se a cena funciona.
 3. **Água:** névoa volumétrica, partículas, bolhas que obedecem à respiração. Cabelo e trapos com movimento lento.
-4. **Outros remadores:** só silhuetas, sem rosto e sem detalhe cruel.
+4. **Outros remadores:** só silhuetas, sem rosto e sem detalhe cruel. O bordado na manga do rapaz precisa ser visível por cerca de 1 s.
 5. **PC do usuário (8 GB de vídeo):** renderizar um plano por vez, sem outros mapas abertos. Se faltar memória, baixar primeiro as texturas distantes, nunca as do rosto.
 6. **Emenda:** último quadro do vídeo igual ao primeiro do jogo em câmera, pose, luz e água.
 7. **Opções:** pausar, pular e rever; legendas legíveis sobre fundo claro e escuro.

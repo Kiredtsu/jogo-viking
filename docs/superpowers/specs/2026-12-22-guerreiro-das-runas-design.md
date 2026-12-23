@@ -63,12 +63,12 @@ Referência: `docs/referencias/prologo-cenario.png` (clima, cor e lugar; ignorar
 - **A voz do mar** às vezes parece a de Ranveig, às vezes a da mãe dele, e às vezes fala quando não há ninguém. Fica sem resposta.
 
 ### Kári e o corvo
-Pedido: anão, baixo e gordinho, pirata e viking, engraçado, com voz de cientista maluco, em trapos no início, sequelas de guerra; o corvo ajuda no jogo. A adaptação para o mundo real é proposta.
+Pedido: anão, baixo e gordinho, viking, engraçado, com voz de cientista maluco, em trapos no início, sequelas de guerra; o corvo ajuda no jogo. A adaptação para o mundo real é proposta.
 
 - **Kári é um homem vivo.** Sobreviveu ao naufrágio e procura o amigo na praia em toda tempestade. Cuidou do corvo de Halvard durante esses dez anos.
 - Uns 45 anos, cerca de 1,40 m, barriga grande, braços fortes. Engraçado no jeito de falar, nunca por causa do corpo; é um veterano respeitado.
-- **Pirata:** bandana vermelha, brincos, colete rasgado, calça listrada, gancho. **Viking:** barba grisalha em duas tranças, machado, penas de corvo na gola.
-- **Sequelas:** falta a mão esquerda e parte do braço (gancho no lugar); tala na perna esquerda, por isso manca; cicatrizes do queixo à orelha e na barriga.
+- **Visual viking, sem nada de pirata** (decisão do usuário: não há piratas no jogo): barba grisalha em duas tranças com argolas, gorro de lã e pele, túnica remendada, calça larga enrolada com faixas, penas de corvo na gola, machado no cinto.
+- **Sequelas:** falta a mão esquerda e parte do braço (capa de couro no lugar, onde ele prende um escudo pequeno); tala na perna esquerda, por isso manca; cicatrizes do queixo à orelha e na barriga.
 - **Argola de bronze** igual no braço dele e na perna do corvo. **Tatuagem da tripulação:** o mesmo navio no peito de Halvard e na barriga de Kári.
 - **O corvo** (pedido: um pet guia comum, como um melhor amigo): um corvo de verdade, sem nada de mágico. Não fala, não vira gente, não entende tudo.
   - Halvard o criou desde filhote. Corvos vivem muito e lembram rostos: **é o primeiro a reconhecê-lo**, quando nem ele sabe quem é.
@@ -80,12 +80,12 @@ Pedido: anão, baixo e gordinho, pirata e viking, engraçado, com voz de cientis
 - **Silêncio perto do mar:** Kári fica quieto e escondido perto do cais e da praia, porque os Filhos da Maré procuram sobreviventes. O jogador percebe antes de entender.
 - **O que ele esconde:** foi ele quem gritou para seguir a luz naquela noite.
 - **Exploração:** o corvo voa até o objetivo, marca caça e inimigos e acha coisas brilhantes. Kári conhece trilhas, abre portas que pedem duas pessoas e conta histórias.
-- **Combate:** o corvo distrai um inimigo, com tempo de recarga. Kári luta ao lado em missões da história e, com confiança alta, quando chamado: machado, gancho e golpes em dupla.
+- **Combate:** o corvo distrai um inimigo, com tempo de recarga. Kári luta ao lado em missões da história e, com confiança alta, quando chamado: machado, escudo e golpes em dupla.
 - **Vila:** o corvo rouba chaves e objetos pequenos.
 - **Confiança:** muda com as escolhas. Matar por vingança o afasta; buscar a verdade o aproxima.
 - Entrada dele em luta, dificuldade e piadas: ver "As oito lendas".
-- **Produção:** esqueleto e animações próprios. As armaduras de Halvard não servem nele. Referência: `docs/referencias/kari.png`.
-- **Roupas:** Trapos de pirata (início), Roupa da Vila (amizade com Skarnvik), Casaco de Penas (confiança alta), Veterano de Guerra (missão da antiga tripulação), Marinheiro (campanha do mar). Só aparência; as sequelas continuam em todas.
+- **Produção:** esqueleto e animações próprios. As armaduras de Halvard não servem nele. `docs/referencias/kari.png` vale só para rosto, corpo e barba; precisa de imagem nova sem bandana, calça listrada e gancho.
+- **Roupas:** Trapos (início), Roupa da Vila (amizade com Skarnvik), Casaco de Penas (confiança alta), Veterano de Guerra (missão da antiga tripulação), Marinheiro (campanha do mar). Só aparência; as sequelas continuam em todas.
 
 ### A égua
 Pedido: o cavalo tem história e missão. O resto é proposta.
@@ -104,7 +104,7 @@ Substituem os colossos. São sete pessoas e uma loba. A fama é enorme, e a verd
 |---|---|---|---|---|---|
 | 1 | **Hrimgar**, o gigante de cinza | Carrega um templo nas costas | Construtor de templos de 2,10 m, coberto de cinza, que salvou as vigas do último templo queimado | Salão Soterrado | A nuca, quando o martelo prende no chão |
 | 2 | **Skadvarg**, a loba de gelo | Tem galhada e sopra neve | Loba branca enorme, líder de um bando, criada por uma menina | Bosque Partido | O salto depois do uivo |
-| 3 | **Jorunn**, a serpente do porto | Engole navios | Capitã pirata que canta, com um navio de proa de serpente | Baía das Fogueiras | O leme, quando o navio vira de lado |
+| 3 | **Jorunn**, a serpente do porto | Engole navios | Chefe viking que canta para os remadores, com um navio de proa de serpente | Baía das Fogueiras | O leme, quando o navio vira de lado |
 | 4 | **Os Gêmeos Ymrsson** | Um corpo e duas vontades | Dois irmãos que lutam costas com costas | Ponte dos Enforcados | Quando os dois discutem e se separam |
 | 5 | **Eldmóðir**, a mãe do fogo | O sangue dela é metal | Ferreira das armas da guerra, de armadura quente e óleo em chamas | Forja sem Fogo | A armadura, quando a chuva a racha |
 | 6 | **Hrafnkell**, a torre de corvos | Vira mil corvos | Arqueiro cego de um olho, que cria corvos no alto de um penhasco | Mirante Cego | O único corvo branco mostra onde ele está |
@@ -241,7 +241,7 @@ Pedido: elaboradas, cinematográficas e detalhadas.
 - Variedade: chutes, agarrões, arremessos, golpes de corrida e de queda, contra-ataques, finalizações diferentes por arma e inimigo, e uso do cenário (empurrar contra parede, fogueira, penhasco).
 - Inimigos em grupo se coordenam, recuam, chamam ajuda e reagem ao medo.
 - Lendas: cenário que muda e quebra, três atos, uma abertura a descobrir.
-- **Inimigos comuns** (sem monstros): falsos draugr (Filhos da Maré fantasiados de afogados), saqueadores, piratas, guardas do Rei, lobos, urso e javali. Medo, dor e rendição fazem parte: quem se rende pode ser poupado.
+- **Inimigos comuns** (sem monstros): falsos draugr (Filhos da Maré fantasiados de afogados), saqueadores, guerreiros de clãs rivais, guardas do Rei, lobos, urso e javali. Medo, dor e rendição fazem parte: quem se rende pode ser poupado.
 - Sangue e ferimentos realistas, com opção de reduzir.
 
 ### Armas
@@ -482,24 +482,44 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 | Capítulo | Missão | O que acontece |
 |---|---|---|
 | 1 | **Madeira Molhada** | Mergulhar no naufrágio, recuperar a quilha, refazer o barco |
-| 2 | **Gente sem Porto** | Reunir a tripulação: timoneira cega que navega pelo som, carpinteiro medroso, cozinheira ex-pirata, **Nandinho**, o menino clandestino (nome escolhido pelo usuário) |
+| 2 | **Gente sem Porto** | Reunir a tripulação: timoneira cega que navega pelo som, carpinteiro medroso, cozinheira que já fugiu de três jarls, **Nandinho**, o menino clandestino (nome escolhido pelo usuário) |
 | 3 | **Ilha do Sino** | Um sino toca debaixo d'água: é um mosteiro engolido pela maré, que aparece na maré baixa. Primeira missão grande de mergulho |
 | 4 | **O Susto** | Noite calma, mar parado. As gaivotas somem. Algo passa por baixo do barco e leva só a lanterna. Sem luta |
 | 5 | **Ilha do Sal** | Náufragos que perderam a conta dos anos e juram ter chegado ontem |
-| 6 | **As Velas Negras** | Frota do capitão Hakon Meia-Maré disputa o mapa: perseguição, abordagem, duelo |
+| 6 | **As Velas Negras** | O clã de Hakon Meia-Maré, de velas negras, disputa o mapa: perseguição, abordagem, duelo |
 | 7 | **A Guerra do Kraken** | O "Kraken" de Hakon: um navio enorme que arrasta correntes e ganchos por baixo da água e puxa os outros. Inimigos dele se unem por uma noite, na tempestade |
 | 8 | **Última Página** | A ilha que não está no mapa: ali vivem os sobreviventes que foram vendidos com ele. O diário revela para quem a rota foi feita |
 
 **Nandinho, o guardião do barco** (aprovado; nome, roupa e função são pedidos do usuário)
-- Menino de uns 9 anos, achado dormindo em um barril de maçãs depois que a comida do barco começa a sumir e todos culpam Kári.
+- Menino de uns 9 anos, achado dormindo debaixo das peles, entre os barris de maçã, depois que a comida do barco começa a sumir e todos culpam Kári.
 - **Roupa** (aprovado): **viking selvagem, limpo e muito bem-feito**, no tamanho dele: colete de couro costurado à mão, manto e saia de pele de lobo, túnica azul com barra bordada, colar de dentes, broches e disco de sol em bronze polido, cinto com runas, botas de pele e pintura azul no rosto. **Só a roupa**: sem escudo, corneta ou elmo à mostra. É a mais caprichada da tripulação; ele cuida dela todo dia e reclama se alguém encosta.
 - **Aparência** (pedido): criança magra, sem barba, cabelo bagunçado, corpo inteiro, sem ferimento nem peça faltando. Detalhes propostos: pele morena, cachos escuros com uma trança fina e olhos castanhos. Referência: `docs/referencias/nandinho.png`.
 - **Função** (pedido): cuida do barco quando Halvard não está. O barco fica seguro: ninguém rouba nem danifica.
 - **Na volta** ele faz um relatório muito sério: o que aconteceu, quem passou, o que pescou. O casco volta um pouco consertado, e às vezes há um peixe, um item achado ou um boato que abre missão.
 - **Do barco, chamado ao longe:** Halvard toca uma corneta, e a tripulação traz o barco até o cais mais próximo.
-- Vem de uma terra quente do outro lado do mar, acha a neve um absurdo e procura o irmão mais velho, que fez a armadura para ele.
+- Vem de uma terra quente do outro lado do mar, acha a neve um absurdo e procura o irmão mais velho, que fez a roupa para ele.
 - Desenha no mapa os lugares visitados. Briga por comida com Kári, e os dois são grudados.
-- **Nunca morre, nem se machuca, nem luta.** Em batalha, desce ao porão.
+- **Nunca morre, nem se machuca, nem luta.** Em batalha, esconde-se debaixo das peles, no fundo do barco, com o corvo.
+
+**A história de Nandinho: "O Ponto em Cruz"** (pedido: uma história para o menino; o conteúdo é proposta)
+- **De onde vem:** de uma aldeia de pescadores no oeste da Ibéria, costa que os vikings atacaram de verdade. O nome é Fernando; só o irmão o chamava de Nandinho.
+- **O que aconteceu:** há três anos, vikings levaram o irmão, **Tomé**, então com 15 anos. Tomé escondeu o menino em um barril e pediu: "Conta até cem, e eu volto." Nandinho contou. Ainda conta quando tem medo.
+- **A roupa:** Tomé virou aprendiz de um mestre do couro no norte. Um mercador levou à aldeia um pacote sem recado, porque nenhum dos dois sabe ler. Dentro estava a roupa, do tamanho que o menino **teria** agora. Na barra, um pontinho em cruz, escondido: a marca de Tomé. Por isso ele cuida tanto dela.
+- **A viagem:** ele entrou escondido no navio daquele mercador e foi trocando de barco até chegar ao de Halvard.
+- **Por que cuida do barco:** ele acha que, se o barco estiver sempre pronto, ninguém mais fica para trás.
+
+| Missão | O que acontece |
+|---|---|
+| 1. *Maçã mordida* | A comida some, e todos culpam Kári. O jogador segue as migalhas com o corvo e acha o menino. Kári é o primeiro a defendê-lo |
+| 2. *O ponto em cruz* | O jogador vê a mesma marca em uma luva da feira. Nasce a busca: outras marcas aparecem em roupas pelo mundo |
+| 3. *O mestre do couro* | A oficina onde Tomé trabalhou. O mestre conta que ele tentou fugir para casa e foi vendido como remador |
+| 4. *Conta até cem* | Nandinho some do barco para procurar sozinho. O jogador o acha em um celeiro, contando. Sem luta: sentar e contar junto |
+| 5. *Cem* | Na ilha do capítulo 8, um rapaz conserta uma vela com um ponto em cruz. Nandinho para, com medo de não ser reconhecido, e diz: "Cem." |
+
+- **Ligação com Halvard:** Tomé remava no mesmo banco. Foi a mão que Halvard não alcançou na cena 1. A lembrança volta aos poucos, e ele carrega o medo de contar ao menino que talvez Tomé tenha morrido. **Tomé está vivo**, salvo por outros sobreviventes.
+- **Escolha antes do fim:** contar a verdade a Nandinho ou guardar a dúvida. As duas levam ao reencontro; muda o que ele diz depois.
+- **Depois:** Tomé entra na tripulação e conserta velas e roupas. Nandinho continua guardião do barco, agora com ajudante, e manda no irmão.
+- A história nunca mostra violência contra o menino. O ataque à aldeia é só contado, com as palavras dele.
 
 **Nome do barco** (pedido: o guerreiro esqueceu que tinha um barco, então o jogador escolhe o nome durante a missão)
 - No casco só restam riscos ilegíveis. No fim do capítulo 1, o jogador entalha o nome novo em cutscene; o teclado do jogo aceita até 20 letras e há sugestões prontas.
@@ -605,7 +625,8 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 - Runas são entalhadas, pintadas ou tatuadas; nunca acendem sozinhas.
 - Efeitos fortes vêm da natureza e do peso: faísca, lama, neve, fumaça, respingo, lasca de madeira.
 - O sombrio fica em momentos: ruínas, naufrágios, algumas cenas da história. O contraste com o mundo claro dá força a eles.
-- Roupas, barcos, casas e ferramentas partem de achados da era viking. O que foge disso de propósito: o visual pirata de Kári, o chapéu e outros easter eggs.
+- Roupas, barcos, casas e ferramentas partem de achados da era viking. O que foge disso de propósito: o chapéu e outros easter eggs.
+- **Barcos** (decisão do usuário): só barcos vikings, abertos, com remos, uma vela quadrada e escudos na borda. Navio de guerra comprido e rápido, navio de carga largo e barco pequeno de pesca. Sem piratas, canhão, convés fechado ou porão.
 - Menus limpos, de madeira, couro e metal, com leitura fácil.
 
 ## 7. Interface
