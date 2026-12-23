@@ -2,21 +2,24 @@
 
 > **Para agentes:** SUB-SKILL OBRIGATÓRIA: use superpowers:subagent-driven-development (o usuário pediu agentes dedicados) para executar tarefa por tarefa. Marque os passos (`- [ ]`). Para agir no editor, use a skill unreal-engine-skills-for-claude-code:unreal-mcp.
 
-**Objetivo:** uma arena simples onde o guerreiro anda, luta com a Âncora do Afogado, defende, apara, esquiva, mira e vence falsos draugr com ajuda do corvo, no teclado e no controle.
+**Objetivo:** uma arena simples onde o guerreiro anda, luta com o machado longo, defende, apara, esquiva, mira e vence saqueadores com ajuda do corvo, no teclado e no controle.
 
-**Arquitetura:** as regras de luta são funções C++ puras, testadas sem abrir uma fase. O personagem, os inimigos e o corvo usam essas regras. Vida, vigor e fúria ficam no Gameplay Ability System; animação, efeitos e montagem ficam em Blueprints e dados.
+**Arquitetura:** as regras de luta são funções C++ puras, testadas sem abrir uma fase. O personagem, os inimigos e o corvo usam essas regras. Vida e vigor ficam no Gameplay Ability System; animação, efeitos e montagem ficam em Blueprints e dados.
 
 **Tecnologia:** Unreal Engine 5.9, C++, Gameplay Ability System, Enhanced Input, Motion Matching, StateTree, Niagara, UMG.
 
 **Design:** `docs/superpowers/specs/2026-12-22-guerreiro-das-runas-design.md`
 
-## Mudança de 23/12/2026: mundo real, com lendas
+## Mudança de 23/12/2026: mundo real, armas reais
 
-O jogo não tem mais fantasia. Para este plano, isso muda pouco:
-- **Draugr** agora são homens fantasiados de mortos. Regras, números, testes, pastas e nomes de código continuam iguais.
-- **O corvo** é um animal comum, guia e amigo de Halvard; não fala. **Kári** é um homem e não entra neste plano. A classe `ARunasCorvo` continua igual.
-- Nada de água viva, runa acesa ou brilho mágico em arma, tela ou efeito.
-- Tarefa já pronta: não refazer. Só trocar aparência e efeito que tenham ficado mágicos.
+O jogo não tem fantasia, armas especiais nem fúria. Para este plano:
+- **A Âncora do Afogado virou o machado longo.** Mesmos 9 golpes, números, testes e estrutura; mudam os nomes, a aparência e as animações. `Martelo` = pegada curta; `Corrente` = pegada longa.
+- **CF** agora engancha com a ponta de baixo do machado: puxa um inimigo leve por até 1,5 m; contra pesado, abre a guarda e não puxa o herói.
+- **Fúria não é construída.** Se já existir, desligar a ativação e tirar da tela; remover o código e os testes `Runas.Furia.*` em um commit próprio.
+- **Inimigo:** saqueador humano do clã de Hakon, alguns com máscara de osso. Nomes de código e pastas `Draugr` podem ficar, se já existirem; se não, usar `Saqueador`.
+- **O corvo** é um animal comum; não fala. Kári é um homem e não entra neste plano. `ARunasCorvo` continua igual.
+- Nada de água viva, runa acesa ou brilho mágico.
+- Tarefa já pronta: não refazer. Fazer só o ajuste acima e rodar todos os testes.
 
 ## Divisão da etapa 1
 
@@ -58,7 +61,7 @@ A etapa 1 tem sistemas independentes demais para um plano só. Cada parte abaixo
 Source/GuerreiroDasRunas/
   Regras/RunasRegras.h/.cpp           dano, defesa, vigor (funções puras)
   Regras/RunasCombo.h/.cpp            fila de comandos e sequência de golpes
-  Atributos/RunasAtributos.h/.cpp     vida, vigor, fúria, atordoamento
+  Atributos/RunasAtributos.h/.cpp     vida, vigor, atordoamento
   Personagem/RunasHeroi.h/.cpp        entrada e ligação das partes
   Personagem/RunasMira.h/.cpp         escolha e troca de alvo
   Combate/RunasArma.h/.cpp            dados da arma e varredura do golpe
@@ -108,7 +111,7 @@ namespace RunasRegras {
   float RegenerarVigor(float Atual, float Maximo, float DesdeUltimoGasto, float Dt);
 }
 ```
-`URunasAtributos : UAttributeSet` com `Vida, VidaMax, Vigor, VigorMax, Furia, Atordoamento` e evento `FSimpleMulticastDelegate AoMorrer`.
+`URunasAtributos : UAttributeSet` com `Vida, VidaMax, Vigor, VigorMax, Atordoamento` e evento `FSimpleMulticastDelegate AoMorrer`.
 
 **Valores iniciais:** máximos 100; aparar 0,18 s; bloqueio passa 20% do dano e gasta vigor igual ao dano; esquiva invulnerável por 0,30 s e custa 20; vigor volta 28/s após 0,8 s; aparar causa 60 de atordoamento.
 
@@ -131,9 +134,9 @@ namespace RunasRegras {
 - [ ] **4.** `compilar.ps1; testar.ps1`. Esperado: tudo passa.
 - [ ] **5.** Commit: `Adiciona regras de dano e atributos`
 
-### Tarefa 3: Combo da Âncora do Afogado
+### Tarefa 3: Combo do machado longo
 
-**Arquivos:** criar `Regras/RunasCombo.h/.cpp`, `Combate/RunasArma.h`, `Testes/RunasComboTeste.cpp`, `Content/Runas/Armas/DA_Ancora`
+**Arquivos:** criar `Regras/RunasCombo.h/.cpp`, `Combate/RunasArma.h`, `Testes/RunasComboTeste.cpp`, `Content/Runas/Armas/DA_MachadoLongo`
 
 **Interfaces, produz:**
 ```cpp
@@ -151,7 +154,7 @@ struct FRunasCombo {
 };
 ```
 
-**Golpes:** Martelo: L1 (18), L2 (20), L3 (28), F1 (40), Carregado (65, segurar 0,6 s). Corrente: C1 (14, alcance longo), C2 (16), CF (30, puxa inimigo leve; contra pesado, puxa o herói). `MudarForma` durante um golpe vira golpe de transição T1 (24) e troca a forma.
+**Golpes:** Pegada curta (`Martelo`): L1 (18), L2 (20), L3 (28), F1 (40), Carregado (65, segurar 0,6 s). Pegada longa (`Corrente`): C1 (14, alcance longo), C2 (16), CF (30, engancha e puxa inimigo leve; contra pesado, abre a guarda). `MudarForma` durante um golpe vira golpe de transição T1 (24) e troca a forma.
 
 - [ ] **1.** Escrever testes:
   - `Runas.Combo.Sequencia`: Leve ×3, cada um pedido na janela → `L1, L2, L3`.
@@ -162,8 +165,8 @@ struct FRunasCombo {
   - `Runas.Combo.Cancelar`: no meio da janela → `JanelaDeDano()==false`, fila vazia.
   - `Runas.Combo.QuadroLongo`: `Avancar(0.5f)` durante L1 → no máximo um passo novo devolvido.
 - [ ] **2.** Rodar e ver falhar; implementar; rodar e ver passar.
-- [ ] **3.** Criar `DA_Ancora` com os 9 passos pelo MCP.
-- [ ] **4.** Commit: `Adiciona combo da Âncora`
+- [ ] **3.** Criar `DA_MachadoLongo` com os 9 passos pelo MCP.
+- [ ] **4.** Commit: `Adiciona combo do machado`
 
 ### Tarefa 4: Guerreiro, movimento e controles
 
@@ -199,11 +202,10 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 
 - [ ] **1.** Escrever testes: `Runas.Golpe.TrintaQuadros` (arma percorre 3 m em um quadro com alvo no meio → acerta); `Runas.Golpe.UmaVezPorJanela` (5 varreduras → 1 dano); `Runas.Golpe.NaoAcertaASi`; `Runas.Golpe.Lado` (4 direções → 4 reações).
 - [ ] **2.** Rodar e ver falhar. Implementar varredura por esfera da posição anterior até a atual, em trechos de até 15 cm. Rodar e ver passar.
-- [ ] **3.** Escolher a fonte dos golpes: procurar animações de arma pesada no Fab com licença de uso em jogo. Mostrar ao usuário até 3 opções, com preço, antes de comprar qualquer coisa. Ligar aos passos de `DA_Ancora`.
+- [ ] **3.** Escolher a fonte dos golpes: procurar animações de arma pesada no Fab com licença de uso em jogo. Mostrar ao usuário até 3 opções, com preço, antes de comprar qualquer coisa. Ligar aos passos de `DA_MachadoLongo`.
 - [ ] **4.** Efeitos: rastro da arma, faísca, estilhaço, poeira no impacto, lama e respingo de água quando a arma está molhada.
 - [ ] **5.** Testar todos os golpes no editor e gravar capturas do ponto de impacto.
-- [ ] **6.** Fúria: cada acerto soma um quarto do dano; com 100, `bool ARunasHeroi::AtivarFuria()` dá +30% de dano por 10 s e zera a barra. Testes: `Runas.Furia.Encher`, `Runas.Furia.SoCheia` (99 → falso), `Runas.Furia.Termina` (dano normal após 10 s).
-- [ ] **7.** Commit: `Adiciona golpes, impacto e fúria`
+- [ ] **6.** Commit: `Adiciona golpes e impacto`
 
 ### Tarefa 6: Mira e câmera
 
@@ -216,7 +218,7 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 - [ ] **3.** Câmera sobre o ombro, suave, sem atravessar parede, que abre quando há 3 ou mais inimigos.
 - [ ] **4.** Commit: `Adiciona mira e câmera`
 
-### Tarefa 7: Falsos draugr
+### Tarefa 7: Saqueadores
 
 **Arquivos:** criar `Inimigos/RunasInimigo.h/.cpp`, `Testes/RunasInimigoTeste.cpp`, `Content/Runas/Inimigos/Draugr/`
 
@@ -224,15 +226,15 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 - Consome: `IRunasAtingivel`, `RunasRegras`.
 - Produz: `ARunasInimigo : ACharacter, IRunasAtingivel` com `void Distrair(const FVector& Ponto, float Segundos)`, `bool PodeFinalizar() const`, `bool Vivo() const`; `URunasTurnos : UWorldSubsystem` com `bool PedirTurno(ARunasInimigo*)`, `void Devolver(ARunasInimigo*)`, no máximo 2 atacando.
 
-**Aparência:** homem com máscara de osso, algas, rede e cota enferrujada. Ao ser atordoado, a máscara cai e mostra um rosto comum. Rosna para assustar, mas grita de dor como gente.
+**Aparência:** guerreiro com couro, lã e escudo gasto; um em cada três usa máscara de osso, que cai ao ser atordoado e mostra um rosto comum.
 
-**Draugr:** vida 98, atordoa com 100. Corte (dano 18, aviso 0,55 s), Duplo (14 + 14, aviso 0,60 s), Salto indefensável (30, aviso 0,90 s, brilho vermelho). Comportamentos: patrulhar, perceber, cercar, atacar, recuar com vida baixa, chamar ajuda.
+**Saqueador:** vida 98, atordoa com 100. Corte (dano 18, aviso 0,55 s), Duplo (14 + 14, aviso 0,60 s), Salto indefensável (30, aviso 0,90 s, brilho vermelho). Comportamentos: patrulhar, perceber, cercar, atacar, recuar com vida baixa, chamar ajuda.
 
 - [ ] **1.** Escrever testes: `Runas.Inimigo.DoisTurnos` (3 pedem → 2 recebem), `Runas.Inimigo.MorteDevolveTurno`, `Runas.Inimigo.Atordoar` (100 → `PodeFinalizar()`), `Runas.Inimigo.AvisoMinimo` (todo ataque tem aviso de 0,50 s ou mais).
 - [ ] **2.** Ver falhar, implementar com StateTree, ver passar.
 - [ ] **3.** Modelo gratuito provisório; finalização por E / A; empurrar contra parede e na fogueira causa dano extra.
-- [ ] **4.** Lutar contra 1, 3 e 5 draugr no editor. Esperado: ninguém parado sem motivo; nenhum golpe sem aviso.
-- [ ] **5.** Commit: `Adiciona falsos draugr`
+- [ ] **4.** Lutar contra 1, 3 e 5 saqueadores no editor. Esperado: ninguém parado sem motivo; nenhum golpe sem aviso.
+- [ ] **5.** Commit: `Adiciona saqueadores`
 
 ### Tarefa 8: O corvo
 
@@ -283,9 +285,9 @@ namespace RunasRegras {
 
 Só o som da arena. As conversas e o olhar para NPCs entram no plano da vila (1D), porque a arena não tem moradores.
 
-- [ ] **1.** Criar atenuações: passo 15 m, golpe 40 m, rosnado do draugr 25 m, fogueira 12 m, corvo 60 m. Longe perde agudos; atrás de parede abafa.
+- [ ] **1.** Criar atenuações: passo 15 m, golpe 40 m, voz do saqueador 25 m, fogueira 12 m, corvo 60 m. Longe perde agudos; atrás de parede abafa.
 - [ ] **2.** Ligar som espacial para fone, com opção de desligar.
-- [ ] **3.** Testar na arena de olhos fechados: o usuário aponta de que lado vem o draugr, perto e longe, 5 vezes. Esperado: acertar 4 ou mais.
+- [ ] **3.** Testar na arena de olhos fechados: o usuário aponta de que lado vem o saqueador, perto e longe, 5 vezes. Esperado: acertar 4 ou mais.
 - [ ] **4.** Commit: `Adiciona som por distância`
 
 ### Tarefa 9: Tela, morte e teste da parte 1A
@@ -295,14 +297,14 @@ Só o som da arena. As conversas e o olhar para NPCs entram no plano da vila (1D
 **Interfaces, produz:** `URunasHUD : UUserWidget` com `void Atualizar(const URunasAtributos&, const URunasArmaDados&, float RecargaCorvo)`.
 
 - [ ] **1.** Escrever testes: `Runas.HUD.Limites` (vida 0 e máxima → 0 e 1), `Runas.HUD.TextoTraduzivel` (nenhum texto fora da String Table), `Runas.HUD.FolegoAparece` (parado e cheio → oculto; ao gastar → visível; cheio há 1,5 s → oculto), `Runas.HUD.VidaSempre` (sempre visível).
-- [ ] **2.** Implementar: vida em barra simples de madeira entalhada, sempre visível no canto superior esquerdo; vigor em arco ao lado do herói, só enquanto gasta ou enche; fúria, arma e forma, recarga do corvo, aviso de ataque fora da tela. Dicas de botão mudam sozinhas entre teclado e controle.
+- [ ] **2.** Implementar: vida em barra simples de madeira entalhada, sempre visível no canto superior esquerdo; vigor em arco ao lado do herói, só enquanto gasta ou enche; arma e pegada, recarga do corvo, aviso de ataque fora da tela. Dicas de botão mudam sozinhas entre teclado e controle.
 - [ ] **3.** Morte e retorno na arena em menos de 5 s. Pausa com continuar, reiniciar, volume, sensibilidade, tremor e sair.
-- [ ] **4.** `testar.ps1`. Esperado: tudo passa. Medir fps com 5 draugr em 1080p. Esperado: 60 ou mais; se não, registrar o número real e corrigir.
+- [ ] **4.** `testar.ps1`. Esperado: tudo passa. Medir fps com 5 saqueadores em 1080p. Esperado: 60 ou mais; se não, registrar o número real e corrigir.
 - [ ] **5.** Entregar a arena ao usuário com esta lista: golpes têm peso? aparar é claro? câmera incomoda? o corvo ajuda? algum golpe foi injusto? Ajustar valores e repetir.
 - [ ] **6.** Commit: `Fecha a parte 1A`
 
 ## Pronto quando
 
-- Dá para vencer 3 draugr só no controle e só no teclado/mouse.
+- Dá para vencer 3 saqueadores só no controle e só no teclado/mouse.
 - Todos os testes `Runas.` passam no PC do usuário.
 - O usuário jogou e aprovou o peso do combate. Só então se escreve o plano 1B.

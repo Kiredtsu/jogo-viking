@@ -34,7 +34,7 @@ Se você é o criador do jogo, **feche este arquivo**. Você pediu para descobri
 
 ### S1 (stage 1)
 Trigger: stand still on the storm beach for 3 minutes after the fight, without touching any control.
-The raven gets bored, collects pebbles and slowly lays out twelve of them in a row, then a thirteenth slightly apart. He looks at it, and scatters them with a wing if the player moves. He never reacts beyond that. (Twelve crew, one captain.)
+The raven gets bored, collects pebbles and slowly lays out twelve of them in a row, then a thirteenth slightly apart. He looks at it, and scatters them with a wing if the player moves. He never reacts beyond that. (Companions from the rowing benches, and him.)
 
 ### S2 (stage 1)
 Trigger: sleep at the Skarnvik house on 24 December by the computer's clock.
@@ -50,7 +50,7 @@ A whale far away answers with a melody close to it, a little wrong. Repeating it
 
 ### S5 (stage 3)
 Trigger: climb to the highest point of the map, sit down and touch nothing for one minute.
-All other sound fades, the UI hides, and the raven, on his shoulder, imitates the first notes of the song the crew used to row to. He learned it as a chick. Halvard hums the rest without knowing why.
+All other sound fades, the UI hides, and the raven, on his shoulder, imitates the first notes of the lullaby from the nightmares. He heard it as a chick. Halvard hums the rest without knowing why.
 
 ### S6 (stage 4)
 Trigger: visit Yrsa's house exactly at dawn or dusk, when the two swap.
@@ -60,8 +60,8 @@ Grandmother and granddaughter are both there, laughing over a board game, wearin
 A small goat appears in the background of every region, somewhere it could not possibly have climbed. It is always the same goat, with one white ear. No achievement, no marker, never mentioned. If the player reaches it in all seven regions, it is waiting on the roof of the player's own house, permanently. Kári: "Eu não quero falar sobre isso."
 
 ### S8 (stage 5)
-Trigger: after finishing the game, start a new save and let the prologue's black screen run without skipping.
-The voice's first line changes once: "Você de novo. Que bom." Then everything goes on as normal. Save flag must be global, not per slot, and must not affect the filmed cutscene (caption and audio are separate tracks).
+Trigger: after finishing the game, start a new save and let the prologue run without skipping.
+Kári's first line changes once: "Você de novo. Que bom." Then everything goes on as normal. Save flag must be global, not per slot, and must not affect the filmed cutscene (caption and audio are separate tracks).
 
 ### S9 (stage 1)
 Trigger: 1 chance in 200 on loading a save at a camp.
