@@ -66,6 +66,7 @@ Referência: `docs/referencias/prologo-cenario.png` (clima, cor e lugar; ignorar
 Pedido: anão, baixo e gordinho, viking, engraçado, com voz de cientista maluco, em trapos no início, sequelas de guerra; o corvo ajuda no jogo. A adaptação para o mundo real é proposta.
 
 - **Kári é um homem vivo.** Sobreviveu ao naufrágio e procura o amigo na praia em toda tempestade. Cuidou do corvo de Halvard durante esses dez anos.
+- **Também esconde** que Halvard tem um filho: Nandinho (ver a história dele).
 - Uns 45 anos, cerca de 1,40 m, barriga grande, braços fortes. Engraçado no jeito de falar, nunca por causa do corpo; é um veterano respeitado.
 - **Visual viking, sem nada de pirata** (decisão do usuário: não há piratas no jogo): barba grisalha em duas tranças com argolas, gorro de lã e pele, túnica remendada, calça larga enrolada com faixas, penas de corvo na gola, machado no cinto.
 - **Sequelas:** falta a mão esquerda e parte do braço (capa de couro no lugar, onde ele prende um escudo pequeno); tala na perna esquerda, por isso manca; cicatrizes do queixo à orelha e na barriga.
@@ -147,7 +148,7 @@ Substituem os colossos. São sete pessoas e uma loba. A fama é enorme, e a verd
 |---|---|
 | Hrimgar | O salão pega fogo e desaba em volta dos dois; as vigas que ele derruba viram caminho |
 | Skadvarg | Nevasca cega; achar pelo uivo, a galope na Hríma, com o bando em volta |
-| Jorunn | Navio contra navio no redemoinho, depois duelo no convés inclinado |
+| Jorunn | Navio contra navio no redemoinho, depois duelo no barco inclinado |
 | Gêmeos Ymrsson | Ponte de corda que arrebenta aos poucos |
 | Eldmóðir | Segurar a luta até a tempestade chegar e apagar a forja |
 | Hrafnkell | Escalar o penhasco sob flechas, com centenas de corvos em volta |
@@ -364,12 +365,12 @@ Todas as teclas podem ser remapeadas.
   | Völva | Ossos de pássaro, faixas de linho escuro, runas pintadas na pele | Braços, abdômen, costas | Inimigos supersticiosos hesitam |
   | Guarda de Skarnvik | Couro da vila, faixa azul, ombreira de escudo | Braços | Moradores ajudam na luta |
   | Lobo | Cabeça de lobo, tiras no peito, saia de pele | Peito, braços, costas | Fúria enche mais rápido |
-  | Velas Negras | Meia couraça, meio escudo, vela rasgada | Meio peito, braços | Fôlego na água e no convés |
+  | Velas Negras | Meia couraça, meio escudo, vela rasgada | Meio peito, braços | Fôlego na água e no barco |
   | Capitão | Placas de couro, proa de dragão, medalhão | Meio peito, braços | Quem o conheceu reage |
   | Povo do Gelo | Pele de rena clara, madeira curvada, fio de prata | Ombros, laterais | Frio e escalada no gelo |
   | Casca | Casca de árvore nas costas, raízes trançadas no braço | Peito, costas | Armadilhas prendem por mais tempo |
   | Javali Cicatriz | Presas no ombro, crina nas costas, couro costurado | Braços, abdômen | Investida derruba |
-  | Escama de Jorunn | Lâminas de bronze em espiral, como serpente | Lado oposto inteiro | Equilíbrio no convés; nada melhor |
+  | Escama de Jorunn | Lâminas de bronze em espiral, como serpente | Lado oposto inteiro | Equilíbrio no barco; nada melhor |
   | Mineiro | Placas geométricas, lamparina no peito | Braços | Luz própria; aparar atordoa mais |
   | Pedreiro | Ferro bruto e couro grosso amarrados com corrente | Meio peito | Não cai com golpes leves |
   | Urso | Pele de urso sobre malha, garras de ferro | Um braço | Mais vida |
@@ -477,7 +478,7 @@ São só pessoas, cada uma com seu ofício e seu jeito. Criatura aparece apenas 
 ### Mar: "A Rota dos que Não Voltaram"
 Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história própria com a liberdade de Assassin's Creed Black Flag. O Kraken serve só para um susto e uma guerra. O resto é proposta, adaptado ao mundo real.
 
-**História.** O guerreiro acha, encalhado em uma gruta, o casco da nau que quebrou há dez anos, com o nome apagado pela água, e a reconstrói. No porão há um mapa com sete ilhas, na letra dele mesmo. Era a rota que ele planejava fazer depois da guerra, e ele não lembra. Cada ilha tem uma página do diário de bordo.
+**História.** O guerreiro acha, encalhado em uma gruta, o casco da nau que quebrou há dez anos, com o nome apagado pela água, e a reconstrói. Debaixo de uma tábua do fundo há um mapa com sete ilhas, na letra dele mesmo. Era a rota que ele planejava fazer depois da guerra, e ele não lembra. Cada ilha tem uma página do diário de bordo.
 
 | Capítulo | Missão | O que acontece |
 |---|---|---|
@@ -488,10 +489,10 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 | 5 | **Ilha do Sal** | Náufragos que perderam a conta dos anos e juram ter chegado ontem |
 | 6 | **As Velas Negras** | O clã de Hakon Meia-Maré, de velas negras, disputa o mapa: perseguição, abordagem, duelo |
 | 7 | **A Guerra do Kraken** | O "Kraken" de Hakon: um navio enorme que arrasta correntes e ganchos por baixo da água e puxa os outros. Inimigos dele se unem por uma noite, na tempestade |
-| 8 | **Última Página** | A ilha que não está no mapa: ali vivem os sobreviventes que foram vendidos com ele. O diário revela para quem a rota foi feita |
+| 8 | **Última Página** | A ilha que não está no mapa: ali vivem os sobreviventes que foram vendidos com ele. A última página diz só: "Para o pequeno." |
 
 **Nandinho, o guardião do barco** (aprovado; nome, roupa e função são pedidos do usuário)
-- Menino de uns 9 anos, achado dormindo debaixo das peles, entre os barris de maçã, depois que a comida do barco começa a sumir e todos culpam Kári.
+- Menino de **11 anos** (pedido), achado dormindo debaixo das peles, entre os barris de maçã, depois que a comida do barco começa a sumir e todos culpam Kári.
 - **Roupa** (aprovado): **viking selvagem, limpo e muito bem-feito**, no tamanho dele: colete de couro costurado à mão, manto e saia de pele de lobo, túnica azul com barra bordada, colar de dentes, broches e disco de sol em bronze polido, cinto com runas, botas de pele e pintura azul no rosto. **Só a roupa**: sem escudo, corneta ou elmo à mostra. É a mais caprichada da tripulação; ele cuida dela todo dia e reclama se alguém encosta.
 - **Aparência** (pedido): criança magra, sem barba, cabelo bagunçado, corpo inteiro, sem ferimento nem peça faltando. Detalhes propostos: pele morena, cachos escuros com uma trança fina e olhos castanhos. Referência: `docs/referencias/nandinho.png`.
 - **Função** (pedido): cuida do barco quando Halvard não está. O barco fica seguro: ninguém rouba nem danifica.
@@ -501,25 +502,51 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 - Desenha no mapa os lugares visitados. Briga por comida com Kári, e os dois são grudados.
 - **Nunca morre, nem se machuca, nem luta.** Em batalha, esconde-se debaixo das peles, no fundo do barco, com o corvo.
 
-**A história de Nandinho: "O Ponto em Cruz"** (pedido: uma história para o menino; o conteúdo é proposta)
-- **De onde vem:** de uma aldeia de pescadores no oeste da Ibéria, costa que os vikings atacaram de verdade. O nome é Fernando; só o irmão o chamava de Nandinho.
-- **O que aconteceu:** há três anos, vikings levaram o irmão, **Tomé**, então com 15 anos. Tomé escondeu o menino em um barril e pediu: "Conta até cem, e eu volto." Nandinho contou. Ainda conta quando tem medo.
-- **A roupa:** Tomé virou aprendiz de um mestre do couro no norte. Um mercador levou à aldeia um pacote sem recado, porque nenhum dos dois sabe ler. Dentro estava a roupa, do tamanho que o menino **teria** agora. Na barra, um pontinho em cruz, escondido: a marca de Tomé. Por isso ele cuida tanto dela.
-- **A viagem:** ele entrou escondido no navio daquele mercador e foi trocando de barco até chegar ao de Halvard.
-- **Por que cuida do barco:** ele acha que, se o barco estiver sempre pronto, ninguém mais fica para trás.
+**A história de Nandinho: "Conta até cem"** (pedido: uma história para o menino; ele tem 11 anos e **o pai dele é Halvard**, com suspense muito grande. O resto é proposta)
+
+*A verdade*
+- Na guerra, o navio de Halvard passou um inverno no oeste da Ibéria, costa aonde os vikings chegaram de verdade. Ali ele largou as armas, consertou barcos e amou **Aldara**, uma tecelã, que já tinha um filho, Tomé.
+- Nandinho nasceu. O nome é Fernando; em casa, Nandinho. Halvard brincava com Tomé: "Conta até cem, e eu volto." Quando o bebê tinha poucos meses, foi levar a tripulação para casa e prometeu voltar. O navio quebrou.
+- **O mapa das sete ilhas é o caminho de volta para o filho.**
+- Aldara morreu de doença. Há três anos Tomé, com 15, foi levado em um ataque. Antes, escondeu o irmão e repetiu a frase do pai: "Conta até cem, e eu volto."
+- Tomé virou aprendiz de couro no norte e mandou por um mercador a roupa, com a marca da mãe na barra: um **ponto em cruz**. Tentou fugir e foi vendido como remador, no mesmo banco de Halvard. **Ele o reconheceu.** Halvard não lembrava de nada.
+
+*O que Nandinho sabe*
+- Procura o irmão. Do pai, só sabe o que a mãe contava: era do norte, "fazia os barcos falarem" e tinha um nome, que ela o fez decorar. Ele não diz esse nome a ninguém: "É segredo meu."
+- Acha que o pai não voltou porque não quis.
+
+*As missões*
 
 | Missão | O que acontece |
 |---|---|
-| 1. *Maçã mordida* | A comida some, e todos culpam Kári. O jogador segue as migalhas com o corvo e acha o menino. Kári é o primeiro a defendê-lo |
-| 2. *O ponto em cruz* | O jogador vê a mesma marca em uma luva da feira. Nasce a busca: outras marcas aparecem em roupas pelo mundo |
-| 3. *O mestre do couro* | A oficina onde Tomé trabalhou. O mestre conta que ele tentou fugir para casa e foi vendido como remador |
-| 4. *Conta até cem* | Nandinho some do barco para procurar sozinho. O jogador o acha em um celeiro, contando. Sem luta: sentar e contar junto |
-| 5. *Cem* | Na ilha do capítulo 8, um rapaz conserta uma vela com um ponto em cruz. Nandinho para, com medo de não ser reconhecido, e diz: "Cem." |
+| 1. *Maçã mordida* | A comida some, e todos culpam Kári. O jogador segue as migalhas com o corvo e acha o menino |
+| 2. *O ponto em cruz* | A mesma marca aparece em uma luva da feira. Começa a busca por Tomé |
+| 3. *O mestre do couro* | A oficina de Tomé. O mestre conta que ele foi vendido como remador |
+| 4. *Conta até cem* | Nandinho some para procurar sozinho. O jogador o acha em um celeiro, contando. Sem luta: sentar e contar junto. Halvard termina a frase antes dele, sem saber de onde a conhece |
+| 5. *Noventa e nove* | Na ilha do capítulo 8, Tomé está vivo. Os irmãos se abraçam, e o menino diz: "Noventa e nove." Tomé olha para Halvard e fica branco. "Falta um", diz Nandinho |
+| 6. *Cem* | Depois da lenda 8, Kári diz em voz alta: **Halvard**. Nandinho deixa cair o que tem na mão. É o nome que a mãe o fez decorar. Ele olha para o pai e diz: "Cem." |
 
-- **Ligação com Halvard:** Tomé remava no mesmo banco. Foi a mão que Halvard não alcançou na cena 1. A lembrança volta aos poucos, e ele carrega o medo de contar ao menino que talvez Tomé tenha morrido. **Tomé está vivo**, salvo por outros sobreviventes.
-- **Escolha antes do fim:** contar a verdade a Nandinho ou guardar a dúvida. As duas levam ao reencontro; muda o que ele diz depois.
-- **Depois:** Tomé entra na tripulação e conserta velas e roupas. Nandinho continua guardião do barco, agora com ajudante, e manda no irmão.
-- A história nunca mostra violência contra o menino. O ataque à aldeia é só contado, com as palavras dele.
+*O suspense: pistas em camadas*
+
+| Quando | Pista | O que o jogador pensa |
+|---|---|---|
+| Chegada dele | O corvo, que desconfia de todos, dorme no colo do menino na primeira noite | O bicho gosta de criança |
+| Cedo | Kári o ouve contar e deixa a colher cair. Depois faz piada | Kári se assustou |
+| Cedo | O menino segura a faca de entalhe do mesmo jeito que Halvard, com o polegar no fio cego | Está imitando |
+| Meio | Os dois dormem na mesma posição e franzem a testa igual | Coincidência |
+| Meio | Halvard sonha com uma mulher tecendo e um choro de bebê | A esposa da vila? |
+| Meio | Nandinho diz que o pai "fazia os barcos falarem" | Era marinheiro |
+| Tarde | "Para o pequeno", na última página | Para quem? |
+| Tarde | Tomé quase conta; Kári o puxa pelo braço: "Não sou eu quem tem que dizer. Nem você" | Agora ele suspeita |
+
+- **Pista falsa:** no meio do jogo, uma família de Skarnvik acha que o menino é neto dela, e um broche parece confirmar. Não é. Isso desvia quem já desconfia.
+- **Kári sabe desde a colher.** Cala-se porque, sem o nome e com Ranveig solta, a verdade põe o menino em perigo.
+- **Regras do suspense:** nada em menu, diário, conquista, legenda, nome de arquivo exposto ou texto de loja diz que são pai e filho. Kári nunca faz piada com isso. Cada pista tem uma explicação simples. Testar com jogadores: na missão 5, a maioria deve suspeitar, mas não ter certeza.
+- **O reencontro vale nos três finais:** em Sangue, os dois partem juntos no barco; em O Nono Juramento, criam uma vida nova na vila; em O Nome, ele ouve a verdade diante de todos.
+- **Raiva também cabe:** depois do "Cem", o menino pergunta por que ele demorou. O jogador escolhe a resposta; todas acabam em abraço, umas mais devagar.
+- **Tomé** entra na tripulação e conserta velas e roupas. Nandinho continua guardião do barco e manda no irmão.
+- Nunca há violência contra o menino em cena. O ataque à aldeia só é contado, com as palavras dele.
+- `docs/referencias/nandinho.png` foi feita para uns 9 anos: crescer um pouco a altura e o rosto no modelo final.
 
 **Nome do barco** (pedido: o guerreiro esqueceu que tinha um barco, então o jogador escolhe o nome durante a missão)
 - No casco só restam riscos ilegíveis. No fim do capítulo 1, o jogador entalha o nome novo em cutscene; o teclado do jogo aceita até 20 letras e há sugestões prontas.

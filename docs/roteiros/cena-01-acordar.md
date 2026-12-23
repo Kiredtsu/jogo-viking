@@ -32,7 +32,7 @@ Primeira cena a produzir. Define o padrão de qualidade das outras. **Versão re
 - **A voz:** pode ser a mente dele sem ar. Ninguém explica.
 - **Os oito fogos** são reais: são as fogueiras falsas. Só faz sentido na metade do jogo.
 - **O banco de remo e a corda:** ele era escravo. Ainda não sabe.
-- **O ponto em cruz** na manga é de Tomé, irmão de Nandinho. Ele sobrevive; só se descobre na ilha do capítulo 8.
+- **O ponto em cruz** na manga é de Tomé, irmão de Nandinho. Ele sobrevive; só se descobre na ilha do capítulo 8. Nenhum texto do jogo chama atenção para o bordado.
 
 ## Produção na Unreal
 1. **Rascunho primeiro:** os 9 planos no Sequencer com bonecos simples. O usuário aprova antes de qualquer acabamento.
