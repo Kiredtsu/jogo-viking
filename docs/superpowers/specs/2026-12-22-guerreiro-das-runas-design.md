@@ -91,7 +91,13 @@ Pedido: pet guia comum, melhor amigo. Sempre esteve com ele, some e volta; Halva
 - **Amigo:** dorme no ombro, traz presentes, rouba comida. O vínculo cresce com carinho e comida. Pode se ferir de leve, mas nunca morre.
 - **A verdade:** Halvard o criou desde filhote em Eikvik. Ele viu tudo. No fim, o jogador entende que andou o tempo todo com a única testemunha.
 - **Quando some**, às vezes volta com um objeto de Eikvik: um prego de barco, um pedaço de pano. São pistas.
-- Nome: a escolher pelo usuário.
+- **Sem nome durante a história** (pedido: em uma missão alguém pergunta, e Halvard não sabe). Menus e legendas dizem só "o corvo".
+- **Missão "Sei lá"** (capítulo 2; a cena e a fala são do usuário, o resto é proposta): na feira de Skarnvik, Halvard ajuda uma velha que cria galinhas a achar quem rouba os ovos. No meio da conversa, o corvo pousa no ombro dele, e ele se espanta.
+  - **Velha:** *"E quem é esse seu grande amigo?"*
+  - **Halvard:** *"Aah, sei lá. Ele sempre vem para cima de mim."*
+  - **Velha:** *"Bicho não segue quem não conhece."* Ele ri. O corvo, não.
+  - O ladrão de ovos é o próprio corvo. Ele devolve um, no colo da velha.
+- **Retorno no capítulo 6** (proposta): na lembrança completa, Halvard, mais novo, chama um filhote de corvo pelo nome. De volta ao presente, ele diz o nome em voz alta, e o corvo, que estava longe, vem na hora. Nome sugerido: **Krák**, a confirmar.
 
 ### A família e o suspense
 Pedido: o filho é **Leif**, 11 anos, que nunca conheceu o pai e foi abandonado pela mãe; **só a freira sabe de tudo**; suspense muito grande; um colar com a marca da família. O resto é proposta.
