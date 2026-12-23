@@ -106,7 +106,10 @@ Pedido: o filho é **Leif**, 11 anos, que nunca conheceu o pai e foi abandonado 
 - A mulher de Halvard, **Aldara**, veio de uma terra quente do sul com mercadores. Leif tinha poucos meses no dia do ataque.
 - Ela fugiu com o bebê para a terra dela, achando que Halvard tinha morrido. Um dia, deixou o menino na porta de um convento, com o colar e uma roupa feita para quando ele crescesse, e foi embora.
 - **Irmã Comba** o criou. Prometeu a Aldara contar a verdade só ao pai, e só se ele mesmo dissesse o próprio nome.
-- O motivo da mãe é a confirmar com o usuário.
+- **O destino da mãe nunca é respondido** (decisão do usuário). Ninguém sabe aonde ela foi parar, nem a freira. O jogo não mostra corpo, túmulo, carta de despedida nem reencontro, e nenhum texto confirma se está viva.
+  - Proposta: ficam só rastros que não provam nada. Uma mulher cantando a mesma música ao longe, que já foi embora quando se chega; um viajante que "acha" que viu alguém assim. Nenhum vira missão nem marcador.
+  - Proposta: depois do fim, Leif ainda olha para a estrada de vez em quando. Halvard senta ao lado dele, sem prometer nada.
+  - O motivo de ela ter deixado o menino só a freira conta. Proposta, a confirmar: salvá-lo dos homens de Hakon.
 
 **O colar**
 - Halvard fez dois pingentes de bronze com a **marca da família**: a proa de um barco com um corvo em cima. É a mesma marca que ele entalhava nos barcos. Brasão de família só apareceu depois; marca de artesão é da época.
