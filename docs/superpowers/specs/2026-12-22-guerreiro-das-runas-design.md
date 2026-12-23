@@ -66,7 +66,7 @@ Referência: `docs/referencias/prologo-cenario.png` (clima, cor e lugar; ignorar
 Pedido: anão, baixo e gordinho, viking, engraçado, com voz de cientista maluco, em trapos no início, sequelas de guerra; o corvo ajuda no jogo. A adaptação para o mundo real é proposta.
 
 - **Kári é um homem vivo.** Sobreviveu ao naufrágio e procura o amigo na praia em toda tempestade. Cuidou do corvo de Halvard durante esses dez anos.
-- **Também esconde** que Halvard tem um filho: Nandinho (ver a história dele).
+- **Não sabe** que Halvard tem um filho. Lembra só de uma moça, naquele inverno.
 - Uns 45 anos, cerca de 1,40 m, barriga grande, braços fortes. Engraçado no jeito de falar, nunca por causa do corpo; é um veterano respeitado.
 - **Visual viking, sem nada de pirata** (decisão do usuário: não há piratas no jogo): barba grisalha em duas tranças com argolas, gorro de lã e pele, túnica remendada, calça larga enrolada com faixas, penas de corvo na gola, machado no cinto.
 - **Sequelas:** falta a mão esquerda e parte do braço (capa de couro no lugar, onde ele prende um escudo pequeno); tala na perna esquerda, por isso manca; cicatrizes do queixo à orelha e na barriga.
@@ -484,7 +484,7 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 |---|---|---|
 | 1 | **Madeira Molhada** | Mergulhar no naufrágio, recuperar a quilha, refazer o barco |
 | 2 | **Gente sem Porto** | Reunir a tripulação: timoneira cega que navega pelo som, carpinteiro medroso, cozinheira que já fugiu de três jarls, **Nandinho**, o menino clandestino (nome escolhido pelo usuário) |
-| 3 | **Ilha do Sino** | Um sino toca debaixo d'água: é um mosteiro engolido pela maré, que aparece na maré baixa. Primeira missão grande de mergulho |
+| 3 | **Ilha do Sino** | Um sino toca debaixo d'água: é um mosteiro engolido pela maré, que aparece na maré baixa. Nas ruínas vive a freira. Primeira missão grande de mergulho |
 | 4 | **O Susto** | Noite calma, mar parado. As gaivotas somem. Algo passa por baixo do barco e leva só a lanterna. Sem luta |
 | 5 | **Ilha do Sal** | Náufragos que perderam a conta dos anos e juram ter chegado ontem |
 | 6 | **As Velas Negras** | O clã de Hakon Meia-Maré, de velas negras, disputa o mapa: perseguição, abordagem, duelo |
@@ -498,21 +498,30 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 - **Função** (pedido): cuida do barco quando Halvard não está. O barco fica seguro: ninguém rouba nem danifica.
 - **Na volta** ele faz um relatório muito sério: o que aconteceu, quem passou, o que pescou. O casco volta um pouco consertado, e às vezes há um peixe, um item achado ou um boato que abre missão.
 - **Do barco, chamado ao longe:** Halvard toca uma corneta, e a tripulação traz o barco até o cais mais próximo.
-- Vem de uma terra quente do outro lado do mar, acha a neve um absurdo e procura o irmão mais velho, que fez a roupa para ele.
+- Vem de uma terra quente do outro lado do mar, acha a neve um absurdo e procura o irmão de criação, que fez a roupa para ele.
 - Desenha no mapa os lugares visitados. Briga por comida com Kári, e os dois são grudados.
 - **Nunca morre, nem se machuca, nem luta.** Em batalha, esconde-se debaixo das peles, no fundo do barco, com o corvo.
 
-**A história de Nandinho: "Conta até cem"** (pedido: uma história para o menino; ele tem 11 anos e **o pai dele é Halvard**, com suspense muito grande; ele **nunca conheceu o pai, a mãe o abandonou, e ele nunca soube quem era o pai**. O resto é proposta)
+**A história de Nandinho: "Conta até cem"** (pedido: uma história para o menino; ele tem 11 anos e **o pai dele é Halvard**, com suspense muito grande; ele **nunca conheceu o pai, a mãe o abandonou, e ele nunca soube quem era o pai**; **só a freira sabe de tudo**. O resto é proposta)
 
 *A verdade*
-- Na guerra, o navio de Halvard passou um inverno no oeste da Ibéria, costa aonde os vikings chegaram de verdade. Ali ele largou as armas, consertou barcos e amou **Aldara**, uma tecelã, que já tinha um filho, Tomé.
-- Nandinho nasceu. O nome é Fernando; em casa, Nandinho. Halvard brincava com Tomé: "Conta até cem, e eu volto." Quando o bebê tinha poucos meses, entalhou para ele um **barquinho de madeira**, foi levar a tripulação para casa e prometeu voltar. O navio quebrou.
+- Na guerra, o navio de Halvard passou um inverno no oeste da Ibéria, costa aonde os vikings chegaram de verdade. Ali ele largou as armas, consertou barcos e amou **Aldara**, uma tecelã.
+- Nandinho nasceu. O nome é Fernando. Halvard entalhou para ele um **barquinho de madeira**, disse "Conta até cem, e eu volto" e foi levar a tripulação para casa. O navio quebrou.
 - **O mapa das sete ilhas é o caminho de volta para o filho.**
-- Halvard não voltou. Uma noite, Aldara foi embora e **abandonou** os filhos. Tomé criou o irmão sozinho. Há três anos Tomé, com 15, foi levado em um ataque. Antes, escondeu o irmão e repetiu a frase do pai: "Conta até cem, e eu volto."
-- Tomé virou aprendiz de couro no norte e mandou por um mercador a roupa, com a marca da mãe na barra: um **ponto em cruz**. Tentou fugir e foi vendido como remador, no mesmo banco de Halvard. **Ele o reconheceu.** Halvard não lembrava de nada.
+- Ele não voltou. Uma noite, Aldara deixou o bebê na porta do convento, com o barquinho, e foi embora.
+- **Irmã Comba** (nome proposto) o criou, junto com **Tomé**, outro menino sem família, sete anos mais velho. Os dois se chamam de irmãos.
+- Há três anos, vikings levaram Tomé, então com 15. Ele escondeu o menino e repetiu a frase que a freira usava para fazê-lo dormir: "Conta até cem, e eu volto."
+- Tomé virou aprendiz de couro no norte e mandou por um mercador a roupa, com um **ponto em cruz** na barra, o bordado que a freira ensinou aos dois. Tentou fugir e foi vendido como remador, por acaso no mesmo banco de Halvard.
+
+*A freira*
+- **É a única que sabe de tudo:** quem é o pai, de onde veio a frase, o que está escrito no barquinho e por que a mãe foi embora. Kári, Tomé, Ranveig e a vila não sabem.
+- Tem uns 60 anos, é pequena, prática, de humor seco e coragem enorme. Hábito de lã gasto, cruz de madeira, botas de viajante.
+- Quando Nandinho fugiu para procurar Tomé, ela atravessou o mar atrás dele. Hoje vive nas ruínas do mosteiro da **Ilha do Sino** (capítulo 3). É ela quem toca o sino: chama pelo menino.
+- **Por que não conta:** prometeu a Aldara dizer a verdade só ao pai, e só se ele mesmo dissesse quem é. Ela reconhece Halvard no primeiro olhar e pergunta: "Qual é o seu nome?" Ele não sabe. "Então ainda não posso responder à sua pergunta." "Eu não fiz nenhuma." "Vai fazer."
+- **História real:** havia freiras e conventos na Ibéria, na Irlanda e na Inglaterra da época, não na Escandinávia. Uma freira no norte é rara, e as pessoas estranham. A fé dela e a dos vikings são tratadas com o mesmo respeito.
 
 *O que Nandinho sabe*
-- Procura só o irmão. **Do pai, não sabe nada:** nem nome, nem rosto, nem de onde era. Uma vez perguntou a Tomé, que mudou de assunto.
+- Procura só o irmão. **Do pai, não sabe nada:** nem nome, nem rosto, nem de onde era. Uma vez perguntou à freira. Ela respondeu: "Pergunte-me de novo quando for a hora."
 - Da mãe, sabe que foi embora. Diz isso sem chorar, como quem fala do tempo: "Ela foi. Eu fiquei."
 - Tem o barquinho desde sempre e pensa que é só um brinquedo. No fundo há riscos gastos, cobertos de cera. São runas, e ele não sabe que são letras.
 - Não gosta que digam "eu volto já". Quem fala isso, ele espera acordado.
@@ -523,30 +532,30 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 |---|---|
 | 1. *Maçã mordida* | A comida some, e todos culpam Kári. O jogador segue as migalhas com o corvo e acha o menino |
 | 2. *O ponto em cruz* | A mesma marca aparece em uma luva da feira. Começa a busca por Tomé |
-| 3. *O mestre do couro* | A oficina de Tomé. O mestre conta que ele foi vendido como remador |
-| 4. *Conta até cem* | Nandinho some para procurar sozinho. O jogador o acha em um celeiro, contando. Sem luta: sentar e contar junto. Halvard termina a frase antes dele, sem saber de onde a conhece |
-| 5. *Noventa e nove* | Na ilha do capítulo 8, Tomé está vivo. Os irmãos se abraçam, e o menino diz: "Noventa e nove." Tomé olha para Halvard e fica branco. "Falta um", diz Nandinho |
-| 6. *Cem* | Depois da lenda 8, Kári diz em voz alta: **Halvard**. À noite, Halvard entalha o próprio nome pela primeira vez em dez anos. Nandinho olha as runas, busca o barquinho e raspa a cera com a unha. **São os mesmos riscos:** "Halvard, para o pequeno." Ninguém fala nada por um tempo. Então o menino diz: "Cem." |
+| 3. *O sino* | Na Ilha do Sino, Nandinho reencontra a freira que o criou e leva uma bronca e um abraço. Ela olha para Halvard e deixa cair a cruz de madeira |
+| 4. *O mestre do couro* | A oficina de Tomé. O mestre conta que ele foi vendido como remador |
+| 5. *Conta até cem* | Nandinho some para procurar sozinho. O jogador o acha em um celeiro, contando. Sem luta: sentar e contar junto. Halvard termina a frase antes dele, sem saber de onde a conhece |
+| 6. *Noventa e nove* | Na ilha do capítulo 8, Tomé está vivo. Os irmãos se abraçam, e o menino diz: "Noventa e nove." "Falta um", diz ele. Tomé não entende. A freira, sim, e vira o rosto |
+| 7. *Cem* | Depois da lenda 8, com o nome de volta, ele procura a freira. "Qual é o seu nome?" "**Halvard.**" Ela fecha os olhos e conta tudo. Depois ele entalha o próprio nome ao lado do menino. Nandinho olha as runas, busca o barquinho e raspa a cera com a unha. **São os mesmos riscos:** "Halvard, para o pequeno." Ninguém fala nada por um tempo. Então o menino diz: "Cem." |
 
 *O suspense: pistas em camadas*
 
 | Quando | Pista | O que o jogador pensa |
 |---|---|---|
 | Chegada dele | O corvo, que desconfia de todos, dorme no colo do menino na primeira noite | O bicho gosta de criança |
-| Cedo | Kári o ouve contar e deixa a colher cair. Depois faz piada | Kári se assustou |
+| Cedo | A freira trata Halvard como se já o conhecesse | Ela é estranha com todos |
 | Cedo | O menino segura a faca de entalhe do mesmo jeito que Halvard, com o polegar no fio cego | Está imitando |
 | Meio | Os dois dormem na mesma posição e franzem a testa igual | Coincidência |
 | Meio | Halvard sonha com uma mulher tecendo e um choro de bebê | A esposa da vila? |
 | Meio | O barquinho dele tem a proa entalhada como a do casco de Halvard | Barcos vikings são parecidos |
 | Meio | O menino do cais de Skarnvik vê o barquinho: "Igual ao que eu copiei do barco velho!" | Coincidência de criança |
 | Tarde | "Para o pequeno", na última página | Para quem? |
-| Tarde | Tomé quase conta; Kári o puxa pelo braço: "Não sou eu quem tem que dizer. Nem você" | Agora ele suspeita |
+| Tarde | Kári lembra: "Naquele inverno tinha uma moça, sim! Você não queria ir embora." Ele nunca soube de criança | Agora ele suspeita |
 
 - **Pista falsa:** no meio do jogo, uma família de Skarnvik acha que o menino é neto dela, e um broche parece confirmar. Não é. Isso desvia quem já desconfia.
-- **Kári sabe desde a colher.** Cala-se porque, sem o nome e com Ranveig solta, a verdade põe o menino em perigo.
-- **A mãe:** o jogo não a transforma em vilã nem a desculpa. O motivo fica sem resposta (a confirmar com o usuário).
+- **A mãe:** o jogo não a transforma em vilã nem a desculpa. Só a freira sabe o motivo, e ela o conta no fim. Motivo proposto, a confirmar com o usuário: ninguém na aldeia aceitava o filho de um viking, e Aldara achou que só o convento o manteria vivo.
 - **Pista justa:** quem examinar o barquinho antes vê só riscos e cera. A leitura completa só é possível depois da lenda 8, para não revelar o nome.
-- **Regras do suspense:** nada em menu, diário, conquista, legenda, nome de arquivo exposto ou texto de loja diz que são pai e filho. Kári nunca faz piada com isso. Cada pista tem uma explicação simples. Testar com jogadores: na missão 5, a maioria deve suspeitar, mas não ter certeza.
+- **Regras do suspense:** nada em menu, diário, conquista, legenda, nome de arquivo exposto ou texto de loja diz que são pai e filho. Kári nunca faz piada com isso. Cada pista tem uma explicação simples. Testar com jogadores: na missão 6, a maioria deve suspeitar, mas não ter certeza.
 - **O reencontro vale nos três finais:** em Sangue, os dois partem juntos no barco; em O Nono Juramento, criam uma vida nova na vila; em O Nome, ele ouve a verdade diante de todos.
 - **Raiva também cabe:** depois do "Cem", o menino pergunta por que ele nunca veio. O jogador escolhe a resposta; todas acabam em abraço, umas mais devagar.
 - **Tomé** entra na tripulação e conserta velas e roupas. Nandinho continua guardião do barco e manda no irmão.
