@@ -55,14 +55,14 @@ O protótipo atual fica como referência de cores, golpes e ritmo. O código del
 |---|---|---|---|---|---|
 | **1. O remo** | Barco, mar cinza | Acorda preso, anos de remo, Kári, tempestade e fuga | Medo | 3 | 2 |
 | **2. A praia** | Skarnvik, primavera | Primeiros amigos, casa, conserta um barco sem saber como sabe | Esperança | 9 | 6 |
-| **3. A estrada** | Campos e rios, verão | A caravana nasce; Nandinho; festas e viagens. A parte mais feliz | Família | 14 | 9 |
+| **3. A estrada** | Campos e rios, verão | A caravana nasce; Leif; festas e viagens. A parte mais feliz | Família | 14 | 9 |
 | **4. A marca** | Floresta e montanha, outono, neblina | A freira, pesadelos piores, a marca nos barcos velhos | Dúvida | 11 | 7 |
 | **5. O chefe** | Fortaleza de madeira, inverno | Descobre quem o prendeu e por quê; perde alguém querido | Raiva | 9 | 6 |
 | **6. O nome** | Degelo, sol | Luta final, o colar, o filho, o barco | Paz | 4 | 3 |
 
 Total: cerca de 50 missões principais e 33 horas, dentro das 25 a 50 pedidas.
 
-- **Quem se perde no capítulo 5** (proposta, a confirmar): a freira, que conta o segredo antes de morrer. **Nandinho, Kári, o corvo e Hríma nunca morrem.**
+- **Quem se perde no capítulo 5** (proposta, a confirmar): a freira, que conta o segredo antes de morrer. **Leif, Kári, o corvo e Hríma nunca morrem.**
 - **O barco abre e fecha a história:** o chefe quis obrigá-lo a construir um; no fim ele constrói um por vontade própria, para o filho.
 
 ### Impacto de cinema (aprovado como direção)
@@ -94,10 +94,10 @@ Pedido: pet guia comum, melhor amigo. Sempre esteve com ele, some e volta; Halva
 - Nome: a escolher pelo usuário.
 
 ### A família e o suspense
-Pedido: o filho é **Nandinho**, 11 anos, que nunca conheceu o pai e foi abandonado pela mãe; **só a freira sabe de tudo**; suspense muito grande; um colar com a marca da família. O resto é proposta.
+Pedido: o filho é **Leif**, 11 anos, que nunca conheceu o pai e foi abandonado pela mãe; **só a freira sabe de tudo**; suspense muito grande; um colar com a marca da família. O resto é proposta.
 
 **A verdade**
-- A mulher de Halvard, **Aldara**, veio de uma terra quente do sul com mercadores. Nandinho tinha poucos meses no dia do ataque.
+- A mulher de Halvard, **Aldara**, veio de uma terra quente do sul com mercadores. Leif tinha poucos meses no dia do ataque.
 - Ela fugiu com o bebê para a terra dela, achando que Halvard tinha morrido. Um dia, deixou o menino na porta de um convento, com o colar e uma roupa feita para quando ele crescesse, e foi embora.
 - **Irmã Comba** o criou. Prometeu a Aldara contar a verdade só ao pai, e só se ele mesmo dissesse o próprio nome.
 - O motivo da mãe é a confirmar com o usuário.
@@ -125,8 +125,9 @@ Pedido: o filho é **Nandinho**, 11 anos, que nunca conheceu o pai e foi abandon
 - Entra no capítulo 4, procurando o menino fujão. Reconhece a marca nas mãos de Halvard, que entalha sem pensar.
 - *"Qual é o seu nome?" "Não sei." "Então ainda não posso responder à sua pergunta." "Eu não fiz nenhuma." "Vai fazer."*
 
-**Nandinho, o guardião da caravana**
-- Magro, sem barba, cabelo bagunçado, corpo inteiro, sem ferimento. Pele morena, cachos escuros com uma trança fina. **Roupa viking selvagem, limpa e muito bem-feita**, só a roupa, sem arma nem elmo. Referência: `docs/referencias/nandinho.png` (feita para uns 9 anos; crescer um pouco).
+**Leif, o guardião da caravana**
+- **Nome:** Leif, nórdico e comum na época (pedido: um nome viking genérico; antes era Nandinho). Significa "herdeiro" ou "descendente". O jogo não explica isso antes do fim. Ele cresceu no sul com um nome do norte e não sabe por quê: é mais uma pista.
+- Magro, sem barba, cabelo bagunçado, corpo inteiro, sem ferimento. Pele morena, cachos escuros com uma trança fina. **Roupa viking selvagem, limpa e muito bem-feita**, só a roupa, sem arma nem elmo. Referência: `docs/referencias/nandinho.png` (imagem antiga, ainda com o nome Nandinho e uns 9 anos; crescer um pouco).
 - Achado no capítulo 3, dormindo entre os barris de maçã da carroça. Fugiu para procurar a mãe no norte. Diz sem chorar: *"Ela foi. Eu fiquei."*
 - **Cuida da caravana quando o jogador não está.** Na volta, faz um relatório muito sério: quem passou, o que aconteceu, o que consertou. Às vezes há um achado ou um boato que abre missão.
 - Briga por comida com Kári, e os dois são grudados. Segura alguma coisa por baixo da roupa quando tem medo: *"Não é nada."*
@@ -144,13 +145,13 @@ Pedido: o filho é **Nandinho**, 11 anos, que nunca conheceu o pai e foi abandon
 | 5 | A freira morre depois de ouvir o nome, e o jogador ouve só parte do que ela conta | Agora ele suspeita |
 
 - **O nome:** no capítulo 5, em Eikvik queimada, ele lê o próprio nome entalhado em um casco e o diz à freira. A interface só troca "Afogado" por "Halvard" no capítulo 6.
-- **O fim:** Halvard recupera o colar de Hakon e abre a mão. Nandinho para, puxa o cordão de dentro da roupa e mostra o dele. São iguais. Ninguém fala nada. Depois ele pergunta por que o pai nunca veio, e o jogador escolhe a resposta.
+- **O fim:** Halvard recupera o colar de Hakon e abre a mão. Leif para, puxa o cordão de dentro da roupa e mostra o dele. São iguais. Ninguém fala nada. Depois ele pergunta por que o pai nunca veio, e o jogador escolhe a resposta.
 - **Regra:** nada em menu, diário, conquista, legenda ou texto de loja diz que são pai e filho antes disso.
 
 ### A caravana
 Pedido: mais viagens por terra, como lar no lugar do barco. Detalhes são proposta.
 - Duas carroças, cavalos, tendas e fogueira. Muda de lugar conforme a história anda, e o jogador escolhe alguns pontos.
-- **Quem vive nela:** Kári, Nandinho, o corvo, Hríma, a timoneira cega que virou contadora de histórias, o carpinteiro medroso, a cozinheira que já fugiu de três jarls e, no capítulo 4, a freira.
+- **Quem vive nela:** Kári, Leif, o corvo, Hríma, a timoneira cega que virou contadora de histórias, o carpinteiro medroso, a cozinheira que já fugiu de três jarls e, no capítulo 4, a freira.
 - À noite cantam, brigam, cozinham e contam segredos. Conversas mudam com a história e com quem está por perto.
 - **Nome da caravana:** o jogador escolhe, entalhado na carroça.
 - Melhorias: rodas, cobertura, cozinha, bancada, camas, espaço para peles.
@@ -640,7 +641,7 @@ Pedido: realismo natural, mundo menos sombrio, **sem efeito de tinta ou desenho*
 | Etapa | Entrega jogável |
 |---|---|
 | **1. Fatia completa** | Prólogo no barco, praia, guerreiro novo, corvo (guiar, marcar, distrair), Kári, machado longo, machado e escudo, controles, Skarnvik com 6 NPCs principais, 25 moradores e Orm, 3 missões, caça ao cervo, lobo e lebre com arco e Sopro Parado nível 1, colheita com 3 qualidades, 6 plantas, 5 pratos, 4 remédios, acampamento básico, Salão Soterrado, Hrimgar, clima e dia/noite, 6 cutscenes, bússola, minimapa, abas de inventário, equipamento, habilidades, mapa e missões, casa, gravação. Área de 1 km² |
-| 2 | Resto do capítulo 2 e capítulo 3: Hríma, caravana, Nandinho, Skadvarg, lança e melhorias de armas, armaduras, aparência, todos os remédios e pratos, pets, primeiros pesadelos |
+| 2 | Resto do capítulo 2 e capítulo 3: Hríma, caravana, Leif, Skadvarg, lança e melhorias de armas, armaduras, aparência, todos os remédios e pratos, pets, primeiros pesadelos |
 | 3 | Capítulo 4: freira, marca, Gêmeos, espada, santuário do Vento, facções, guildas, trabalhos, missões de mar opcionais |
 | 4 | Capítulos 5 e 6: Eikvik, fortaleza, Hrafnkell, Hakon, finais; Yrsa e a Vila das Velas; os outros santuários |
 | 5 | Mapa completo, desempenho, balanceamento, instalador |
