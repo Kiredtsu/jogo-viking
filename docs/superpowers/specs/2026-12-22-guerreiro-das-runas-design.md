@@ -516,7 +516,7 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 *A freira*
 - **É a única que sabe de tudo:** quem é o pai, de onde veio a frase, o que está escrito no barquinho e por que a mãe foi embora. Kári, Tomé, Ranveig e a vila não sabem.
 - Tem uns 60 anos, é pequena, prática, de humor seco e coragem enorme. Hábito de lã gasto, cruz de madeira, botas de viajante.
-- Quando Nandinho fugiu para procurar Tomé, ela atravessou o mar atrás dele. Hoje vive nas ruínas do mosteiro da **Ilha do Sino** (capítulo 3). É ela quem toca o sino: chama pelo menino.
+- Quando Nandinho fugiu para procurar Tomé, ela atravessou o mar atrás dele. Hoje vive nas ruínas do mosteiro da **Ilha do Sino** (capítulo 3). É ela quem toca o sino: chama pelo menino. Depois do reencontro, segue viagem no barco e cuida dos feridos.
 - **Por que não conta:** prometeu a Aldara dizer a verdade só ao pai, e só se ele mesmo dissesse quem é. Ela reconhece Halvard no primeiro olhar e pergunta: "Qual é o seu nome?" Ele não sabe. "Então ainda não posso responder à sua pergunta." "Eu não fiz nenhuma." "Vai fazer."
 - **História real:** havia freiras e conventos na Ibéria, na Irlanda e na Inglaterra da época, não na Escandinávia. Uma freira no norte é rara, e as pessoas estranham. A fé dela e a dos vikings são tratadas com o mesmo respeito.
 
