@@ -2,13 +2,21 @@
 
 > **Para agentes:** SUB-SKILL OBRIGATÓRIA: use superpowers:subagent-driven-development (o usuário pediu agentes dedicados) para executar tarefa por tarefa. Marque os passos (`- [ ]`). Para agir no editor, use a skill unreal-engine-skills-for-claude-code:unreal-mcp.
 
-**Objetivo:** uma arena simples onde o guerreiro anda, luta com a Âncora do Afogado, defende, apara, esquiva, mira e vence draugr com ajuda de Kári, no teclado e no controle.
+**Objetivo:** uma arena simples onde o guerreiro anda, luta com a Âncora do Afogado, defende, apara, esquiva, mira e vence falsos draugr com ajuda do corvo, no teclado e no controle.
 
 **Arquitetura:** as regras de luta são funções C++ puras, testadas sem abrir uma fase. O personagem, os inimigos e o corvo usam essas regras. Vida, vigor e fúria ficam no Gameplay Ability System; animação, efeitos e montagem ficam em Blueprints e dados.
 
 **Tecnologia:** Unreal Engine 5.9, C++, Gameplay Ability System, Enhanced Input, Motion Matching, StateTree, Niagara, UMG.
 
 **Design:** `docs/superpowers/specs/2026-12-22-guerreiro-das-runas-design.md`
+
+## Mudança de 23/12/2026: mundo real, com lendas
+
+O jogo não tem mais fantasia. Para este plano, isso muda pouco:
+- **Draugr** agora são homens fantasiados de mortos. Regras, números, testes, pastas e nomes de código continuam iguais.
+- **O corvo** é um animal comum, guia e amigo de Halvard; não fala. **Kári** é um homem e não entra neste plano. A classe `ARunasCorvo` continua igual.
+- Nada de água viva, runa acesa ou brilho mágico em arma, tela ou efeito.
+- Tarefa já pronta: não refazer. Só trocar aparência e efeito que tenham ficado mágicos.
 
 ## Divisão da etapa 1
 
@@ -17,10 +25,10 @@ A etapa 1 tem sistemas independentes demais para um plano só. Cada parte abaixo
 | Parte | Entrega |
 |---|---|
 | **1A (este plano)** | Combate na arena |
-| 1B | Guerreiro fiel ao desenho, tecido, partes de água e runa |
-| 1C | Praia e arredores: mar, vento, chuva, raio, dia/noite, insetos, cervo, lobo, lebre, arco, Sopro Parado, caça, colheita, cozinha, poções e acampamento |
+| 1B | Guerreiro fiel ao desenho, tecido, mão ferida e tatuagens |
+| 1C | Praia e arredores: mar, vento, chuva, raio, dia/noite, insetos, cervo, lobo, lebre, arco, Sopro Parado, caça, colheita, cozinha, remédios e acampamento |
 | 1D | Skarnvik viva, casa do guerreiro, Orm, 3 missões, reputação, gravação, menus, bússola e minimapa |
-| 1E | Salão Soterrado e Hrimgar, matar ou selar |
+| 1E | Salão Soterrado e Hrimgar, matar ou poupar |
 | 1F | Prólogo, 6 cutscenes, vozes, trilha, desempenho e teste completo |
 
 ## Restrições globais
@@ -56,7 +64,7 @@ Source/GuerreiroDasRunas/
   Combate/RunasArma.h/.cpp            dados da arma e varredura do golpe
   Combate/RunasImpacto.h/.cpp         pausa, tremor e reação
   Inimigos/RunasInimigo.h/.cpp        base dos inimigos e turnos de ataque
-  Companheiro/RunasCorvo.h/.cpp       Kári
+  Companheiro/RunasCorvo.h/.cpp       o corvo
   Interface/RunasHUD.h/.cpp           dados para a tela
   Testes/Runas*Teste.cpp              um por sistema
 Content/Runas/                        conteúdo próprio
@@ -192,7 +200,7 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 - [ ] **1.** Escrever testes: `Runas.Golpe.TrintaQuadros` (arma percorre 3 m em um quadro com alvo no meio → acerta); `Runas.Golpe.UmaVezPorJanela` (5 varreduras → 1 dano); `Runas.Golpe.NaoAcertaASi`; `Runas.Golpe.Lado` (4 direções → 4 reações).
 - [ ] **2.** Rodar e ver falhar. Implementar varredura por esfera da posição anterior até a atual, em trechos de até 15 cm. Rodar e ver passar.
 - [ ] **3.** Escolher a fonte dos golpes: procurar animações de arma pesada no Fab com licença de uso em jogo. Mostrar ao usuário até 3 opções, com preço, antes de comprar qualquer coisa. Ligar aos passos de `DA_Ancora`.
-- [ ] **4.** Efeitos: rastro da arma, faísca, estilhaço, poeira no impacto, água que escorre da âncora.
+- [ ] **4.** Efeitos: rastro da arma, faísca, estilhaço, poeira no impacto, lama e respingo de água quando a arma está molhada.
 - [ ] **5.** Testar todos os golpes no editor e gravar capturas do ponto de impacto.
 - [ ] **6.** Fúria: cada acerto soma um quarto do dano; com 100, `bool ARunasHeroi::AtivarFuria()` dá +30% de dano por 10 s e zera a barra. Testes: `Runas.Furia.Encher`, `Runas.Furia.SoCheia` (99 → falso), `Runas.Furia.Termina` (dano normal após 10 s).
 - [ ] **7.** Commit: `Adiciona golpes, impacto e fúria`
@@ -208,7 +216,7 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 - [ ] **3.** Câmera sobre o ombro, suave, sem atravessar parede, que abre quando há 3 ou mais inimigos.
 - [ ] **4.** Commit: `Adiciona mira e câmera`
 
-### Tarefa 7: Draugr
+### Tarefa 7: Falsos draugr
 
 **Arquivos:** criar `Inimigos/RunasInimigo.h/.cpp`, `Testes/RunasInimigoTeste.cpp`, `Content/Runas/Inimigos/Draugr/`
 
@@ -216,17 +224,19 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 - Consome: `IRunasAtingivel`, `RunasRegras`.
 - Produz: `ARunasInimigo : ACharacter, IRunasAtingivel` com `void Distrair(const FVector& Ponto, float Segundos)`, `bool PodeFinalizar() const`, `bool Vivo() const`; `URunasTurnos : UWorldSubsystem` com `bool PedirTurno(ARunasInimigo*)`, `void Devolver(ARunasInimigo*)`, no máximo 2 atacando.
 
+**Aparência:** homem com máscara de osso, algas, rede e cota enferrujada. Ao ser atordoado, a máscara cai e mostra um rosto comum. Rosna para assustar, mas grita de dor como gente.
+
 **Draugr:** vida 98, atordoa com 100. Corte (dano 18, aviso 0,55 s), Duplo (14 + 14, aviso 0,60 s), Salto indefensável (30, aviso 0,90 s, brilho vermelho). Comportamentos: patrulhar, perceber, cercar, atacar, recuar com vida baixa, chamar ajuda.
 
 - [ ] **1.** Escrever testes: `Runas.Inimigo.DoisTurnos` (3 pedem → 2 recebem), `Runas.Inimigo.MorteDevolveTurno`, `Runas.Inimigo.Atordoar` (100 → `PodeFinalizar()`), `Runas.Inimigo.AvisoMinimo` (todo ataque tem aviso de 0,50 s ou mais).
 - [ ] **2.** Ver falhar, implementar com StateTree, ver passar.
 - [ ] **3.** Modelo gratuito provisório; finalização por E / A; empurrar contra parede e na fogueira causa dano extra.
 - [ ] **4.** Lutar contra 1, 3 e 5 draugr no editor. Esperado: ninguém parado sem motivo; nenhum golpe sem aviso.
-- [ ] **5.** Commit: `Adiciona draugr`
+- [ ] **5.** Commit: `Adiciona falsos draugr`
 
-### Tarefa 8: Kári
+### Tarefa 8: O corvo
 
-**Arquivos:** criar `Companheiro/RunasCorvo.h/.cpp`, `Testes/RunasCorvoTeste.cpp`, `Content/Runas/Kari/`
+**Arquivos:** criar `Companheiro/RunasCorvo.h/.cpp`, `Testes/RunasCorvoTeste.cpp`, `Content/Runas/Corvo/`
 
 **Interfaces:**
 - Consome: `ARunasInimigo::Distrair`, `URunasMira::Alvo`.
@@ -235,7 +245,8 @@ UCLASS() class URunasImpacto : public UWorldSubsystem { void Tocar(ERunasResulta
 - [ ] **1.** Escrever testes: `Runas.Corvo.Distrai`, `Runas.Corvo.Recarga` (segundo comando → falso), `Runas.Corvo.AlvoMorreNoVoo` (volta sem erro), `Runas.Corvo.SemAlvo` (voa até o ponto olhado e marca).
 - [ ] **2.** Ver falhar, implementar, ver passar.
 - [ ] **3.** Voo com curvas suaves, pouso no ombro esquerdo e em pontos altos, sombra e penas.
-- [ ] **4.** Commit: `Adiciona Kári`
+- [ ] **4.** Vida de bicho: limpa as penas, inclina a cabeça, olha para o inimigo antes do jogador perceber, grasna. Não fala.
+- [ ] **5.** Commit: `Adiciona o corvo`
 
 ### Tarefa 8A: Impulso e contra-ataque
 
@@ -284,10 +295,10 @@ Só o som da arena. As conversas e o olhar para NPCs entram no plano da vila (1D
 **Interfaces, produz:** `URunasHUD : UUserWidget` com `void Atualizar(const URunasAtributos&, const URunasArmaDados&, float RecargaCorvo)`.
 
 - [ ] **1.** Escrever testes: `Runas.HUD.Limites` (vida 0 e máxima → 0 e 1), `Runas.HUD.TextoTraduzivel` (nenhum texto fora da String Table), `Runas.HUD.FolegoAparece` (parado e cheio → oculto; ao gastar → visível; cheio há 1,5 s → oculto), `Runas.HUD.VidaSempre` (sempre visível).
-- [ ] **2.** Implementar: vida como água dentro de uma runa, sempre visível no canto superior esquerdo; vigor em arco ao lado do herói, só enquanto gasta ou enche; fúria, arma e forma, recarga do corvo, aviso de ataque fora da tela. Dicas de botão mudam sozinhas entre teclado e controle.
+- [ ] **2.** Implementar: vida em barra simples de madeira entalhada, sempre visível no canto superior esquerdo; vigor em arco ao lado do herói, só enquanto gasta ou enche; fúria, arma e forma, recarga do corvo, aviso de ataque fora da tela. Dicas de botão mudam sozinhas entre teclado e controle.
 - [ ] **3.** Morte e retorno na arena em menos de 5 s. Pausa com continuar, reiniciar, volume, sensibilidade, tremor e sair.
 - [ ] **4.** `testar.ps1`. Esperado: tudo passa. Medir fps com 5 draugr em 1080p. Esperado: 60 ou mais; se não, registrar o número real e corrigir.
-- [ ] **5.** Entregar a arena ao usuário com esta lista: golpes têm peso? aparar é claro? câmera incomoda? Kári ajuda? algum golpe foi injusto? Ajustar valores e repetir.
+- [ ] **5.** Entregar a arena ao usuário com esta lista: golpes têm peso? aparar é claro? câmera incomoda? o corvo ajuda? algum golpe foi injusto? Ajustar valores e repetir.
 - [ ] **6.** Commit: `Fecha a parte 1A`
 
 ## Pronto quando
