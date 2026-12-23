@@ -30,7 +30,7 @@ Primeira cena a produzir. Define o padrão de qualidade das outras. **Versão re
 
 ## O que a cena planta
 - **A voz:** pode ser a mente dele sem ar. Ninguém explica.
-- **Os oito fogos** são reais: é o farol falso. Só faz sentido na metade do jogo.
+- **Os oito fogos** são reais: são as fogueiras falsas. Só faz sentido na metade do jogo.
 - **O banco de remo e a corda:** ele era escravo. Ainda não sabe.
 
 ## Produção na Unreal

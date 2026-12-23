@@ -10,6 +10,7 @@ Pedido: RPG de ação viking **real, sem fantasia**, em mundo aberto natural e b
 - Nada sobrenatural acontece na tela: sem monstro, magia, poder, povo fantástico ou morto que anda.
 - As pessoas **acreditam** em deuses, draugr e espíritos, como os vikings acreditavam. O jogo mostra a crença com respeito e não zomba dela.
 - As oito lendas são sete pessoas e uma loba, com fama aumentada por boatos. Descobrir quem são é parte da diversão.
+- **Sem farol:** a Escandinávia viking não tinha torres de farol. Usam-se fogueiras de sinal no alto da costa e pilhas de pedra como marcos. Atrair navios com fogo falso é invenção da nossa história, mas possível na época.
 - **Uma única pergunta fica sem resposta:** a voz que o herói ouve no mar. Pode ser trauma, febre ou o mar. Ninguém no jogo, nem no menu, responde.
 
 Pedido: o sombrio fica na história e na natureza. As vilas são normais, vivas e movimentadas, e nunca pagam o preço das escolhas do jogador.
@@ -45,7 +46,7 @@ Referência: `docs/referencias/prologo-cenario.png` (clima, cor e lugar; ignorar
 ### O herói (proposta)
 - Filho de um construtor de barcos de Skarnvik. Aprendeu a entalhar runas em cascos para proteger quem saía ao mar; daí o título "Guerreiro das Runas". As runas são escrita e fé, não poder.
 - Não queria a guerra. Foi porque os amigos foram, e prometeu às famílias trazer todos de volta. Virou capitão de 12 homens e mulheres, com Kári como braço direito.
-- Há dez anos, na volta para casa, a nau seguiu um farol na tempestade e quebrou nas pedras. Quase todos morreram. Ele foi achado vivo, com uma pancada na cabeça, e vendido como escravo de remo para longe.
+- Há dez anos, na volta para casa, a nau seguiu uma fogueira de sinal na tempestade e quebrou nas pedras. Quase todos morreram. Ele foi achado vivo, com uma pancada na cabeça, e vendido como escravo de remo para longe.
 - Remou dez anos sem saber quem era: daí a magreza, a mão ferida e as costas marcadas. O navio que o trazia passa perto de casa e afunda no mesmo lugar, pelo mesmo truque.
 - Personalidade: fala pouco, humor seco, gentil com crianças e animais, teimoso, carrega culpa por algo que não fez.
 - Arco: começa querendo vingança, passa a querer a verdade, termina escolhendo quem vai ser.
@@ -57,7 +58,7 @@ Referência: `docs/referencias/prologo-cenario.png` (clima, cor e lugar; ignorar
 - **Ranveig, a Mãe da Maré**, é curandeira e líder dos **Filhos da Maré**. Acolhe o herói nos primeiros dias, cuida da mão dele e conta uma história: oito pessoas traíram a tripulação e roubaram a vida dele. Ele acredita.
 - A verdade: foi **ela** quem acendeu o fogo falso. Perdeu três filhos no mar em um inverno de fome e passou a crer que o mar só poupa a costa se receber um navio. Acredita que salva todo mundo.
 - Os oito sabiam. Uns ajudaram, uns viram, uns tiveram medo. Cada um guardou uma prova e jurou silêncio. Ela usa o herói para calar os oito.
-- A traição aparece na metade do jogo, quando ele reconhece o farol. Dali em diante o jogador escolhe sabendo a verdade.
+- A traição aparece na metade do jogo, quando ele reconhece o lugar das fogueiras. Dali em diante o jogador escolhe sabendo a verdade.
 - **Skarnvik não sabe de nada** e não tem culpa.
 - **A voz do mar** às vezes parece a de Ranveig, às vezes a da mãe dele, e às vezes fala quando não há ninguém. Fica sem resposta.
 
@@ -103,7 +104,7 @@ Substituem os colossos. São sete pessoas e uma loba. A fama é enorme, e a verd
 |---|---|---|---|---|---|
 | 1 | **Hrimgar**, o gigante de cinza | Carrega um templo nas costas | Construtor de templos de 2,10 m, coberto de cinza, que salvou as vigas do último templo queimado | Salão Soterrado | A nuca, quando o martelo prende no chão |
 | 2 | **Skadvarg**, a loba de gelo | Tem galhada e sopra neve | Loba branca enorme, líder de um bando, criada por uma menina | Bosque Partido | O salto depois do uivo |
-| 3 | **Jorunn**, a serpente do porto | Engole navios | Capitã pirata que canta, com um navio de proa de serpente | Farol Afundado | O leme, quando o navio vira de lado |
+| 3 | **Jorunn**, a serpente do porto | Engole navios | Capitã pirata que canta, com um navio de proa de serpente | Baía das Fogueiras | O leme, quando o navio vira de lado |
 | 4 | **Os Gêmeos Ymrsson** | Um corpo e duas vontades | Dois irmãos que lutam costas com costas | Ponte dos Enforcados | Quando os dois discutem e se separam |
 | 5 | **Eldmóðir**, a mãe do fogo | O sangue dela é metal | Ferreira das armas da guerra, de armadura quente e óleo em chamas | Forja sem Fogo | A armadura, quando a chuva a racha |
 | 6 | **Hrafnkell**, a torre de corvos | Vira mil corvos | Arqueiro cego de um olho, que cria corvos no alto de um penhasco | Mirante Cego | O único corvo branco mostra onde ele está |
@@ -125,7 +126,7 @@ Substituem os colossos. São sete pessoas e uma loba. A fama é enorme, e a verd
 
 | Lenda | Culpa ou medo |
 |---|---|
-| Hrimgar | Construiu a torre do farol falso sem saber para quê; queimou o próprio templo de vergonha |
+| Hrimgar | Construiu a torre de madeira das fogueiras falsas sem saber para quê; queimou o próprio templo de vergonha |
 | Skadvarg | Não tem culpa. A menina que a criou viu tudo e sumiu; a loba guarda a cabana e o colar |
 | Jorunn | Comprava a carga dos naufrágios |
 | Gêmeos Ymrsson | Um quis contar, o outro o impediu; brigam por isso até hoje |
@@ -513,7 +514,7 @@ Pedido: missões debaixo d'água, desafios do mar, travessias, ilhas, história 
 - Combate: aríete, arpões, flechas de fogo, óleo; quebrar mastro, abordar, saquear ou poupar.
 - Melhorar casco, vela, aríete, arpão, figura de proa e cores.
 - Achados: garrafas, destroços, ilhotas, baleias, icebergs, neblina, redemoinhos, tempestade com raio.
-- Desafios: corrida, pesca lendária, travessia na tempestade, comboio, caça ao tesouro, faróis para acender.
+- Desafios: corrida, pesca lendária, travessia na tempestade, comboio, caça ao tesouro, fogueiras de sinal para acender.
 - Viagem rápida entre portos já visitados.
 
 **Debaixo d'água**
